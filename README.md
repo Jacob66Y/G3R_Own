@@ -31,10 +31,18 @@ We introduce a new approach to high-fidelity 3D scene reconstruction from multi-
 
 ## 🛠️ Installation
 
+
+0. Building the Docker
+```sh
+docker build -t genrecon:latest .
+docker run --gpus all -it --rm -v $(pwd):/workspace/GenRecon genrecon:latest bash
+```
+
 1. Clone the repo:
 ```sh
 git clone -b main https://github.com/kasothaphie/GenRecon.git --recursive
 cd GenRecon
+pip install -e . # install the repo
 ```
 
 2. Set up environment
