@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+authors = [{name="Heng LI"}]
+name = "g3r"
+version = "0.0.1"
+description = "g3r"
+readme = "README.md"
+requires-python = ">=3.10.0"
+dependencies = [
+    "safetensors",
+    "scipy",
+    "scikit-learn",
+    "einops",
+]
+
+# Setuptools configuration
+[tool.setuptools]
+# Disable automatic package discovery to avoid conflicts
+packages = ["genrecon"]
+
+# Include package data
+[tool.setuptools.package-data]
+"genrecon" = ["**/*"]
