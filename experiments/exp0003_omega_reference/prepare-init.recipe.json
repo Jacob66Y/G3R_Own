@@ -1,0 +1,32 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0003_omega_reference/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "omega-features-fullft",
+    "stage": "prepare",
+    "workflow": "features"
+  },
+  "data_cfg": {
+    "arguments": [
+      "init",
+      "--output",
+      "${paths.omega_output}",
+      "--cache",
+      "${paths.bbox_cache}",
+      "--omega-checkpoint",
+      "${paths.omega_checkpoint}",
+      "--omega-python",
+      "${paths.omega_python}",
+      "--icp-root",
+      "${paths.icp_root}",
+      "--dino",
+      "${paths.dino}",
+      "--models-root",
+      "${paths.models_root}"
+    ]
+  },
+  "assets_cfg": {
+    "python": "${paths.training_python}"
+  }
+}

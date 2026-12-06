@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "exp0002_full14_reference",
+  "title": "Full14 accepted training reference",
+  "question": "Can the retained Full14 recipe be launched and resumed through managed experiments?",
+  "hypothesis": "Orchestration can change while model, sampling and optimizer contracts remain fixed.",
+  "model": "bbox14-concat-fullft",
+  "baseline": "retained-accepted-recipe",
+  "protocol": "input_visible_scene_rigid_v3",
+  "owner": "Jacob66Y",
+  "status": "ready",
+  "issue_url": "",
+  "outcome": null,
+  "conclusion": ""
+}

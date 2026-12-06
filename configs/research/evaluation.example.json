@@ -1,0 +1,115 @@
+{
+  "protocol": "input_visible_scene_rigid_v3",
+  "dataset": "sage10k",
+  "scene": "replace_with_scene_id",
+  "coverage": "full_scene",
+  "output": "${paths.output}/evaluation-visible",
+  "scopes": [
+    "room",
+    "object_scene"
+  ],
+  "samples": 200000,
+  "seed": 19,
+  "evaluate_2d": false,
+  "perceptual": false,
+  "object_bbox_scale": 1.1,
+  "envelope": {
+    "type": "gt_aabb",
+    "scale": 1.2
+  },
+  "gt": {
+    "room_parts": [
+      "${paths.gt_room_mesh}"
+    ],
+    "objects": [
+      {
+        "id": "replace_with_gt_object_id",
+        "bbox_to_world": [
+          [
+            0.5,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0.5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0.5,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "methods": [
+    {
+      "name": "evaluated_inverse",
+      "room_parts": [
+        "${paths.predicted_room_mesh}"
+      ],
+      "post_icp": true,
+      "input_cameras": [
+        {
+          "id": "replace_with_actual_input_frame_id",
+          "width": 512,
+          "height": 512,
+          "intrinsics_rgb_pixels": [
+            [
+              400,
+              0,
+              256
+            ],
+            [
+              0,
+              400,
+              256
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "world_to_camera": [
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

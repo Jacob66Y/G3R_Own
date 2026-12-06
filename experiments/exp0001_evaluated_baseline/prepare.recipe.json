@@ -1,0 +1,20 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0001_evaluated_baseline/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "evaluated",
+    "stage": "prepare",
+    "workflow": "default"
+  },
+  "data_cfg": {
+    "config_file": "${paths.scene_config}"
+  },
+  "assets_cfg": {
+    "ss_checkpoint": "${paths.ss_checkpoint}",
+    "shape_checkpoint": "${paths.shape_checkpoint}",
+    "texture_checkpoint": "${paths.texture_checkpoint}",
+    "models_root": "${paths.models_root}",
+    "dino": "${paths.dino}"
+  }
+}

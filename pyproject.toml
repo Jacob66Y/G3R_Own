@@ -1,26 +1,34 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-authors = [{name="Heng LI"}]
 name = "g3r"
-version = "0.0.1"
-description = "g3r"
+version = "0.1.0"
 readme = "README.md"
-requires-python = ">=3.10.0"
-dependencies = [
-    "safetensors",
-    "scipy",
-    "scikit-learn",
-    "einops",
-]
+description = "G3R scene generation and reconstruction research workflows"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
 
-# Setuptools configuration
+[project.optional-dependencies]
+config = ["PyYAML>=6"]
+test = ["pytest>=7", "numpy", "scipy"]
+runtime = ["easydict", "einops", "safetensors", "Pillow", "trimesh", "plyfile", "tqdm"]
+tinyexp = ["TinyExp==0.1.4", "hydra-core", "omegaconf"]
+
+[project.scripts]
+g3r = "g3r.cli.main:main"
+
 [tool.setuptools]
-# Disable automatic package discovery to avoid conflicts
-packages = ["genrecon"]
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 
-# Include package data
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["g3r*"]
+
 [tool.setuptools.package-data]
-"genrecon" = ["**/*"]
+"*" = ["*.json", "*.yaml", "*.cpp", "*.h", "SHA256SUMS", "web/*.js", "web/*.css", "web/*.html", "LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

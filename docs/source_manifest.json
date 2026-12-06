@@ -1,0 +1,2393 @@
+{
+  "base_commit": "89bffba",
+  "models": [
+    "evaluated",
+    "bbox14-concat-fullft",
+    "omega-features-fullft"
+  ],
+  "files": [
+    {
+      "source": "projects/GenRecon/LICENSE",
+      "destination": "LICENSE",
+      "source_sha256": "e06921adc1195e56760e0fc8acc68ca3a356c1cf42bde02957a896b89277d857",
+      "sha256": "e06921adc1195e56760e0fc8acc68ca3a356c1cf42bde02957a896b89277d857",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/recipes/shape.json",
+      "destination": "configs/bbox14-concat-fullft/training/shape.source.json",
+      "source_sha256": "8c5f987d86e31aa5dd0d0375c61f6c0d75a5eb7e9e5fc197d3e92a7e22efa355",
+      "sha256": "616628f861b276d29233f8fd5e8d1ab603fc1901163b03de244df56fb12a39e5",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/recipes/ss.json",
+      "destination": "configs/bbox14-concat-fullft/training/ss.source.json",
+      "source_sha256": "01dbedb972af2f8ee1271f9e26ca79ac9753423c33b0660539ae40337d95ed11",
+      "sha256": "c73037daa059e1d31ba6ac480fc00834033086d4a7ba64e55d52deed69a9eec4",
+      "modified": true
+    },
+    {
+      "source": "projects/ss_centered64_training_20261018/runtime/configs/gen/ss_flow_img/centered64_training1.json",
+      "destination": "configs/evaluated/training/centered64_training1.source.json",
+      "source_sha256": "55d83b5f46ce60c4227ce126a003f90056ff15618e818480e4e34306d56176a5",
+      "sha256": "55d83b5f46ce60c4227ce126a003f90056ff15618e818480e4e34306d56176a5",
+      "modified": false
+    },
+    {
+      "source": "projects/ss_centered64_training_20261018/runtime/configs/gen/ss_flow_img/centered64_training2.json",
+      "destination": "configs/evaluated/training/centered64_training2.source.json",
+      "source_sha256": "96ae6ac1ade06872ff5bc9b3d49ac5b83ceccd3ea99e5a81dc42e5142ac26bdd",
+      "sha256": "96ae6ac1ade06872ff5bc9b3d49ac5b83ceccd3ea99e5a81dc42e5142ac26bdd",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/recipes/run1.json",
+      "destination": "configs/evaluated/training/run1.source.json",
+      "source_sha256": "20f6d7a014bc04c7f6cedaa5088f9db965f98585fe27e76be438612ceed8ae06",
+      "sha256": "9fafc42fedf8285820871780fdce615de60f22d641bd3cfebae9dcddd864bfa2",
+      "modified": true
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/recipes/run2.json",
+      "destination": "configs/evaluated/training/run2.source.json",
+      "source_sha256": "20f6d7a014bc04c7f6cedaa5088f9db965f98585fe27e76be438612ceed8ae06",
+      "sha256": "9fafc42fedf8285820871780fdce615de60f22d641bd3cfebae9dcddd864bfa2",
+      "modified": true
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/historical_shape_recipe.json",
+      "destination": "configs/evaluated/training/shape-historical.source.json",
+      "source_sha256": "7e1f67837f85af56f84a391861c7464152b4dc7066ddd5580b92b32e21ac092d",
+      "sha256": "d1dc681e06ad54c149066b8868179723f089d49fbd831baca65345bab319461d",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/PROTOCOL.md",
+      "destination": "docs/models/evaluated/EVALUATION_PROTOCOL.md",
+      "source_sha256": "28664612697bec0ea9de81258563921cdbc3e93cc8119d6cf0792f6a9e0d63c7",
+      "sha256": "28664612697bec0ea9de81258563921cdbc3e93cc8119d6cf0792f6a9e0d63c7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/README.md",
+      "destination": "docs/models/evaluated/EVALUATION_README.md",
+      "source_sha256": "8fa6b58bcc68d4f30e031c5bd4f0d50f03a4c977aebc867e45bd31da85c5d2d6",
+      "sha256": "dbe66a8bb453ba660d288747cd96d97d62f6e1c1f95d9d76640b965e338dbd5b",
+      "modified": true
+    },
+    {
+      "source": "projects/reverse_genrecon_v2/precompute_sage_object_bbox7_tsdf_dataset.py",
+      "destination": "src/g3r/conditions/observed9.py",
+      "source_sha256": "793ed43a5f766ca9b2e7f1aff107fb46b3971fe223398c39af2d3c9692937935",
+      "sha256": "793ed43a5f766ca9b2e7f1aff107fb46b3971fe223398c39af2d3c9692937935",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/paired_dense_condition_candidate.py",
+      "destination": "src/g3r/conditions/shared.py",
+      "source_sha256": "6dde80fb5d984536aca6a427be4db6bd32ace5960094f38dfc84179253f22984",
+      "sha256": "d74a76534a789e185b1a1d1f00bb824ab14a63befe6193832bed6b3873bddeee",
+      "modified": true,
+      "extracted": [
+        "share"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/behavior_comparison_20261015/common.py",
+      "destination": "src/g3r/data/cameras.py",
+      "source_sha256": "a89e64ec8fccb09c63b40b4e4a8f33986364bd957dfa2a44393761e826eca68e",
+      "sha256": "fb984207878d3ec45d6a7758006cfbf1a26e78a6cd39c80119825cf25e642cf4",
+      "modified": true,
+      "extracted": [
+        "uniform",
+        "normalize_camera",
+        "depth",
+        "_depth_cached"
+      ]
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/runtime/inference/get_chunks.py",
+      "destination": "src/g3r/data/scene_images/get_chunks.py",
+      "source_sha256": "ac0b7fb3437a7597af771c135b328c2f49e8f16c3d93ae5b385490dadbd2eb05",
+      "sha256": "db2de6e11a5d8862eb7c7e1f92963ee446a1de62d5dae628bb334ceef084f298",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/runtime/inference/get_images.py",
+      "destination": "src/g3r/data/scene_images/get_images.py",
+      "source_sha256": "8718a666cc5e77d25c884fb22ab4b9de02980262af5f5d3c7d3f7892e44cbaaf",
+      "sha256": "83598aae4cc63e9aadf72df4c5dcb9062c9ea6d21c6de3c983ba447c6c5c88e7",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/runtime/inference/scannetv2.py",
+      "destination": "src/g3r/data/scene_images/scannetv2.py",
+      "source_sha256": "52c702929867bf5463936a32940d618f4a3263ddcd4d40d3258127c44e23f7f2",
+      "sha256": "52c702929867bf5463936a32940d618f4a3263ddcd4d40d3258127c44e23f7f2",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/__init__.py",
+      "destination": "src/g3r/datasets/__init__.py",
+      "source_sha256": "c1fa06e5c2438fcd605571bd0ce20ab1e4fc3a846aa902fd387a00a85a7aaae2",
+      "sha256": "b94b4530164f9cea379513e8685e578ec4febdcd68ff4d155e8b7521c85b2cfc",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_balanced64.py",
+      "destination": "src/g3r/datasets/bbox12_balanced64.py",
+      "source_sha256": "7fc16967cda5e24cec4a9b42e5b758ab89015b5125f662651e5c72140543bebd",
+      "sha256": "7fc16967cda5e24cec4a9b42e5b758ab89015b5125f662651e5c72140543bebd",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_io/__init__.py",
+      "destination": "src/g3r/datasets/bbox12_io/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_io/common.py",
+      "destination": "src/g3r/datasets/bbox12_io/common.py",
+      "source_sha256": "2ea8e27616f1f3973d94d1ae7eef7cbb66649fe0141b9866d73c6c96db2e9e83",
+      "sha256": "2ea8e27616f1f3973d94d1ae7eef7cbb66649fe0141b9866d73c6c96db2e9e83",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_io/geometry.py",
+      "destination": "src/g3r/datasets/bbox12_io/geometry.py",
+      "source_sha256": "630c76b6ec203b5772993ef580f6e9d6a8c360dfec71e26a3acb805e2e625727",
+      "sha256": "630c76b6ec203b5772993ef580f6e9d6a8c360dfec71e26a3acb805e2e625727",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_io/sample_reader.py",
+      "destination": "src/g3r/datasets/bbox12_io/sample_reader.py",
+      "source_sha256": "aede896fb792445432584fd9786f60da6cd45b500f8234e1d973fbda32872aab",
+      "sha256": "aede896fb792445432584fd9786f60da6cd45b500f8234e1d973fbda32872aab",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/bbox12_sampler.py",
+      "destination": "src/g3r/datasets/bbox12_sampler.py",
+      "source_sha256": "a17145af5e0861fb8cc5c0127d8e376d086cd462bc47de63548fe2cc320ad7eb",
+      "sha256": "a17145af5e0861fb8cc5c0127d8e376d086cd462bc47de63548fe2cc320ad7eb",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/centered_shared64.py",
+      "destination": "src/g3r/datasets/centered_shared64.py",
+      "source_sha256": "9a48978288a792be988774aa569f5fe28527201d4747ae5c58fd78b793d1db60",
+      "sha256": "9a48978288a792be988774aa569f5fe28527201d4747ae5c58fd78b793d1db60",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/components.py",
+      "destination": "src/g3r/datasets/components.py",
+      "source_sha256": "5292a5cb5a2c23ee9683e0fe3b005269e0d9e97f6b612a7c114909bfb27624ce",
+      "sha256": "5292a5cb5a2c23ee9683e0fe3b005269e0d9e97f6b612a7c114909bfb27624ce",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/flexi_dual_grid.py",
+      "destination": "src/g3r/datasets/flexi_dual_grid.py",
+      "source_sha256": "51259a0c36364e7810fc649c2090a4fc53deef4685f4c1e8c6af89363c37528f",
+      "sha256": "51259a0c36364e7810fc649c2090a4fc53deef4685f4c1e8c6af89363c37528f",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/full_bbox14.py",
+      "destination": "src/g3r/datasets/full_bbox14.py",
+      "source_sha256": "ae3fc56731fe71c1a523fa3d725b62e488f2f44740828524f580decad0537655",
+      "sha256": "ae3fc56731fe71c1a523fa3d725b62e488f2f44740828524f580decad0537655",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/global_token_balanced32.py",
+      "destination": "src/g3r/datasets/global_token_balanced32.py",
+      "source_sha256": "1f5f290e99f6b2b05c2034ca937f0d78d57673537cc1098e84d598a8f6b060c3",
+      "sha256": "1f5f290e99f6b2b05c2034ca937f0d78d57673537cc1098e84d598a8f6b060c3",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/global_token_sample.py",
+      "destination": "src/g3r/datasets/global_token_sample.py",
+      "source_sha256": "c63da49f8db1f10acda9d848a7375b7261e7c56f9df6c19cf1d22851b58dcad6",
+      "sha256": "c63da49f8db1f10acda9d848a7375b7261e7c56f9df6c19cf1d22851b58dcad6",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_sparse_structure.py",
+      "destination": "src/g3r/datasets/object_bbox_sparse_structure.py",
+      "source_sha256": "4270e589a1bb1ef831655c934eeeb2a78dda8f9da3a8d92d6954ab67e93062ef",
+      "sha256": "4270e589a1bb1ef831655c934eeeb2a78dda8f9da3a8d92d6954ab67e93062ef",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_structured_latent_shape.py",
+      "destination": "src/g3r/datasets/object_bbox_structured_latent_shape.py",
+      "source_sha256": "8b784d416d178cc140cbe9a6423da57b68c2e03feaf7f87c0f590eccf6d9cc2c",
+      "sha256": "8b784d416d178cc140cbe9a6423da57b68c2e03feaf7f87c0f590eccf6d9cc2c",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_tsdf_mixed_depth_v6.py",
+      "destination": "src/g3r/datasets/object_bbox_tsdf_mixed_depth_v6.py",
+      "source_sha256": "4b90681e561de62d7bf8a3e7211048f14a50c44c0e1b13efd85bd4f87d9e26c9",
+      "sha256": "4b90681e561de62d7bf8a3e7211048f14a50c44c0e1b13efd85bd4f87d9e26c9",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_tsdf_obs_v6.py",
+      "destination": "src/g3r/datasets/object_bbox_tsdf_obs_v6.py",
+      "source_sha256": "6698998e71c6c80cc993cc8e335707ab887b684701fc0d85d4435058699bb30b",
+      "sha256": "6698998e71c6c80cc993cc8e335707ab887b684701fc0d85d4435058699bb30b",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_tsdf_sparse_structure.py",
+      "destination": "src/g3r/datasets/object_bbox_tsdf_sparse_structure.py",
+      "source_sha256": "47cc40483b504cd540da66c1c855787ed62aa14f579a9b82b7c399c93037211c",
+      "sha256": "47cc40483b504cd540da66c1c855787ed62aa14f579a9b82b7c399c93037211c",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/object_bbox_tsdf_unmasked_v5.py",
+      "destination": "src/g3r/datasets/object_bbox_tsdf_unmasked_v5.py",
+      "source_sha256": "9c42574af9db68e9dc2c16a629013071774e0549dcce3956c801afab4032267a",
+      "sha256": "9c42574af9db68e9dc2c16a629013071774e0549dcce3956c801afab4032267a",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/observed64_sample.py",
+      "destination": "src/g3r/datasets/observed64_sample.py",
+      "source_sha256": "7940af06924a690d2cbaa5a613bf804488388f1f55c748daa42408659c454057",
+      "sha256": "7940af06924a690d2cbaa5a613bf804488388f1f55c748daa42408659c454057",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/observed_balanced32.py",
+      "destination": "src/g3r/datasets/observed_balanced32.py",
+      "source_sha256": "29323d20094a966ed85e9c389c43893232cc889480ea3c64cf0227a3eaf98499",
+      "sha256": "29323d20094a966ed85e9c389c43893232cc889480ea3c64cf0227a3eaf98499",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/observed_balanced64.py",
+      "destination": "src/g3r/datasets/observed_balanced64.py",
+      "source_sha256": "aedb7c373991dae770ec13cf507f3839b266133cc2a9dbdbfe25f5bb284b69b1",
+      "sha256": "aedb7c373991dae770ec13cf507f3839b266133cc2a9dbdbfe25f5bb284b69b1",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/datasets/observed_chunks32.py",
+      "destination": "src/g3r/datasets/observed_chunks32.py",
+      "source_sha256": "150e4425c3184e3e8b8d9603201d528a21374dedaa3e1121d75c516d4316ae25",
+      "sha256": "150e4425c3184e3e8b8d9603201d528a21374dedaa3e1121d75c516d4316ae25",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/retention_composition64.py",
+      "destination": "src/g3r/datasets/retention_composition64.py",
+      "source_sha256": "f07f8977ec5abaf7c6b3dc62635e5ad7ce708ab5dcd26d4d83426a3007a27097",
+      "sha256": "f07f8977ec5abaf7c6b3dc62635e5ad7ce708ab5dcd26d4d83426a3007a27097",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/shape_shared64.py",
+      "destination": "src/g3r/datasets/shape_shared64.py",
+      "source_sha256": "863ae99aaefd0b32b692c25d7c1705ffcb60acb8df7cc45496de01a209867bef",
+      "sha256": "863ae99aaefd0b32b692c25d7c1705ffcb60acb8df7cc45496de01a209867bef",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/shape_tsdf_observed.py",
+      "destination": "src/g3r/datasets/shape_tsdf_observed.py",
+      "source_sha256": "828d1697ed670236fa0efa47a03102347d8214500a330dbf6ad9e0d7174f26b7",
+      "sha256": "828d1697ed670236fa0efa47a03102347d8214500a330dbf6ad9e0d7174f26b7",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/sparse_structure_latent.py",
+      "destination": "src/g3r/datasets/sparse_structure_latent.py",
+      "source_sha256": "7e2cf8eafe65c6990e857d01880bf147a074f792331d1c9b9e9583e78ca9ffc9",
+      "sha256": "7e2cf8eafe65c6990e857d01880bf147a074f792331d1c9b9e9583e78ca9ffc9",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/sparse_voxel_pbr.py",
+      "destination": "src/g3r/datasets/sparse_voxel_pbr.py",
+      "source_sha256": "68892fc9de51713ac320959bd4c04beae35563b8c30b9584af8d0c81c54f8a83",
+      "sha256": "68892fc9de51713ac320959bd4c04beae35563b8c30b9584af8d0c81c54f8a83",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/structured_latent.py",
+      "destination": "src/g3r/datasets/structured_latent.py",
+      "source_sha256": "ba5387a45512c9c72a5663156950f34dd943d30ead14b63723d950bc9d213fc0",
+      "sha256": "ba5387a45512c9c72a5663156950f34dd943d30ead14b63723d950bc9d213fc0",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/structured_latent_shape.py",
+      "destination": "src/g3r/datasets/structured_latent_shape.py",
+      "source_sha256": "70481b3c9dc8c954322a145586357760c62fded9c7c6245a54eafeb0a948a588",
+      "sha256": "70481b3c9dc8c954322a145586357760c62fded9c7c6245a54eafeb0a948a588",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/datasets/structured_latent_svpbr.py",
+      "destination": "src/g3r/datasets/structured_latent_svpbr.py",
+      "source_sha256": "2c4b9ed1e6c35decd601e3d49023145c7f5e7e98367b2814356cc5339b286792",
+      "sha256": "2c4b9ed1e6c35decd601e3d49023145c7f5e7e98367b2814356cc5339b286792",
+      "modified": false
+    },
+    {
+      "source": "exports/genrecon_docker_demo/demo/geometry.py",
+      "destination": "src/g3r/demo/geometry.py",
+      "source_sha256": "f9b8959e9cfec3ef950ab09bc203f85a56690c7d6a863211eb8f5bb5034ad352",
+      "sha256": "f9b8959e9cfec3ef950ab09bc203f85a56690c7d6a863211eb8f5bb5034ad352",
+      "modified": false
+    },
+    {
+      "source": "exports/genrecon_docker_demo/demo/server.py",
+      "destination": "src/g3r/demo/server.py",
+      "source_sha256": "361e5a612cca969e51ca586cc193717a06ec388eb266ec2e784149bc891f867d",
+      "sha256": "2d87962f08c0ae93ff3815c62a96345a156262044b9dd02b38a29f212be2a6ae",
+      "modified": true
+    },
+    {
+      "source": "exports/genrecon_docker_demo/web/app.js",
+      "destination": "src/g3r/demo/web/app.js",
+      "source_sha256": "b23e8b9595508208692de1adff88324e2b69b2eae0e4da30b216e9e4cf875478",
+      "sha256": "b23e8b9595508208692de1adff88324e2b69b2eae0e4da30b216e9e4cf875478",
+      "modified": false
+    },
+    {
+      "source": "exports/genrecon_docker_demo/web/index.html",
+      "destination": "src/g3r/demo/web/index.html",
+      "source_sha256": "5c393e20e630de8684ff23baeef18d61b3e08e36061847cff49896accb042caf",
+      "sha256": "5c393e20e630de8684ff23baeef18d61b3e08e36061847cff49896accb042caf",
+      "modified": false
+    },
+    {
+      "source": "exports/genrecon_docker_demo/web/style.css",
+      "destination": "src/g3r/demo/web/style.css",
+      "source_sha256": "10d4fbc51c6aabb7a7ff8c8efc345756f8f9eb36e62eb2ead2849ac4d145da95",
+      "sha256": "10d4fbc51c6aabb7a7ff8c8efc345756f8f9eb36e62eb2ead2849ac4d145da95",
+      "modified": false
+    },
+    {
+      "source": "exports/genrecon_docker_demo/demo/worker.py",
+      "destination": "src/g3r/demo/worker.py",
+      "source_sha256": "7e257b86fc65789325fce7c1f50959cbc57f9c331360ef8bae466c643d3d871e",
+      "sha256": "7b1d45896fc19688c480d7bfc80c4b1a508b43eb75c859800b61ed53117ed8e6",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/adapters.py",
+      "destination": "src/g3r/evaluation/protocol/adapters.py",
+      "source_sha256": "5b836ba9e7a142b9d255862a446afcbde74acd2d41858492a2c0206779df29c6",
+      "sha256": "5b836ba9e7a142b9d255862a446afcbde74acd2d41858492a2c0206779df29c6",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/cli.py",
+      "destination": "src/g3r/evaluation/protocol/cli.py",
+      "source_sha256": "dfd4d8362e5c195dc9bd44c24346b4e294ee719cf8cd9e2d60f4ee69279d4e3f",
+      "sha256": "dfd4d8362e5c195dc9bd44c24346b4e294ee719cf8cd9e2d60f4ee69279d4e3f",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/geometry.py",
+      "destination": "src/g3r/evaluation/protocol/geometry.py",
+      "source_sha256": "c1419f47811eeceb76fb26994172c4732ffcd2fa5ecf8961a0d7a2916f6e8f54",
+      "sha256": "e865b9ebf1b6d68d4b929e6501403dc3b9656720744286583582d89345ec66f4",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/metrics.py",
+      "destination": "src/g3r/evaluation/protocol/metrics.py",
+      "source_sha256": "e42562a7ce0453ec408966a294f6fdabc08cad73d5e12be351c35e14d17e4cd4",
+      "sha256": "e42562a7ce0453ec408966a294f6fdabc08cad73d5e12be351c35e14d17e4cd4",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/observed.py",
+      "destination": "src/g3r/evaluation/protocol/observed.py",
+      "source_sha256": "0375ed310135f8117d7cae43038f4dc89e5905b8263d9939024b7ae2bb47798d",
+      "sha256": "1458dcc603b66681aed3a52ba698bf8031c15c397385f7ab56e7f1c6cdaeeedd",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/observed_runner.py",
+      "destination": "src/g3r/evaluation/protocol/observed_runner.py",
+      "source_sha256": "c5275a7348a7ee1b567bab1cfef7830d433725de73b087329bdafaf4fc8618d0",
+      "sha256": "82b8b7a86c23644d54d64376b2b511842e0773f3fcd0163bc38db8b5c024e46e",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/render.py",
+      "destination": "src/g3r/evaluation/protocol/render.py",
+      "source_sha256": "0aa231f3b7db723ccdb78b36fd12a3201e0558a1c9040dbbcd30d4e9b25bccda",
+      "sha256": "0aa231f3b7db723ccdb78b36fd12a3201e0558a1c9040dbbcd30d4e9b25bccda",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluation_pipeline/runner.py",
+      "destination": "src/g3r/evaluation/protocol/runner.py",
+      "source_sha256": "8a8ba08d30d4083d3812fc7e57490e907ff944384ea57f371436ea1334e9d9f6",
+      "sha256": "1dc782b5ed3ded4d6964c9085c514f485a535a89e6537f61a309f54d7368765e",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/evaluate_scannet_six_20261026.py",
+      "destination": "src/g3r/evaluation/scanner.py",
+      "source_sha256": "a575f921a5fc0d42b33fc7a4855edace520a956f30d32bafb55ccd08c9b65bd6",
+      "sha256": "c8bd66978b858368062165ae962980ff1e386c84d52be55117a3aae52bed9524",
+      "modified": true,
+      "extracted": [
+        "AreaSampler",
+        "geometry_scores"
+      ]
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/VGGT_OMEGA_LICENSE",
+      "destination": "src/g3r/features/omega_vendor/LICENSE",
+      "source_sha256": "27696e51930daf5d24222e2d9d65339f529153e853de0e2eb457133a1a6f5239",
+      "sha256": "27696e51930daf5d24222e2d9d65339f529153e853de0e2eb457133a1a6f5239",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/__init__.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/__init__.py",
+      "source_sha256": "0447a62b3f2ba22950c0a1eaa8f222af49bb9eff6b6f7c6bd85d90c804369083",
+      "sha256": "0447a62b3f2ba22950c0a1eaa8f222af49bb9eff6b6f7c6bd85d90c804369083",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/__init__.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/__init__.py",
+      "source_sha256": "03f463ab5ff4d343e0ef74431f21b6d049a464aaeba98ccfb23fad0bbd6ecac8",
+      "sha256": "03f463ab5ff4d343e0ef74431f21b6d049a464aaeba98ccfb23fad0bbd6ecac8",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/aggregator.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/aggregator.py",
+      "source_sha256": "6b78e36ce52873edce789c97cd37dd0092b1fd5186c8e81bc650cf9c6af0fa3e",
+      "sha256": "6b78e36ce52873edce789c97cd37dd0092b1fd5186c8e81bc650cf9c6af0fa3e",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/heads/__init__.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/heads/__init__.py",
+      "source_sha256": "8ad0eab0cbd8b0d0b96fac525bba3ce401bab7b5da83005cf7c7ad17c39adb77",
+      "sha256": "8ad0eab0cbd8b0d0b96fac525bba3ce401bab7b5da83005cf7c7ad17c39adb77",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/heads/camera_head.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/heads/camera_head.py",
+      "source_sha256": "ff12f931f12df8cd2a65e58f13c2fed01e648747c9e06b0b966df283b600fd47",
+      "sha256": "ff12f931f12df8cd2a65e58f13c2fed01e648747c9e06b0b966df283b600fd47",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/heads/dense_head.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/heads/dense_head.py",
+      "source_sha256": "40261c8ae7f12aca04f1ae0ff1dc6e2ae10d09daf2c6ecd781bbd3e2aad123d8",
+      "sha256": "40261c8ae7f12aca04f1ae0ff1dc6e2ae10d09daf2c6ecd781bbd3e2aad123d8",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/heads/text_alignment_head.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/heads/text_alignment_head.py",
+      "source_sha256": "e683011ca06ddf952dd2ae55f00ade500ffdd85070acf20c6d381599348e41d7",
+      "sha256": "e683011ca06ddf952dd2ae55f00ade500ffdd85070acf20c6d381599348e41d7",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/heads/utils.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/heads/utils.py",
+      "source_sha256": "72b6c9edd0d0db49e780dd89e05c0f8c3e917df22b7ba373c3a1025fd598c468",
+      "sha256": "72b6c9edd0d0db49e780dd89e05c0f8c3e917df22b7ba373c3a1025fd598c468",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/__init__.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/__init__.py",
+      "source_sha256": "4eb3279d6ce40d641b7b6dcd6d761848a79386761c6cea19481a57e43fe7bbd5",
+      "sha256": "4eb3279d6ce40d641b7b6dcd6d761848a79386761c6cea19481a57e43fe7bbd5",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/attention.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/attention.py",
+      "source_sha256": "44a73b818abf6634c87a20a720c15255808f1cc0de9b61c0a866fa8dff305c86",
+      "sha256": "44a73b818abf6634c87a20a720c15255808f1cc0de9b61c0a866fa8dff305c86",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/block.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/block.py",
+      "source_sha256": "6a24df9816017cd2c50ce2d0f94c50cf46c9e75f241401dbdcb705c8839f2c2f",
+      "sha256": "6a24df9816017cd2c50ce2d0f94c50cf46c9e75f241401dbdcb705c8839f2c2f",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/ffn_layers.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/ffn_layers.py",
+      "source_sha256": "f1ac17ac2c335edfb9c423a3b5e935ff0e11a635c17d031effa229eba98dba7d",
+      "sha256": "f1ac17ac2c335edfb9c423a3b5e935ff0e11a635c17d031effa229eba98dba7d",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/layer_scale.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/layer_scale.py",
+      "source_sha256": "4817e001e32bc566a74ba9c17677e3c994a7802135dff42777a4fa95fa4f3b01",
+      "sha256": "4817e001e32bc566a74ba9c17677e3c994a7802135dff42777a4fa95fa4f3b01",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/patch_embed.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/patch_embed.py",
+      "source_sha256": "d2b8778793de1b2f31739263cd06e02214067bdde990da77d887b97a0d9c7be3",
+      "sha256": "d2b8778793de1b2f31739263cd06e02214067bdde990da77d887b97a0d9c7be3",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/rms_norm.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/rms_norm.py",
+      "source_sha256": "474a2f31700d8cbb6f7ba72ff696adc03b2b308dc4b715052c22c86c4e3d5b56",
+      "sha256": "474a2f31700d8cbb6f7ba72ff696adc03b2b308dc4b715052c22c86c4e3d5b56",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/rope_position_encoding.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/rope_position_encoding.py",
+      "source_sha256": "75447ac59848596f0353009ce16fe024d911914debd81e23abd2255636ecc5a1",
+      "sha256": "75447ac59848596f0353009ce16fe024d911914debd81e23abd2255636ecc5a1",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/utils.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/utils.py",
+      "source_sha256": "0629d985c307a4df8bcab08e48ccac7f5e7f3de06674d915d798bbf476b930e4",
+      "sha256": "0629d985c307a4df8bcab08e48ccac7f5e7f3de06674d915d798bbf476b930e4",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/layers/vision_transformer.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/layers/vision_transformer.py",
+      "source_sha256": "7464c73e1f229c3fe230764887353d1072c0c8e1a61867856fffd24774b8afb6",
+      "sha256": "7464c73e1f229c3fe230764887353d1072c0c8e1a61867856fffd24774b8afb6",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/models/vggt_omega.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/models/vggt_omega.py",
+      "source_sha256": "0432482a3144453b954cf6f3e11a6e198d2fac5c19bcb32fa1252a589ec82fd6",
+      "sha256": "0432482a3144453b954cf6f3e11a6e198d2fac5c19bcb32fa1252a589ec82fd6",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/utils/__init__.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/utils/__init__.py",
+      "source_sha256": "58cc00a3bfd523e6b0d396a37defe8748f8e9b402db7c416e6492d3c6e37e56a",
+      "sha256": "58cc00a3bfd523e6b0d396a37defe8748f8e9b402db7c416e6492d3c6e37e56a",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/utils/geometry.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/utils/geometry.py",
+      "source_sha256": "9f10837532095c49b8b9c1413cb2cd02275efbd89c43d81434fe02d478af58b5",
+      "sha256": "9f10837532095c49b8b9c1413cb2cd02275efbd89c43d81434fe02d478af58b5",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/utils/load_fn.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/utils/load_fn.py",
+      "source_sha256": "a8da157a4c9fbf4212d70dbb9d065389d7beb41a9c6e23d2814f3bdee6d5f735",
+      "sha256": "a8da157a4c9fbf4212d70dbb9d065389d7beb41a9c6e23d2814f3bdee6d5f735",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/utils/pose_enc.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/utils/pose_enc.py",
+      "source_sha256": "494b1b2482c748bc07499f5e695e0d36fd36dda4380d5a112b5e1b0937d31359",
+      "sha256": "494b1b2482c748bc07499f5e695e0d36fd36dda4380d5a112b5e1b0937d31359",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/vendor/vggt_omega/utils/rotation.py",
+      "destination": "src/g3r/features/omega_vendor/vggt_omega/utils/rotation.py",
+      "source_sha256": "4f05fdf1f26c0dbcf6eb3246dc0dec0e050dd72003c964f44026d57e0b446669",
+      "sha256": "4f05fdf1f26c0dbcf6eb3246dc0dec0e050dd72003c964f44026d57e0b446669",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/sage_preparation_v7_geometry.py",
+      "destination": "src/g3r/geometry/crops.py",
+      "source_sha256": "3a64393721f23cd882d848ec876463b28a39c7cb620189d8a9695c15ff5a2f70",
+      "sha256": "3a64393721f23cd882d848ec876463b28a39c7cb620189d8a9695c15ff5a2f70",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/height_rerun_20261105/geometry.py",
+      "destination": "src/g3r/geometry/height.py",
+      "source_sha256": "f61173e1c003a68d396dd83a70aca0c53d10580806969401d80891177c5d5df4",
+      "sha256": "c032edbbff69dd8c3ea695b4e4d29817c7f248ddd493df16f44719c456d42a1d",
+      "modified": true,
+      "extracted": [
+        "height_interval",
+        "clip_depth_z",
+        "layout"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/room_ss_mesh_export.py",
+      "destination": "src/g3r/geometry/occupancy.py",
+      "source_sha256": "1cf882e1df7772db0de4cbfc8f55431cc9bdd712679fe61dcfd886f459e7cbf7",
+      "sha256": "1cf882e1df7772db0de4cbfc8f55431cc9bdd712679fe61dcfd886f459e7cbf7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/scrream_chunk_guided_20261115/run.py",
+      "destination": "src/g3r/inference/chunk_first/conditions.py",
+      "source_sha256": "7087358f114c216cf670cdd22522a9f12ec63ccc4fa3cf74129b894f90063f98",
+      "sha256": "b68b5c0cfeb732926d56ec9142387921f1e004fb2f6abd65a122cee61872845a",
+      "modified": true,
+      "extracted": [
+        "tensor_sha",
+        "occupancy",
+        "plan",
+        "receipt",
+        "ss",
+        "negative_union",
+        "object_conditions",
+        "shape_conditions"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/midi_single50_20261118/workflow.py",
+      "destination": "src/g3r/inference/chunk_first/context.py",
+      "source_sha256": "bd8a2f4a0e0fa7a7d4e9acfc6e051f38b30352cf83e3b78a4ba82c1b0434a472",
+      "sha256": "8bd813bd573ea877b19aeac84ad98d3f9e7979955fc4e81ea06d8ad583f0cd99",
+      "modified": true,
+      "extracted": [
+        "initialize"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/scrream_chunk_guided_20261115/negative_condition.py",
+      "destination": "src/g3r/inference/chunk_first/negative_condition.py",
+      "source_sha256": "17dca756ac08616a79a923a37aad176e69a9f3d8e3a7a3d14566cb7cd2fb5b56",
+      "sha256": "17dca756ac08616a79a923a37aad176e69a9f3d8e3a7a3d14566cb7cd2fb5b56",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/review7_benchmark_20261030/inference.py",
+      "destination": "src/g3r/inference/chunk_first/shape.py",
+      "source_sha256": "ba8951ce92ae21d1a8d348f3919ba37a03cd17b83e4d44cef63528c43b5ca258",
+      "sha256": "632b8e6c17407dea9d5ed799970f0cabc81bbe1c6d58d14b36077fcc69fa537c",
+      "modified": true,
+      "extracted": [
+        "shape",
+        "_shape"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/scrream_chunk_guided_20261115/voxel_condition.py",
+      "destination": "src/g3r/inference/chunk_first/voxel_condition.py",
+      "source_sha256": "8801eca05a315e8692cf851a50a1f69dd558aac5b489d4c74cba5cffbfd12139",
+      "sha256": "8801eca05a315e8692cf851a50a1f69dd558aac5b489d4c74cba5cffbfd12139",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/__init__.py",
+      "destination": "src/g3r/inference/pipeline/__init__.py",
+      "source_sha256": "d2209741ab381331fdbd97b132d616481766b3bb8faa52b51f0f87be87ff0e8e",
+      "sha256": "d2209741ab381331fdbd97b132d616481766b3bb8faa52b51f0f87be87ff0e8e",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/adaptive_objects.py",
+      "destination": "src/g3r/inference/pipeline/adaptive_objects.py",
+      "source_sha256": "182eb3c000b5e752881504e38bbb44aa47d30c56b112957ceb640a6aa45f83ab",
+      "sha256": "182eb3c000b5e752881504e38bbb44aa47d30c56b112957ceb640a6aa45f83ab",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/configs/data/depth_sensors_v3_mild_details/arkit.json",
+      "destination": "src/g3r/inference/pipeline/arkit.json",
+      "source_sha256": "15aafb59a573d67f3198dbe1c4c9601c1216ded6be81eabfec1aed932c23ee2a",
+      "sha256": "15aafb59a573d67f3198dbe1c4c9601c1216ded6be81eabfec1aed932c23ee2a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/bake_volume_cache.py",
+      "destination": "src/g3r/inference/pipeline/bake_volume_cache.py",
+      "source_sha256": "ebc886f192f4a0ff36cd9f339ab0e04897da1b18ceec41dc8a37e3cd322b666c",
+      "sha256": "ebc886f192f4a0ff36cd9f339ab0e04897da1b18ceec41dc8a37e3cd322b666c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/batched_joint.py",
+      "destination": "src/g3r/inference/pipeline/batched_joint.py",
+      "source_sha256": "9e549b97ef8385faa0519f8592da688cc70a98f70d1457881bdb35787a556528",
+      "sha256": "9e549b97ef8385faa0519f8592da688cc70a98f70d1457881bdb35787a556528",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/batched_objects.py",
+      "destination": "src/g3r/inference/pipeline/batched_objects.py",
+      "source_sha256": "8766b2514c58a669d26035e883e9a4542fbacd0ed8bcf2af19c655ee3e41ed5c",
+      "sha256": "865d1ab532a76389fbccda870bafa824648809721a36a6cf8e2a017376e407cb",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/batched_sparse_candidate.py",
+      "destination": "src/g3r/inference/pipeline/batched_sparse_candidate.py",
+      "source_sha256": "6eba9ee2e6ded148e845a6c7309ca6974415ff17675bd5662f1c3293cc448fe5",
+      "sha256": "3b3d24383f359037c5433aacd0af638913b0bfe57a21b30dd9e640bb518ea17b",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/cached_lora.py",
+      "destination": "src/g3r/inference/pipeline/cached_lora.py",
+      "source_sha256": "d66b77baaaeffacb9aaf07e87c9a59feb75735b2c4d224737372af2026e6abaa",
+      "sha256": "d66b77baaaeffacb9aaf07e87c9a59feb75735b2c4d224737372af2026e6abaa",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/centered64.py",
+      "destination": "src/g3r/inference/pipeline/centered64.py",
+      "source_sha256": "b4c105e24a2b180bea724030f6c90e31d364a4e0347afac9f6d2c17e5c8af9f1",
+      "sha256": "469f54f9db2e90ea522f708d2b764c683e2bb0e5ace6c049ce5018e8cbcd03e9",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/checkpoint_hash.py",
+      "destination": "src/g3r/inference/pipeline/checkpoint_hash.py",
+      "source_sha256": "c0fcbccc94305c3d88d5325bec65a93049b573e7cb470604fc8661ca68af0c23",
+      "sha256": "c0fcbccc94305c3d88d5325bec65a93049b573e7cb470604fc8661ca68af0c23",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/cli.py",
+      "destination": "src/g3r/inference/pipeline/cli.py",
+      "source_sha256": "f467107ebca79e8d87ec268549c25b05fd9c53c349df33f39ad7afcefd0a4bca",
+      "sha256": "eb6931dab669a5f0ac8eaf2161b4dff78c105f82cf80adb02ecdc470ceaad8d4",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/clip_boundary.cpp",
+      "destination": "src/g3r/inference/pipeline/clip_boundary.cpp",
+      "source_sha256": "6a4d9ee8cb22870c9279be5d1821d5e1a3329c9aea4008ec881d484b61379736",
+      "sha256": "6a4d9ee8cb22870c9279be5d1821d5e1a3329c9aea4008ec881d484b61379736",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/common.py",
+      "destination": "src/g3r/inference/pipeline/common.py",
+      "source_sha256": "5c045007deed79765ddd360680a2ba65fddfb2cf6359fc8a09601f053a242b8b",
+      "sha256": "18dc44c9edbd76dc99b60d4386a7dd900a917252626a6063046a94c93637d817",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/compact_clip.py",
+      "destination": "src/g3r/inference/pipeline/compact_clip.py",
+      "source_sha256": "e8edcc0745a14d61a919e311c121223128908808acc9366f5ecdb126e146317b",
+      "sha256": "b3f4b8c8ac90daf38b4d501b4f2f4eb78c3aa4e040a5a82800dc0a1b68fe242b",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/compiled_clip.py",
+      "destination": "src/g3r/inference/pipeline/compiled_clip.py",
+      "source_sha256": "600857d70f2ba411db6fb5f062ca28e2fbfead89274225c1a0170753a7b7d666",
+      "sha256": "600857d70f2ba411db6fb5f062ca28e2fbfead89274225c1a0170753a7b7d666",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/condition_cache_storage.py",
+      "destination": "src/g3r/inference/pipeline/condition_cache_storage.py",
+      "source_sha256": "87bcdc086e599801883b22588b03c417dcd1be83ad7c11982e4666b1a382bf5b",
+      "sha256": "5da9aac30e91cd7a4e1732fe7ef82676fdd85c24453231358bfa73fc4b3c283f",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/data.py",
+      "destination": "src/g3r/inference/pipeline/data.py",
+      "source_sha256": "6443e42216c5da74f55644d3c42b0b7db71b1757a1a7fe91807de81dbf6091ed",
+      "sha256": "0ff47c9fc205576d10cd6402fcf8c6a21e7a563274627b95de152a779a8876e7",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/decoded_shape_reuse.py",
+      "destination": "src/g3r/inference/pipeline/decoded_shape_reuse.py",
+      "source_sha256": "ab2cdb312636f09908610c530eba7c2a97940610f6769f7050b6b9d58e08a2ab",
+      "sha256": "db576450a7b73d4e09b15bdd0dccb9dbe52fe330fa8c34a06c26ea969cfa40fa",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/delivery.py",
+      "destination": "src/g3r/inference/pipeline/delivery.py",
+      "source_sha256": "e496827504f0e232518e854b9959bb5784971998bd8179c71a2118eec441e436",
+      "sha256": "e496827504f0e232518e854b9959bb5784971998bd8179c71a2118eec441e436",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/dynamic_pbr.py",
+      "destination": "src/g3r/inference/pipeline/dynamic_pbr.py",
+      "source_sha256": "dc1142864c59f10ad0358f633c4319e67d266d983f74818418b856e06ef5e79a",
+      "sha256": "dc1142864c59f10ad0358f633c4319e67d266d983f74818418b856e06ef5e79a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/empty_decode.py",
+      "destination": "src/g3r/inference/pipeline/empty_decode.py",
+      "source_sha256": "b71a6e55bbd4eb418fdd79c648fc993618e407148c93bff0bd984acb31d5a752",
+      "sha256": "b71a6e55bbd4eb418fdd79c648fc993618e407148c93bff0bd984acb31d5a752",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exact_dense_ops.py",
+      "destination": "src/g3r/inference/pipeline/exact_dense_ops.py",
+      "source_sha256": "5bfef86dd3071399c862e0d0e689d23dde225483f78a06ed806dbb098eedf245",
+      "sha256": "0e390a32c56d695d8ec22cb4558d5d489c80162785e119b00c719c66b55ce03b",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exact_modulation.py",
+      "destination": "src/g3r/inference/pipeline/exact_modulation.py",
+      "source_sha256": "1f2ce96c48fcf77783ed099570214f59c9310e918a5700b6f03c68df8441f69c",
+      "sha256": "5a6e530c4166237869af7a06b51d02ec8503ecf54b1ad4ec2bfa8e7c6a22e9f3",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exact_pointwise.py",
+      "destination": "src/g3r/inference/pipeline/exact_pointwise.py",
+      "source_sha256": "a563be6fe12eef2348e6c3c496ff27c44a58835ad3940fe4df8f35a7595363e8",
+      "sha256": "de129b0fea78fa0f89f71cb0eee0bad7c81ad6b4aaac5811ff13debb06a65d3e",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exact_rms_candidate.py",
+      "destination": "src/g3r/inference/pipeline/exact_rms_candidate.py",
+      "source_sha256": "c4c2432cc2340507befdb72c94b2cd302aba3a83bea8fb869a2f76c8b62250fe",
+      "sha256": "3eefb5e91fa55a0a0fb881f0d088d358fde88f40b260a76f70b2167cf45d7145",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exact_rotary_candidate.py",
+      "destination": "src/g3r/inference/pipeline/exact_rotary_candidate.py",
+      "source_sha256": "0e88bd0c80b0146edd59e3066e49636944541f95275474f885b79d522698970d",
+      "sha256": "907a5ad40bfe0e0cf3339f473e1b2a2507fc9c47f6849013c3fb4dd12c115022",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/exports.py",
+      "destination": "src/g3r/inference/pipeline/exports.py",
+      "source_sha256": "db3f08f4c6083701d07cc475cfdbd341566232376946616bb040719f04c923fd",
+      "sha256": "9396b6adb1c9d42857a9c5ce1d0eb3549cf5c8398a0245472332f2a02ea0c249",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/fast_pipeline.py",
+      "destination": "src/g3r/inference/pipeline/fast_pipeline.py",
+      "source_sha256": "39b0cbbb954e87b4be06caee3bac30e529f519f62bce47c7608e3387638a2318",
+      "sha256": "7b9877a8d8b2c9046894e6c3dae25ec262a7c7ed266ee806ce77e21f3acce320",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/features.py",
+      "destination": "src/g3r/inference/pipeline/features.py",
+      "source_sha256": "ec536d0004478865623d2c9d606807de8ef5e204e7f17fcf3d65e3e21cb5cf67",
+      "sha256": "4d20f34879eeb7585bc157d48474d30053be46732223f5fcd57d999ce5478528",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/geometry.py",
+      "destination": "src/g3r/inference/pipeline/geometry.py",
+      "source_sha256": "aa6d88bf348765384ebc9f7b60097fbe6106702070254910065183d174e038a9",
+      "sha256": "db8d86f1c096779d7d82bad37aedefc40fc2487b27568c7c90ec4c2d06c02940",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/glb_merge.py",
+      "destination": "src/g3r/inference/pipeline/glb_merge.py",
+      "source_sha256": "c5259f6c46dd9c0e536b4465e19a515cc3fba823a896502027ef8b0f58e17860",
+      "sha256": "c5259f6c46dd9c0e536b4465e19a515cc3fba823a896502027ef8b0f58e17860",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/grouped_interleaved_objects.py",
+      "destination": "src/g3r/inference/pipeline/grouped_interleaved_objects.py",
+      "source_sha256": "5b8d46f516190ec2b635b9ea90ae87470816b15119474d4f3f5480cec853deab",
+      "sha256": "e3b661de7fd4d98218fdf3edbb5e00271772c60529b691b8849f8cfd5974d741",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/interleaved_objects.py",
+      "destination": "src/g3r/inference/pipeline/interleaved_objects.py",
+      "source_sha256": "fd55f5b5f1dc818aba141eb901cca83b47ad06526d9f5464ead1f36d6ad3b6b1",
+      "sha256": "46656aff9512443ca82edb6daa2f5547d291cc7fb3988835f0cd33a047ebe670",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/interpolate_exact.cpp",
+      "destination": "src/g3r/inference/pipeline/interpolate_exact.cpp",
+      "source_sha256": "0ae58fa11509abb2c9b645905f021149b07679e64a2460e981ff0c5c4e85ca20",
+      "sha256": "0ae58fa11509abb2c9b645905f021149b07679e64a2460e981ff0c5c4e85ca20",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/interpolate_exact.py",
+      "destination": "src/g3r/inference/pipeline/interpolate_exact.py",
+      "source_sha256": "8e1b96c4f11d22ff1b0765adc08d287d6dd176392b36ca5094796160071657b5",
+      "sha256": "8e1b96c4f11d22ff1b0765adc08d287d6dd176392b36ca5094796160071657b5",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/lossless_png.py",
+      "destination": "src/g3r/inference/pipeline/lossless_png.py",
+      "source_sha256": "4d8577cc813521d94d8282f0334b05474015dc990838ac3577cab4be23b46502",
+      "sha256": "4d8577cc813521d94d8282f0334b05474015dc990838ac3577cab4be23b46502",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/mesh_publish.py",
+      "destination": "src/g3r/inference/pipeline/mesh_publish.py",
+      "source_sha256": "03aa2be487cd6ddc8071787a35e1fcde6f8ba7aed6d3d3c5874397cfa28749d7",
+      "sha256": "03aa2be487cd6ddc8071787a35e1fcde6f8ba7aed6d3d3c5874397cfa28749d7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/models.py",
+      "destination": "src/g3r/inference/pipeline/models.py",
+      "source_sha256": "f0ab2e348fa19bd6835f30b09e7e5f0928890ab58f11137cfe36d4b71bd81e58",
+      "sha256": "9c74917279e20046f4c145b95d608ab85c6fa25a41c9e65c9d88602174352908",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/observed_stream.py",
+      "destination": "src/g3r/inference/pipeline/observed_stream.py",
+      "source_sha256": "700ffda186bddd8f1320667db6a6fa5e62e5f8a368e0eef883a27fb9e3262fd6",
+      "sha256": "700ffda186bddd8f1320667db6a6fa5e62e5f8a368e0eef883a27fb9e3262fd6",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/overlap_encoding.py",
+      "destination": "src/g3r/inference/pipeline/overlap_encoding.py",
+      "source_sha256": "b59e5f3aba3021679203234fdb5a85312209d77c9e632f8d0ffeb44d2552959a",
+      "sha256": "b59e5f3aba3021679203234fdb5a85312209d77c9e632f8d0ffeb44d2552959a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/paired_pipeline.py",
+      "destination": "src/g3r/inference/pipeline/paired_pipeline.py",
+      "source_sha256": "bff9e0b6c1cb155533d03333505fdc8006a8c1818eb3a6868eb24c8334f60430",
+      "sha256": "3c57c962b6e195cbef9e03bb2079fe2f0512787bdd24f4980c7fde14434fe21b",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/parallel_crop.py",
+      "destination": "src/g3r/inference/pipeline/parallel_crop.py",
+      "source_sha256": "89e53a173a963771ca6600011e08cf68628df0371cc71c61bd579b5146a856f0",
+      "sha256": "89e53a173a963771ca6600011e08cf68628df0371cc71c61bd579b5146a856f0",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/parallel_delivery_candidate.py",
+      "destination": "src/g3r/inference/pipeline/parallel_delivery_candidate.py",
+      "source_sha256": "1fd0135d73b2ef7bea7dc830ed7ca2dc2fff803fbbfa6b3817dfe6f9e23abb76",
+      "sha256": "1fd0135d73b2ef7bea7dc830ed7ca2dc2fff803fbbfa6b3817dfe6f9e23abb76",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/performance.py",
+      "destination": "src/g3r/inference/pipeline/performance.py",
+      "source_sha256": "c5d7902e4bef7471b51af76b9334d02208ebdc9e68fb1d75d2013c78278fdcf8",
+      "sha256": "d77a256d7ea401fc078943d8a8bcc0215b108e5cacd0c0a9053acd0dacf07136",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/plain_copy.py",
+      "destination": "src/g3r/inference/pipeline/plain_copy.py",
+      "source_sha256": "481546c5420ee300af2f775cc94d6b21a5a009e1ede45f33996a8ec75db28c7c",
+      "sha256": "481546c5420ee300af2f775cc94d6b21a5a009e1ede45f33996a8ec75db28c7c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/ply_merge.py",
+      "destination": "src/g3r/inference/pipeline/ply_merge.py",
+      "source_sha256": "ba985caa52d988afc6b50dbf65eae658825b6edc17dc754faffb97b1efd4ae7e",
+      "sha256": "ba985caa52d988afc6b50dbf65eae658825b6edc17dc754faffb97b1efd4ae7e",
+      "modified": false
+    },
+    {
+      "source": "projects/G3R/configs/inference/shape-model.json",
+      "destination": "src/g3r/inference/pipeline/shape-model.json",
+      "source_sha256": "1c7a792194b32c10e05a1eea9d7ab045c93af293c16f5e0c548b85b59d04549c",
+      "sha256": "1c7a792194b32c10e05a1eea9d7ab045c93af293c16f5e0c548b85b59d04549c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/shared_inputs.py",
+      "destination": "src/g3r/inference/pipeline/shared_inputs.py",
+      "source_sha256": "8011f07cb8997f600f5d6a34e86b2c59b9622096db3ff18b942376b1f8d199df",
+      "sha256": "8011f07cb8997f600f5d6a34e86b2c59b9622096db3ff18b942376b1f8d199df",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/sparse_kernel_cache.py",
+      "destination": "src/g3r/inference/pipeline/sparse_kernel_cache.py",
+      "source_sha256": "4ac6485d225ba569ec46fc36debb8c235f5ed7aed6f5b1dcf5905fb53385558b",
+      "sha256": "ffc5e4b3d1a48b93f72a91b378068a5b9c8a50f5102ff9b7e7dff8eb5b42bbc6",
+      "modified": true
+    },
+    {
+      "source": "projects/G3R/configs/inference/ss-model.json",
+      "destination": "src/g3r/inference/pipeline/ss-model.json",
+      "source_sha256": "fa8a3ef4b11283c3e2507128fc14c925adc3fec1ed36d59d37e0556c4b4c1b5f",
+      "sha256": "fa8a3ef4b11283c3e2507128fc14c925adc3fec1ed36d59d37e0556c4b4c1b5f",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/ss.py",
+      "destination": "src/g3r/inference/pipeline/ss.py",
+      "source_sha256": "01cc32e283e54dd5dab1ebe69238ce96cb460f162042eda81adad7b9972639a4",
+      "sha256": "97d11b36cbd67dec838fb8b4aa944da94ad7dfdc21098c889c8860928db66b8d",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/ss_graph.py",
+      "destination": "src/g3r/inference/pipeline/ss_graph.py",
+      "source_sha256": "2b608f7f8e291bed46b45cacfa5c781df53ae797fdaae3785857492e8e5d0250",
+      "sha256": "2b608f7f8e291bed46b45cacfa5c781df53ae797fdaae3785857492e8e5d0250",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/ss_helpers.py",
+      "destination": "src/g3r/inference/pipeline/ss_helpers.py",
+      "source_sha256": "1bfa0cf97100ee754d3c7180ec5adc79f4b32a2b6146bfc285eec33264a14905",
+      "sha256": "83b84eca9be430a10127cff67309850243e50c009fcf1165276e2d61a1cfb4ba",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/stages.py",
+      "destination": "src/g3r/inference/pipeline/stages.py",
+      "source_sha256": "330f244a0ecf6fd3060e0589116492a740646c7398e9418247a8109230ad9d0a",
+      "sha256": "7fd9f2d56846315d2884326684f8c4db65464ee2492dd4c0497a6049a09eee4c",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/storage_contract.py",
+      "destination": "src/g3r/inference/pipeline/storage_contract.py",
+      "source_sha256": "55c550fc1b5ff847ca064c4198be2e9e5f121370c09ce38435a5ee99a6c01f74",
+      "sha256": "55c550fc1b5ff847ca064c4198be2e9e5f121370c09ce38435a5ee99a6c01f74",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/texture_from_shape.py",
+      "destination": "src/g3r/inference/pipeline/texture_from_shape.py",
+      "source_sha256": "6d249d1fb3627a27811cc08e21c41cc43af5dd468fda8688e90eb7b9d416d309",
+      "sha256": "26c12c09301ebf226d9e2a8a8f82d99aa6e763168a9b2fe01806be375624b206",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/throughput_cache.py",
+      "destination": "src/g3r/inference/pipeline/throughput_cache.py",
+      "source_sha256": "874bea7c1ca082a044610e50be25f4ad2770f9fee1a0bc6624b7ec5e142db8a9",
+      "sha256": "4edb8121eb5451cd29e5572ebe00901b57d8674c7ab2b02ff156279268a15e34",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/split_checkpoint_20261026/shape64.py",
+      "destination": "src/g3r/inference/shape64.py",
+      "source_sha256": "7ecfcad83084a1ea822f3b9b5f1e643a211adf6835ed42176a2b9a2022a97ad0",
+      "sha256": "180931b35f2729af81da162c82c8eb9b49560b8b42ad2cc10adac0e8de314402",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/manual_three_20261119/inference.py",
+      "destination": "src/g3r/inference/single_image.py",
+      "source_sha256": "9ec31b822909a86d562a001eb46f36e4b2b76b676881003f526ef20fca8a8c03",
+      "sha256": "c9b518d16228fbee9d3f2db57ba750aa2b6235f6c54d8a020fb2da42b328bea0",
+      "modified": true,
+      "extracted": [
+        "prepare"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/__init__.py",
+      "destination": "src/g3r/models/__init__.py",
+      "source_sha256": "e810e2ce4aa8c7f0ad84754e1c209beca91a66f932294c613888921fa5318eda",
+      "sha256": "37355894abb06a1b95b8b3cb58a8d3c67d89be0998fd5f89cf4e3c51f43fe8eb",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/models/bbox14_full.py",
+      "destination": "src/g3r/models/bbox14_full.py",
+      "source_sha256": "6d1ab9e18a2b90529aca149f41afd155bf7c3d1d6ea58cf9883be60520872a3a",
+      "sha256": "6d1ab9e18a2b90529aca149f41afd155bf7c3d1d6ea58cf9883be60520872a3a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sc_vaes/fdg_vae.py",
+      "destination": "src/g3r/models/sc_vaes/fdg_vae.py",
+      "source_sha256": "5fb0ca6dde4ddd24e7c36dbe9f60c3846949735d2b8ac6ba0078aa4144a2ec76",
+      "sha256": "5fb0ca6dde4ddd24e7c36dbe9f60c3846949735d2b8ac6ba0078aa4144a2ec76",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sc_vaes/sparse_unet_vae.py",
+      "destination": "src/g3r/models/sc_vaes/sparse_unet_vae.py",
+      "source_sha256": "33e923108efad430b62b324a81bc6a656fe2156074057229622a83db7daa3ef6",
+      "sha256": "33e923108efad430b62b324a81bc6a656fe2156074057229622a83db7daa3ef6",
+      "modified": false
+    },
+    {
+      "source": "projects/reverse_genrecon_texture_20261006/genrecon/models/shape_tsdf_observed_flow.py",
+      "destination": "src/g3r/models/shape_tsdf_observed_flow.py",
+      "source_sha256": "50de5c26c7175d9311c69366671326e433bef73a91969b6b27790ea5d98e0ba5",
+      "sha256": "50de5c26c7175d9311c69366671326e433bef73a91969b6b27790ea5d98e0ba5",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/models/sparse_elastic_mixin.py",
+      "destination": "src/g3r/models/sparse_elastic_mixin.py",
+      "source_sha256": "936567d5481dd1f6a9e4689961749f95450bd98a8a871dc9913d9437e5f4c2b2",
+      "sha256": "936567d5481dd1f6a9e4689961749f95450bd98a8a871dc9913d9437e5f4c2b2",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/models/sparse_structure_bbox12_concat64.py",
+      "destination": "src/g3r/models/sparse_structure_bbox12_concat64.py",
+      "source_sha256": "c7d136fe07fb1d5c1ab0b57653a1343560c31480e741c74e4f8aa88a32abdd3d",
+      "sha256": "c7d136fe07fb1d5c1ab0b57653a1343560c31480e741c74e4f8aa88a32abdd3d",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sparse_structure_bbox_tsdf_flow.py",
+      "destination": "src/g3r/models/sparse_structure_bbox_tsdf_flow.py",
+      "source_sha256": "578d119ba1686550abaf2b50075bdda788b50dc8c348791a03cb3cdd255771dc",
+      "sha256": "578d119ba1686550abaf2b50075bdda788b50dc8c348791a03cb3cdd255771dc",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sparse_structure_bbox_tsdf_obs_flow.py",
+      "destination": "src/g3r/models/sparse_structure_bbox_tsdf_obs_flow.py",
+      "source_sha256": "3044f1fd6e5318c098f84c78052d742017d49bb0ad7b9f8743a8fb437b57f0ae",
+      "sha256": "3044f1fd6e5318c098f84c78052d742017d49bb0ad7b9f8743a8fb437b57f0ae",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/models/sparse_structure_centered64_flow.py",
+      "destination": "src/g3r/models/sparse_structure_centered64_flow.py",
+      "source_sha256": "fb73cc763c8242bc9576a88c4301029663d4f572c6f85cf03d63e4679ae7d404",
+      "sha256": "fb73cc763c8242bc9576a88c4301029663d4f572c6f85cf03d63e4679ae7d404",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sparse_structure_flow.py",
+      "destination": "src/g3r/models/sparse_structure_flow.py",
+      "source_sha256": "c094809b7660df0529917f0ec67bce0414b2c92c2cc29e64c5604818aecf2225",
+      "sha256": "c094809b7660df0529917f0ec67bce0414b2c92c2cc29e64c5604818aecf2225",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/models/sparse_structure_observed_concat.py",
+      "destination": "src/g3r/models/sparse_structure_observed_concat.py",
+      "source_sha256": "8063933c587af274d7ea25c8f3c87d237329624459ba9d920d3858179d959287",
+      "sha256": "8063933c587af274d7ea25c8f3c87d237329624459ba9d920d3858179d959287",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/models/sparse_structure_observed_concat64.py",
+      "destination": "src/g3r/models/sparse_structure_observed_concat64.py",
+      "source_sha256": "19de5c37cdbe6debafa2ee25364dc977f954a6963483eb1ae3aca690e46ae465",
+      "sha256": "19de5c37cdbe6debafa2ee25364dc977f954a6963483eb1ae3aca690e46ae465",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/sparse_structure_vae.py",
+      "destination": "src/g3r/models/sparse_structure_vae.py",
+      "source_sha256": "6014cc57e146c415d5ec7c95957d8a6385a62f9cf6ae66ca8bfc97fb081bf00e",
+      "sha256": "6014cc57e146c415d5ec7c95957d8a6385a62f9cf6ae66ca8bfc97fb081bf00e",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/models/structured_latent_flow.py",
+      "destination": "src/g3r/models/structured_latent_flow.py",
+      "source_sha256": "cdb972d47e6bff6b59e009892d697ae35871a8e4212cc6592211c49cd09bd264",
+      "sha256": "cdb972d47e6bff6b59e009892d697ae35871a8e4212cc6592211c49cd09bd264",
+      "modified": false
+    },
+    {
+      "source": "projects/reverse_genrecon_texture_20261006/genrecon/models/texture_tsdf_observed_flow.py",
+      "destination": "src/g3r/models/texture_tsdf_observed_flow.py",
+      "source_sha256": "9d3ce11eabb18becc40c6a848f125d535b17a5a8016724e461632d153297ce91",
+      "sha256": "9d3ce11eabb18becc40c6a848f125d535b17a5a8016724e461632d153297ce91",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/attention/__init__.py",
+      "destination": "src/g3r/modules/attention/__init__.py",
+      "source_sha256": "4c5f3198d57cd203e4bd4e4e7de435b658669f72cc4d38ab8adf051104d713cc",
+      "sha256": "4c5f3198d57cd203e4bd4e4e7de435b658669f72cc4d38ab8adf051104d713cc",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/attention/config.py",
+      "destination": "src/g3r/modules/attention/config.py",
+      "source_sha256": "1c98a66883033db7015a2555f8079dcb0e0f1f167816e241f8a2ebaf4edb01a2",
+      "sha256": "1c98a66883033db7015a2555f8079dcb0e0f1f167816e241f8a2ebaf4edb01a2",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/attention/full_attn.py",
+      "destination": "src/g3r/modules/attention/full_attn.py",
+      "source_sha256": "bfc142ef9ae6d27be6a2efe5aa77e567de27ee164ae91ee229619a325aacfbd1",
+      "sha256": "bfc142ef9ae6d27be6a2efe5aa77e567de27ee164ae91ee229619a325aacfbd1",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/attention/modules.py",
+      "destination": "src/g3r/modules/attention/modules.py",
+      "source_sha256": "7e75fef284477b333ba9ea3f9fe2cd69d6ec14fdcc5f068b47a7489bd087de40",
+      "sha256": "7e75fef284477b333ba9ea3f9fe2cd69d6ec14fdcc5f068b47a7489bd087de40",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/attention/rope.py",
+      "destination": "src/g3r/modules/attention/rope.py",
+      "source_sha256": "187fb33103b31b53c9ec2bbd5ecb6791e4eef1e2c20e94c9e434a80cdd2e6ba0",
+      "sha256": "187fb33103b31b53c9ec2bbd5ecb6791e4eef1e2c20e94c9e434a80cdd2e6ba0",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/cond_3D/__init__.py",
+      "destination": "src/g3r/modules/cond_3D/__init__.py",
+      "source_sha256": "bbab015b36efaf237c330d8d6b6de3ea4e5a3390e5671250a1ad72d3422e80a7",
+      "sha256": "bbab015b36efaf237c330d8d6b6de3ea4e5a3390e5671250a1ad72d3422e80a7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/cond_3D/aggregation_net.py",
+      "destination": "src/g3r/modules/cond_3D/aggregation_net.py",
+      "source_sha256": "1b244a3e994da775421ef9ff032757fbb7e6785f5a045a2ef38c585c90d9ef7e",
+      "sha256": "1b244a3e994da775421ef9ff032757fbb7e6785f5a045a2ef38c585c90d9ef7e",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/cond_3D/projection.py",
+      "destination": "src/g3r/modules/cond_3D/projection.py",
+      "source_sha256": "2e31cf19cf18f0a2cf81a44ec3c5d164042d5eabeca6fe0c281a0b940d7f2519",
+      "sha256": "2e31cf19cf18f0a2cf81a44ec3c5d164042d5eabeca6fe0c281a0b940d7f2519",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/cond_3D/sparse_aggregation_net.py",
+      "destination": "src/g3r/modules/cond_3D/sparse_aggregation_net.py",
+      "source_sha256": "36dc8b6fc68a19541dcf3a0e1bcca2121a1c17bfcced6a221178a3a4f966f554",
+      "sha256": "36dc8b6fc68a19541dcf3a0e1bcca2121a1c17bfcced6a221178a3a4f966f554",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/cond_3D/sparse_projection.py",
+      "destination": "src/g3r/modules/cond_3D/sparse_projection.py",
+      "source_sha256": "8f286044635a3ac9d418ecb8ad1d35e30be010d5d79dce780f9cb6ec656d6117",
+      "sha256": "8f286044635a3ac9d418ecb8ad1d35e30be010d5d79dce780f9cb6ec656d6117",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/image_feature_extractor.py",
+      "destination": "src/g3r/modules/image_feature_extractor.py",
+      "source_sha256": "e0b934808bbc7b3563de3d39a9a7b5b1dc7afe20076cdace0e9f45e5230816b7",
+      "sha256": "e0b934808bbc7b3563de3d39a9a7b5b1dc7afe20076cdace0e9f45e5230816b7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/lora.py",
+      "destination": "src/g3r/modules/lora.py",
+      "source_sha256": "3e6c7e8d9d9b53efa30f7954432d351571c930f507cb8c677b60c656c5dc240b",
+      "sha256": "3e6c7e8d9d9b53efa30f7954432d351571c930f507cb8c677b60c656c5dc240b",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/norm.py",
+      "destination": "src/g3r/modules/norm.py",
+      "source_sha256": "98a295a764627dc4824cf5f4beae55fa674da047b5d8b490bf4461967592bc61",
+      "sha256": "98a295a764627dc4824cf5f4beae55fa674da047b5d8b490bf4461967592bc61",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/__init__.py",
+      "destination": "src/g3r/modules/sparse/__init__.py",
+      "source_sha256": "4bd74f36e19e5a5f839eec9f8fc475ce17ed969b8241cbd1400e6054a8ee7ef0",
+      "sha256": "4bd74f36e19e5a5f839eec9f8fc475ce17ed969b8241cbd1400e6054a8ee7ef0",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/attention/__init__.py",
+      "destination": "src/g3r/modules/sparse/attention/__init__.py",
+      "source_sha256": "f2678691b0cf003fab66489e362e44d7174d64b2b7283a966877711c73e60ee8",
+      "sha256": "f2678691b0cf003fab66489e362e44d7174d64b2b7283a966877711c73e60ee8",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/attention/full_attn.py",
+      "destination": "src/g3r/modules/sparse/attention/full_attn.py",
+      "source_sha256": "9818065b11f09318fd32a9bb8668e5b4e3e9423724b4dd49a62a91fb02879ff1",
+      "sha256": "c4e51b60bf42b276c905f4b3ac841244d3faef5131b547a7e259a8e2a0187657",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/attention/modules.py",
+      "destination": "src/g3r/modules/sparse/attention/modules.py",
+      "source_sha256": "de818b069a330e8cf4590b2cfc141eb53937307a31313046db214379228275a3",
+      "sha256": "de818b069a330e8cf4590b2cfc141eb53937307a31313046db214379228275a3",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/attention/rope.py",
+      "destination": "src/g3r/modules/sparse/attention/rope.py",
+      "source_sha256": "0f85a78ac26fe2172552081e2f5e8ae88e5f647a15dae56c873bd0f424fce03c",
+      "sha256": "0f85a78ac26fe2172552081e2f5e8ae88e5f647a15dae56c873bd0f424fce03c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/attention/windowed_attn.py",
+      "destination": "src/g3r/modules/sparse/attention/windowed_attn.py",
+      "source_sha256": "ea7ba1f463b0a287cd855a867c44d0c55720d859bbfe9ebe0a1d9ba72352d77c",
+      "sha256": "ea7ba1f463b0a287cd855a867c44d0c55720d859bbfe9ebe0a1d9ba72352d77c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/basic.py",
+      "destination": "src/g3r/modules/sparse/basic.py",
+      "source_sha256": "1ff799b6f79501e8298e7e346432f63cf1953c0a62e98737f71fd6c7b5481a57",
+      "sha256": "1ff799b6f79501e8298e7e346432f63cf1953c0a62e98737f71fd6c7b5481a57",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/config.py",
+      "destination": "src/g3r/modules/sparse/config.py",
+      "source_sha256": "6aee9b03ceaf80a1908d1fcdd0b3ce7a4da7f88ad516e8ed99521abeca94c9b2",
+      "sha256": "5b6c6866daeed0848dddda7d9fca7cd58d815241bf60d1ba1683180475aa03c1",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/__init__.py",
+      "destination": "src/g3r/modules/sparse/conv/__init__.py",
+      "source_sha256": "bb597a40e45aff64ffeeee19f5963c0f1bfc814aa90dc1db5626d7ec53b788ef",
+      "sha256": "bb597a40e45aff64ffeeee19f5963c0f1bfc814aa90dc1db5626d7ec53b788ef",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/config.py",
+      "destination": "src/g3r/modules/sparse/conv/config.py",
+      "source_sha256": "7b78edf883df2b7524786494cf689a1571ffe489f49d12ad6988d332c7d92a78",
+      "sha256": "7b78edf883df2b7524786494cf689a1571ffe489f49d12ad6988d332c7d92a78",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/conv.py",
+      "destination": "src/g3r/modules/sparse/conv/conv.py",
+      "source_sha256": "41fbfb527d79444710e00d87cc786a7d1059db6c1e289704e71de0ea7ab7e109",
+      "sha256": "41fbfb527d79444710e00d87cc786a7d1059db6c1e289704e71de0ea7ab7e109",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/conv_flex_gemm.py",
+      "destination": "src/g3r/modules/sparse/conv/conv_flex_gemm.py",
+      "source_sha256": "9562215703e94ed29e0f24202e5b0a2cbcee03fc5069478c6212519a80c9a1d8",
+      "sha256": "9562215703e94ed29e0f24202e5b0a2cbcee03fc5069478c6212519a80c9a1d8",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/conv_spconv.py",
+      "destination": "src/g3r/modules/sparse/conv/conv_spconv.py",
+      "source_sha256": "76c3dadee41d479cb5941e387886eba0120dc29bde6568b185fb669a8bd160e2",
+      "sha256": "76c3dadee41d479cb5941e387886eba0120dc29bde6568b185fb669a8bd160e2",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/conv/conv_torchsparse.py",
+      "destination": "src/g3r/modules/sparse/conv/conv_torchsparse.py",
+      "source_sha256": "b4f9d4b2ebc6d9579e21a1ef2a1fa91a49672bbfad0a9829ad697f21919cfebc",
+      "sha256": "b4f9d4b2ebc6d9579e21a1ef2a1fa91a49672bbfad0a9829ad697f21919cfebc",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/linear.py",
+      "destination": "src/g3r/modules/sparse/linear.py",
+      "source_sha256": "e0fa7ddbee85af77792d8cc0c1d42295e2b2279eabc16dea0257c602e4b9ca1f",
+      "sha256": "e0fa7ddbee85af77792d8cc0c1d42295e2b2279eabc16dea0257c602e4b9ca1f",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/nonlinearity.py",
+      "destination": "src/g3r/modules/sparse/nonlinearity.py",
+      "source_sha256": "1fa94fd708de14c3e4b0d25fbd02427971ae92f05340250d10a317efa92d1916",
+      "sha256": "1fa94fd708de14c3e4b0d25fbd02427971ae92f05340250d10a317efa92d1916",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/norm.py",
+      "destination": "src/g3r/modules/sparse/norm.py",
+      "source_sha256": "24ca1fd03bd20d5dc5a137836f28da93c08fa46299e2a85544ae3d56367e0674",
+      "sha256": "24ca1fd03bd20d5dc5a137836f28da93c08fa46299e2a85544ae3d56367e0674",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/spatial/__init__.py",
+      "destination": "src/g3r/modules/sparse/spatial/__init__.py",
+      "source_sha256": "269a147eea3347ce4321c430d51288f44c4c64f4c829ecc46de7ec8e84b67dda",
+      "sha256": "269a147eea3347ce4321c430d51288f44c4c64f4c829ecc46de7ec8e84b67dda",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/spatial/basic.py",
+      "destination": "src/g3r/modules/sparse/spatial/basic.py",
+      "source_sha256": "b55945e87cc72af3051c06a817f2da7c815d4cbc893fbfc3950db6094aa222d4",
+      "sha256": "b55945e87cc72af3051c06a817f2da7c815d4cbc893fbfc3950db6094aa222d4",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/spatial/spatial2channel.py",
+      "destination": "src/g3r/modules/sparse/spatial/spatial2channel.py",
+      "source_sha256": "3d21bc8730ed8f627b8ba29edc5eb51caf084e93a0e7c86a3a9bf9f2cea36aaf",
+      "sha256": "3d21bc8730ed8f627b8ba29edc5eb51caf084e93a0e7c86a3a9bf9f2cea36aaf",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/transformer/__init__.py",
+      "destination": "src/g3r/modules/sparse/transformer/__init__.py",
+      "source_sha256": "e8cafd2f42cc723c9a89ee96b6baa4cb2e0c6ff8531c4546cacd4666b1ff174e",
+      "sha256": "e8cafd2f42cc723c9a89ee96b6baa4cb2e0c6ff8531c4546cacd4666b1ff174e",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/transformer/blocks.py",
+      "destination": "src/g3r/modules/sparse/transformer/blocks.py",
+      "source_sha256": "0aa787b91b3bec52dc86d29590f2c708201d36ae1dec35df1d54db0742e33cab",
+      "sha256": "0aa787b91b3bec52dc86d29590f2c708201d36ae1dec35df1d54db0742e33cab",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/sparse/transformer/modulated.py",
+      "destination": "src/g3r/modules/sparse/transformer/modulated.py",
+      "source_sha256": "7e858a28320fd1f634890271a101a7156d4e15b974d914a67cae97b89fe5fb79",
+      "sha256": "7e858a28320fd1f634890271a101a7156d4e15b974d914a67cae97b89fe5fb79",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/spatial.py",
+      "destination": "src/g3r/modules/spatial.py",
+      "source_sha256": "b75ea4d71aa48c5b6a660b0756a1a3653bca69e6615f8c78bc3669ebd2620493",
+      "sha256": "b75ea4d71aa48c5b6a660b0756a1a3653bca69e6615f8c78bc3669ebd2620493",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/transformer/__init__.py",
+      "destination": "src/g3r/modules/transformer/__init__.py",
+      "source_sha256": "e8cafd2f42cc723c9a89ee96b6baa4cb2e0c6ff8531c4546cacd4666b1ff174e",
+      "sha256": "e8cafd2f42cc723c9a89ee96b6baa4cb2e0c6ff8531c4546cacd4666b1ff174e",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/transformer/blocks.py",
+      "destination": "src/g3r/modules/transformer/blocks.py",
+      "source_sha256": "eb406c3a47706ea100558c3338f969e74e4e0c24b5d8b16319377281d84e0d40",
+      "sha256": "eb406c3a47706ea100558c3338f969e74e4e0c24b5d8b16319377281d84e0d40",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/transformer/modulated.py",
+      "destination": "src/g3r/modules/transformer/modulated.py",
+      "source_sha256": "b5f00119c65f89fe860d32bc42431079830cb2ba26fdf23ea96d7ac1d00f71ee",
+      "sha256": "b5f00119c65f89fe860d32bc42431079830cb2ba26fdf23ea96d7ac1d00f71ee",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/modules/utils.py",
+      "destination": "src/g3r/modules/utils.py",
+      "source_sha256": "5aa3eb194672201f0a415037026a33ed0abc09716a828078ab2a8319fa562dbd",
+      "sha256": "5aa3eb194672201f0a415037026a33ed0abc09716a828078ab2a8319fa562dbd",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/__init__.py",
+      "destination": "src/g3r/pipelines/__init__.py",
+      "source_sha256": "38d2a7ed47dd3427c76a523f87a5228cf298f885ca0526ed46abf9d495cb0ad9",
+      "sha256": "38d2a7ed47dd3427c76a523f87a5228cf298f885ca0526ed46abf9d495cb0ad9",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/base.py",
+      "destination": "src/g3r/pipelines/base.py",
+      "source_sha256": "e0cfa796eddc4c99f186f8796d3b191af8975cad03cdf2d6e6fb668433f2c3e6",
+      "sha256": "e0cfa796eddc4c99f186f8796d3b191af8975cad03cdf2d6e6fb668433f2c3e6",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/full_scene_images_to_3d.py",
+      "destination": "src/g3r/pipelines/full_scene_images_to_3d.py",
+      "source_sha256": "664dd69d32a9af7f8f4b20117a17a7cad3773b01a86c96e14cf6d9491f8dfe19",
+      "sha256": "664dd69d32a9af7f8f4b20117a17a7cad3773b01a86c96e14cf6d9491f8dfe19",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/images_to_3d.py",
+      "destination": "src/g3r/pipelines/images_to_3d.py",
+      "source_sha256": "bc638e6ba381eac77c5b26be25fe7abc0f1d5f70c96816c3ccd1126781902dd4",
+      "sha256": "bc638e6ba381eac77c5b26be25fe7abc0f1d5f70c96816c3ccd1126781902dd4",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/joint_decode.py",
+      "destination": "src/g3r/pipelines/joint_decode.py",
+      "source_sha256": "60eac384cef68ee6fa787af264fa34c837c1af1c8e1cc047cb0daf2bafe060c9",
+      "sha256": "60eac384cef68ee6fa787af264fa34c837c1af1c8e1cc047cb0daf2bafe060c9",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/__init__.py",
+      "destination": "src/g3r/pipelines/samplers/__init__.py",
+      "source_sha256": "b1dee0e56352745cc4bbd5d7b8d8877f733589a1493b9d7958c9f2baafbb6409",
+      "sha256": "b1dee0e56352745cc4bbd5d7b8d8877f733589a1493b9d7958c9f2baafbb6409",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/base.py",
+      "destination": "src/g3r/pipelines/samplers/base.py",
+      "source_sha256": "e734f4b8f0e55c7df09373fd9e023766e9f66fb14ff0d34fc8cb66bc50f7ca16",
+      "sha256": "e734f4b8f0e55c7df09373fd9e023766e9f66fb14ff0d34fc8cb66bc50f7ca16",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/classifier_free_guidance_mixin.py",
+      "destination": "src/g3r/pipelines/samplers/classifier_free_guidance_mixin.py",
+      "source_sha256": "cc95e3dea3a03cbfa15f14881159e69db4da70cd1ac8f83628cb954ed40b98c7",
+      "sha256": "cc95e3dea3a03cbfa15f14881159e69db4da70cd1ac8f83628cb954ed40b98c7",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/flow_euler.py",
+      "destination": "src/g3r/pipelines/samplers/flow_euler.py",
+      "source_sha256": "ee2fbf609306c105e25fbd4a1a894f2df3602705c629ad99eadaecefeab7df6d",
+      "sha256": "ee2fbf609306c105e25fbd4a1a894f2df3602705c629ad99eadaecefeab7df6d",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/guidance_interval_mixin.py",
+      "destination": "src/g3r/pipelines/samplers/guidance_interval_mixin.py",
+      "source_sha256": "4e6109bad85a4a8846fe857db6870d1fda72d60a0f34ebb76f255ca4ae35d480",
+      "sha256": "4e6109bad85a4a8846fe857db6870d1fda72d60a0f34ebb76f255ca4ae35d480",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/samplers/multi_diff_orchestrator.py",
+      "destination": "src/g3r/pipelines/samplers/multi_diff_orchestrator.py",
+      "source_sha256": "1ffa1783b08eb9554a40391818b8e5be14455951ea44e79c86ef75014fc36e9b",
+      "sha256": "1ffa1783b08eb9554a40391818b8e5be14455951ea44e79c86ef75014fc36e9b",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/setup_utils.py",
+      "destination": "src/g3r/pipelines/setup_utils.py",
+      "source_sha256": "d9a8d24ae2fc5b19736122ef6a249bd03e49459fd7108c829a8e43b5cde8bfeb",
+      "sha256": "f1bc225f7b714e55cb52a10491199b5924f29a06fd36bf3e5dcae455bb6bbc72",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/pipelines/types.py",
+      "destination": "src/g3r/pipelines/types.py",
+      "source_sha256": "30fbd7c3a4c18d10afa76f89646cf6fceb17bff8d3bbfa1f7cf5e8edb7eef463",
+      "sha256": "30fbd7c3a4c18d10afa76f89646cf6fceb17bff8d3bbfa1f7cf5e8edb7eef463",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/common.py",
+      "destination": "src/g3r/preparation/bbox12/common.py",
+      "source_sha256": "2ea8e27616f1f3973d94d1ae7eef7cbb66649fe0141b9866d73c6c96db2e9e83",
+      "sha256": "9eb47f4ee0f77fdd983303582cd29194f0839684413192c818dbdf17c424a3ed",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/directory_lock.py",
+      "destination": "src/g3r/preparation/bbox12/directory_lock.py",
+      "source_sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/geometry.py",
+      "destination": "src/g3r/preparation/bbox12/geometry.py",
+      "source_sha256": "630c76b6ec203b5772993ef580f6e9d6a8c360dfec71e26a3acb805e2e625727",
+      "sha256": "630c76b6ec203b5772993ef580f6e9d6a8c360dfec71e26a3acb805e2e625727",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/launch.py",
+      "destination": "src/g3r/preparation/bbox12/launch.py",
+      "source_sha256": "2c050f9b92ff39198c56ffe8429d0f0013c46cf61ca2dce72db8df1ab2a85200",
+      "sha256": "a59ba2e95bb9be7c34fd436373c2f1f082147903fbc753e9ffdf8ba1b17d1d27",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/local_smoke.py",
+      "destination": "src/g3r/preparation/bbox12/local_smoke.py",
+      "source_sha256": "65992aebf30d8ed6eadea21d2c83b7548fff01d716b49920254e4a328f67d2d9",
+      "sha256": "e4398054f59edca22fe45e0e0c35fff5035110bc2114009a5c392f86d4c85d5f",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/sample_reader.py",
+      "destination": "src/g3r/preparation/bbox12/sample_reader.py",
+      "source_sha256": "7aabfc7b1e7857fffc1ee6f2e76e40685b786ffdef6d20a110225c2e79a27fe3",
+      "sha256": "2b397a8ee7799efd704e380e2e69593f19ffefdb5929822d304fe59e722a94bd",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_signed64_prepare_train_20261031_r2/data/worker.py",
+      "destination": "src/g3r/preparation/bbox12/worker.py",
+      "source_sha256": "e0a94c5a4249ff049963e8399477318028ae7f9aaae553ef5315d95d815b5bf3",
+      "sha256": "2e08e4a4344caf2f4be4e5614644e06e5d1865472f3c0b0f9de07f729db86614",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/scene_preparation/source_chunks.py",
+      "destination": "src/g3r/preparation/chunk_layout.py",
+      "source_sha256": "2208e7cfbb1ed32a217f358ab2501421e373b7c90b00fa960c57b708e78fead6",
+      "sha256": "e7734591c9cc89397a4bb141ec0e1fcb00235b8d4ef017f5d63e89d13f5638fc",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/depth_sensor_augmentation.py",
+      "destination": "src/g3r/preparation/depth/augmentation.py",
+      "source_sha256": "7e99f282501538862914a7c98a93a6a7dd3d3a2e25476e50e0aca713453b1dee",
+      "sha256": "788e81ba59a31ed95e11e12ee05302217a4b4fcd4db150df0cc294bdaa3a8299",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/depth_detail_loss.py",
+      "destination": "src/g3r/preparation/depth/detail_loss.py",
+      "source_sha256": "d925e6aa5c7ec58482c47f12d0f113bb1b1c97fcf807b4b508c757b994e465f2",
+      "sha256": "41c5916ecc0ec3f92b249115810f10ea0eff5ec37ec28499408b25bcad080ac6",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/augment_full_room_depths.py",
+      "destination": "src/g3r/preparation/depth/resampling.py",
+      "source_sha256": "7fcdfdbc002b3b311d9147b5fa21ef8c802ebe21edb651f23a3fa2f9d9ce0978",
+      "sha256": "0466f88dc784ca4fc457ad7d8ef98931ed85e09a49381e753ff7aafbd141395d",
+      "modified": true,
+      "extracted": [
+        "nearest_pixel_center"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/depth_surface_noise.py",
+      "destination": "src/g3r/preparation/depth/surface_noise.py",
+      "source_sha256": "36fc7aeff6f0c36f1b2060cab17cfff076bdc8430e9e6294fd2a7eba86fbf23f",
+      "sha256": "24fa70ad89daf79051ead019b12431893696897d6768f1d4f64892a6a7f503c2",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/scripts/scene_preparation/fixed256.py",
+      "destination": "src/g3r/preparation/fusion.py",
+      "source_sha256": "84961fe663aa0d40908d1ca00d8f4d1b63d89f859eec6b94b0d021831edfaf3f",
+      "sha256": "06a04944dcd236b957125d2500f3af90836228f4c6c83c52804c0b9a69e2675e",
+      "modified": true,
+      "extracted": [
+        "fuse"
+      ]
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/runtime/precompute_sage_object_ss_dataset.py",
+      "destination": "src/g3r/preparation/global_layout.py",
+      "source_sha256": "d575842db58b86ece40ac153491b9b5c6cdab8bd85d2de16131609ab148f9119",
+      "sha256": "d575842db58b86ece40ac153491b9b5c6cdab8bd85d2de16131609ab148f9119",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/__init__.py",
+      "destination": "src/g3r/preparation/omega/__init__.py",
+      "source_sha256": "b90ca8e7ec1d638e3f5a5ff7c501fd9d3abae1b3aa6a5ac53b22ab972828ecb3",
+      "sha256": "b90ca8e7ec1d638e3f5a5ff7c501fd9d3abae1b3aa6a5ac53b22ab972828ecb3",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/cameras.py",
+      "destination": "src/g3r/preparation/omega/cameras.py",
+      "source_sha256": "749463552e3aaaee1920afcb752aaf1b1ce3ae4752174bf4fbbf97a4a9c5dd4e",
+      "sha256": "749463552e3aaaee1920afcb752aaf1b1ce3ae4752174bf4fbbf97a4a9c5dd4e",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/common.py",
+      "destination": "src/g3r/preparation/omega/common.py",
+      "source_sha256": "f5d69e560ced8688e98312ead064e97af11e349ed6733770cd3f38b416f19f45",
+      "sha256": "e047be002311d3e41b716120bfbbe5045e77112cbd34c2b6f8472972c0b2e909",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/conditioning.py",
+      "destination": "src/g3r/preparation/omega/conditioning.py",
+      "source_sha256": "70d0e457d2291f3cf249037eb7a92cc4230327b381ae5c7ca8fa317ac02849b4",
+      "sha256": "70d0e457d2291f3cf249037eb7a92cc4230327b381ae5c7ca8fa317ac02849b4",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/features.py",
+      "destination": "src/g3r/preparation/omega/features.py",
+      "source_sha256": "1a90dd0dd88455098bf9ab4b11b9433e3ecce367f3be4675d875e9642f593115",
+      "sha256": "e680f9cb1a8a11e3e9d5dc7c2b5819e1ae50b56ba07f70d9330401deb2d33cb6",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/icp.py",
+      "destination": "src/g3r/preparation/omega/icp.py",
+      "source_sha256": "1cea53a0965e8c0e949aa3b0c01d30927c24107d8d0447940888e8ba97bb4a7e",
+      "sha256": "685438d40e7c5dd69f2fad78048ed32840893ebf841a4397a68673196de2e19a",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/icp_preprocessing.py",
+      "destination": "src/g3r/preparation/omega/icp_preprocessing.py",
+      "source_sha256": "01cb690f1a2207779d646b9e1d43a78dd53789afa985ba5c39ddfd965d80e815",
+      "sha256": "01cb690f1a2207779d646b9e1d43a78dd53789afa985ba5c39ddfd965d80e815",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/omega_extract.py",
+      "destination": "src/g3r/preparation/omega/omega_extract.py",
+      "source_sha256": "9227860d4d20910f96b4d0ddb1b26d8e75adfef5f0c5d03d2dc2eade684d72a1",
+      "sha256": "efbab9f8795710114851bf2e74e630058b29f8f65cfc477947ee012014bda5c5",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/plan.py",
+      "destination": "src/g3r/preparation/omega/plan.py",
+      "source_sha256": "96bdb88efc4ebace216daa2add3b2f97377658eb320b2fd28cbc8a9a04a92e02",
+      "sha256": "d6b1bc5da56bb2d1034e46766e84afac9e7066569d93a568a9cef54cdcc59b8c",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/prepare.py",
+      "destination": "src/g3r/preparation/omega/prepare.py",
+      "source_sha256": "bef9e8beaad84c3d40d4b189252e8c660cfb0aae8cd5afba70a89be730b9c931",
+      "sha256": "3e14a5d81fcba0d0976c473f2cd39af514a5194dcd93195ff6659eeb69e2acc0",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/reader.py",
+      "destination": "src/g3r/preparation/omega/reader.py",
+      "source_sha256": "fb6351c778409b2bad72c502d20d2db69db07bbb356a389a71ddc3ec2eb0eb91",
+      "sha256": "fb6351c778409b2bad72c502d20d2db69db07bbb356a389a71ddc3ec2eb0eb91",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/targets.py",
+      "destination": "src/g3r/preparation/omega/targets.py",
+      "source_sha256": "91772b363a8aceabd99f0796d9d32b8e443354243a0a7256f0b2ea4eff9f9fbb",
+      "sha256": "c40e7981588fbc8a5da592ce9261f5a04cc41158de3f90284092e558f8b30ae4",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/omega_prep/worker.py",
+      "destination": "src/g3r/preparation/omega/worker.py",
+      "source_sha256": "7bf6aed77dc0c42e2bf2d206616caf5ca2c99bbc8f955c97e3f2bc7219ccc2f5",
+      "sha256": "7bf6aed77dc0c42e2bf2d206616caf5ca2c99bbc8f955c97e3f2bc7219ccc2f5",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/scene_preparation/radius_filter_exact.py",
+      "destination": "src/g3r/preparation/radius_filter_exact.py",
+      "source_sha256": "e3eed31d198614cfb22d73d0e89259637abeb1306a3854419af5213d524026a1",
+      "sha256": "e3eed31d198614cfb22d73d0e89259637abeb1306a3854419af5213d524026a1",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/common.py",
+      "destination": "src/g3r/preparation/shape_targets/common.py",
+      "source_sha256": "04b6790a2e8e69104846c6431ef112b61dc9568b9d13659e43b1ef55bda177c2",
+      "sha256": "04b6790a2e8e69104846c6431ef112b61dc9568b9d13659e43b1ef55bda177c2",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/directory_lock.py",
+      "destination": "src/g3r/preparation/shape_targets/directory_lock.py",
+      "source_sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/geometry.py",
+      "destination": "src/g3r/preparation/shape_targets/geometry.py",
+      "source_sha256": "26439dd3938477c6619fd69ed2ccdbb10f7ea3ad753c98af9c6d460d661dd7ba",
+      "sha256": "26439dd3938477c6619fd69ed2ccdbb10f7ea3ad753c98af9c6d460d661dd7ba",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/legacy_worker.py",
+      "destination": "src/g3r/preparation/shape_targets/legacy_worker.py",
+      "source_sha256": "6fb0a95ca467a75562f17c8542dee16c8bf73bc9b07f23b162760b6ac37b5a28",
+      "sha256": "0cf431d1e54294e9bdea1161fc7b04dfeb6ab23c9e0b008ac75e4ccc58809cf9",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/prepare.py",
+      "destination": "src/g3r/preparation/shape_targets/prepare.py",
+      "source_sha256": "73e458afabd808fb24fe9bd0925543996b9d28c64668871f9cbed3c102da4598",
+      "sha256": "a5b4404ea7afa0108d18ee81d70997f7d66fe97b9724bd0cc60e6b4e58d8672d",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/shape_global.py",
+      "destination": "src/g3r/preparation/shape_targets/shape_global.py",
+      "source_sha256": "8f351db768ac541eae3eab226f787134e04222ae02882395a26d548e4122a3bc",
+      "sha256": "b617792397ec587998bddd2e7bd20eb083395ec305dda7cab0f61f6033b018b1",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/worker.py",
+      "destination": "src/g3r/preparation/shape_targets/worker.py",
+      "source_sha256": "1318fc7a28b6279d3a1a6b828f09875ae049446fbae02e577c9ead0cdd8edbf4",
+      "sha256": "033978184c95b390d7ef939db57f79d7ea8c6273a2bf233360892d08a6c8aadd",
+      "modified": true
+    },
+    {
+      "source": "projects/reverse_genrecon_v2_cluster/scripts/ss_coordinate_encoding.py",
+      "destination": "src/g3r/preparation/ss_coordinates.py",
+      "source_sha256": "9a9162848e088407bb24125735ae8a0de5a3ab57b7e741da550835de668757e5",
+      "sha256": "6e58640289afb1343f05366f2c6e1a7fa9ff0163c8e9ec819e17a5ac63440d79",
+      "modified": true,
+      "extracted": [
+        "verify_encoder_architecture",
+        "occupancy_from_native_coordinates",
+        "voxelize_target",
+        "VoxelizationPool"
+      ]
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_prep/runtime/run_bbox_representation_roundtrips.py",
+      "destination": "src/g3r/preparation/voxelize.py",
+      "source_sha256": "94e3733faba0eed2841cd83a958190142c8c1f2339e2d41858156206e9ca3626",
+      "sha256": "12e0a51b61196c389307d99c2ad6133443f0ecd67a3dd36f699e5d34a77d4228",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/renderers/__init__.py",
+      "destination": "src/g3r/renderers/__init__.py",
+      "source_sha256": "a7f88d7e7410eb58d82b61a5879d5a385ae2e067e6fefd7d4ff1ab093ec8a4f0",
+      "sha256": "a7f88d7e7410eb58d82b61a5879d5a385ae2e067e6fefd7d4ff1ab093ec8a4f0",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/renderers/mesh_renderer.py",
+      "destination": "src/g3r/renderers/mesh_renderer.py",
+      "source_sha256": "e1e307d4f3c926ada09a7267b6dacc6bc5f737cb44f7a8cb0711f15c701fb03a",
+      "sha256": "e1e307d4f3c926ada09a7267b6dacc6bc5f737cb44f7a8cb0711f15c701fb03a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/renderers/pbr_mesh_renderer.py",
+      "destination": "src/g3r/renderers/pbr_mesh_renderer.py",
+      "source_sha256": "8612845659db629908ec99453774944ce7b970272355007fa828cb2dd1082adb",
+      "sha256": "8612845659db629908ec99453774944ce7b970272355007fa828cb2dd1082adb",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/renderers/voxel_renderer.py",
+      "destination": "src/g3r/renderers/voxel_renderer.py",
+      "source_sha256": "5306a1ec7f44417636fa1b6ae8166528c111fa16a3cc3bde626ffa69db4357a8",
+      "sha256": "5306a1ec7f44417636fa1b6ae8166528c111fa16a3cc3bde626ffa69db4357a8",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/representations/__init__.py",
+      "destination": "src/g3r/representations/__init__.py",
+      "source_sha256": "b435de365a9e62b95965614af5622c55f3aba544b2f530445b52d3e853f8a04a",
+      "sha256": "b435de365a9e62b95965614af5622c55f3aba544b2f530445b52d3e853f8a04a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/representations/mesh/__init__.py",
+      "destination": "src/g3r/representations/mesh/__init__.py",
+      "source_sha256": "514cfc8cb0db45839053862ba91e2999e3ac9079e4d057aec1969407efce2291",
+      "sha256": "514cfc8cb0db45839053862ba91e2999e3ac9079e4d057aec1969407efce2291",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/representations/mesh/base.py",
+      "destination": "src/g3r/representations/mesh/base.py",
+      "source_sha256": "63e6e4c142c7f64276e3f899c19542c68d223bc9f4824fbb1141be5913aac745",
+      "sha256": "63e6e4c142c7f64276e3f899c19542c68d223bc9f4824fbb1141be5913aac745",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/representations/voxel/__init__.py",
+      "destination": "src/g3r/representations/voxel/__init__.py",
+      "source_sha256": "d61ba63b0671a389e4c531892c3a4e6b0f54c59e3d880ed2a0a633d4108b6814",
+      "sha256": "d61ba63b0671a389e4c531892c3a4e6b0f54c59e3d880ed2a0a633d4108b6814",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/representations/voxel/voxel_model.py",
+      "destination": "src/g3r/representations/voxel/voxel_model.py",
+      "source_sha256": "b22a60c540a8dac3a094cf04f30d212ca69f6e4b87560f8ca460633d4be0337a",
+      "sha256": "b22a60c540a8dac3a094cf04f30d212ca69f6e4b87560f8ca460633d4be0337a",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/review7_benchmark_20261030/common.py",
+      "destination": "src/g3r/storage/immutable.py",
+      "source_sha256": "5c7aa75bee49c0d42a5a85fdaabbd833613334a7e5dc85407fe46787883c4448",
+      "sha256": "7b5adb064a59ad09977a95ed0e48bdf5e018b9afcb34e3b6625e28a9601d32d6",
+      "modified": true,
+      "extracted": [
+        "copy_global_field"
+      ]
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/__init__.py",
+      "destination": "src/g3r/trainers/__init__.py",
+      "source_sha256": "96d3ba859599926076d83f79b7f4a49b59b6c79581bf17d15a7cd7b1581e24fb",
+      "sha256": "c3e308414999d09fd13e9a2ef17b05f42a7d0e6a65f87de485530b5faa01adc7",
+      "modified": true
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/basic.py",
+      "destination": "src/g3r/trainers/basic.py",
+      "source_sha256": "de1cc64b933bbc826a91fcac2fbac0a1296e75986981dfd6dd522805c88015d7",
+      "sha256": "de1cc64b933bbc826a91fcac2fbac0a1296e75986981dfd6dd522805c88015d7",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/trainers/flow_matching/bbox12_concat.py",
+      "destination": "src/g3r/trainers/flow_matching/bbox12_concat.py",
+      "source_sha256": "e5326a5be71ea08d91b6f424201fc07fb3099f19638a2f66c16c084a6f040738",
+      "sha256": "9adebca68b92a487c89e4a46f6b43a6d76515877cce4f01f3953059c3c0c588d",
+      "modified": true
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/centered64_flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/centered64_flow_matching.py",
+      "source_sha256": "c92d43ede70e0590140759e3e23cf610e730d922d6442572b74df6321a7045dd",
+      "sha256": "c92d43ede70e0590140759e3e23cf610e730d922d6442572b74df6321a7045dd",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/flow_matching.py",
+      "source_sha256": "433510bbe54f3d859abb040ad7145ee94e6b4170649d5dee28e34c89519f590f",
+      "sha256": "433510bbe54f3d859abb040ad7145ee94e6b4170649d5dee28e34c89519f590f",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/trainers/flow_matching/full_bbox14.py",
+      "destination": "src/g3r/trainers/flow_matching/full_bbox14.py",
+      "source_sha256": "e46690d2ef79499e9ce4ac244dc5ada52692a07cdabf2680c37fe219a9153141",
+      "sha256": "e46690d2ef79499e9ce4ac244dc5ada52692a07cdabf2680c37fe219a9153141",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/trainers/flow_matching/global_token_balanced.py",
+      "destination": "src/g3r/trainers/flow_matching/global_token_balanced.py",
+      "source_sha256": "fa51982bb4007b04d62e8a4fa45dd470073928b3fd3b5fef53af1bcdfbb069e0",
+      "sha256": "fa51982bb4007b04d62e8a4fa45dd470073928b3fd3b5fef53af1bcdfbb069e0",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/mixins/classifier_free_guidance.py",
+      "destination": "src/g3r/trainers/flow_matching/mixins/classifier_free_guidance.py",
+      "source_sha256": "18de02f0000e75b498000de7d129f1a5318f0b962b1bce312de6aaeaf3d0058b",
+      "sha256": "18de02f0000e75b498000de7d129f1a5318f0b962b1bce312de6aaeaf3d0058b",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/mixins/image_conditioned.py",
+      "destination": "src/g3r/trainers/flow_matching/mixins/image_conditioned.py",
+      "source_sha256": "349f6836c158e497f0146c754c6477a870b180201fe391554568b4dcceeb18a2",
+      "sha256": "349f6836c158e497f0146c754c6477a870b180201fe391554568b4dcceeb18a2",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/mixins/object_bbox_conditioned.py",
+      "destination": "src/g3r/trainers/flow_matching/mixins/object_bbox_conditioned.py",
+      "source_sha256": "401f7bfc1836f7e48cb5f76504ecf20ee5fb5bbed12357c6586f8865f4812077",
+      "sha256": "401f7bfc1836f7e48cb5f76504ecf20ee5fb5bbed12357c6586f8865f4812077",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/mixins/object_bbox_tsdf_conditioned.py",
+      "destination": "src/g3r/trainers/flow_matching/mixins/object_bbox_tsdf_conditioned.py",
+      "source_sha256": "f831c917eed0bc24b5789ce1d280e90cbf2bbdccebef3d2cdcfd9b30e8eda6e3",
+      "sha256": "f831c917eed0bc24b5789ce1d280e90cbf2bbdccebef3d2cdcfd9b30e8eda6e3",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/object_bbox_tsdf_flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/object_bbox_tsdf_flow_matching.py",
+      "source_sha256": "eb5ec32e9c916f7108f6c89f8a1575a25f4872d69939914a032e36aae820ab86",
+      "sha256": "eb5ec32e9c916f7108f6c89f8a1575a25f4872d69939914a032e36aae820ab86",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/object_bbox_tsdf_mixed_depth_flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/object_bbox_tsdf_mixed_depth_flow_matching.py",
+      "source_sha256": "59b93e96401bf2143310ccbd35306733590ec204f0ca92863e877cff8da8c044",
+      "sha256": "59b93e96401bf2143310ccbd35306733590ec204f0ca92863e877cff8da8c044",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/object_bbox_tsdf_obs_flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/object_bbox_tsdf_obs_flow_matching.py",
+      "source_sha256": "637f087c85d6914826bc4275eeda51393814237fa4fc82d731b1559bb47b218c",
+      "sha256": "637f087c85d6914826bc4275eeda51393814237fa4fc82d731b1559bb47b218c",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/trainers/flow_matching/observed_concat.py",
+      "destination": "src/g3r/trainers/flow_matching/observed_concat.py",
+      "source_sha256": "36cd1c9d50f8a703fc4ba2abbf7eaee3372ec6a46e75fdc139a29e17187ce320",
+      "sha256": "36cd1c9d50f8a703fc4ba2abbf7eaee3372ec6a46e75fdc139a29e17187ce320",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/trainers/flow_matching/observed_fresh_lora.py",
+      "destination": "src/g3r/trainers/flow_matching/observed_fresh_lora.py",
+      "source_sha256": "74611e49392c564aed7ffe2dba6355c852f1b72e004d28536c9c999fc778372a",
+      "sha256": "74611e49392c564aed7ffe2dba6355c852f1b72e004d28536c9c999fc778372a",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/shape_centered64.py",
+      "destination": "src/g3r/trainers/flow_matching/shape_centered64.py",
+      "source_sha256": "4f4b0c5c647ca4c663808bcb91b54dde5fa6b0fcafaf652a349e7290d1a95545",
+      "sha256": "4f4b0c5c647ca4c663808bcb91b54dde5fa6b0fcafaf652a349e7290d1a95545",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/shape_tsdf_observed.py",
+      "destination": "src/g3r/trainers/flow_matching/shape_tsdf_observed.py",
+      "source_sha256": "08b846efe87e9bdcbc3a78d2db7c7cc0951ffc99eed05a709d9bee0c1d96ae11",
+      "sha256": "08b846efe87e9bdcbc3a78d2db7c7cc0951ffc99eed05a709d9bee0c1d96ae11",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/flow_matching/sparse_flow_matching.py",
+      "destination": "src/g3r/trainers/flow_matching/sparse_flow_matching.py",
+      "source_sha256": "c3ad9838489ea710735185fc70c29864058580cd6f1bdf81cac611721e8613a4",
+      "sha256": "c3ad9838489ea710735185fc70c29864058580cd6f1bdf81cac611721e8613a4",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/utils.py",
+      "destination": "src/g3r/trainers/utils.py",
+      "source_sha256": "4ad97a3df522c47799e1faa5d90b00c31d721b8530b47c596f514d8b76e769a1",
+      "sha256": "4ad97a3df522c47799e1faa5d90b00c31d721b8530b47c596f514d8b76e769a1",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/vae/pbr_vae.py",
+      "destination": "src/g3r/trainers/vae/pbr_vae.py",
+      "source_sha256": "4fd04f0bac238d53eccd5ce6190ceecc42e8407abdcfe52de36a8c95bc362f7b",
+      "sha256": "4fd04f0bac238d53eccd5ce6190ceecc42e8407abdcfe52de36a8c95bc362f7b",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/vae/shape_vae.py",
+      "destination": "src/g3r/trainers/vae/shape_vae.py",
+      "source_sha256": "82e36df7ce86f22316da1eea3965b5ecf9d8db5bad103eed69aeedb40ff85b3e",
+      "sha256": "82e36df7ce86f22316da1eea3965b5ecf9d8db5bad103eed69aeedb40ff85b3e",
+      "modified": false
+    },
+    {
+      "source": "projects/shape_centered64_two_runs_20261025_r2/runtime/genrecon/trainers/vae/sparse_structure_vae.py",
+      "destination": "src/g3r/trainers/vae/sparse_structure_vae.py",
+      "source_sha256": "e8165c41f45b9009dd1d3ff7b9eff1d0eaa30d44b7006bdc6f27ec1e7ee104b1",
+      "sha256": "e8165c41f45b9009dd1d3ff7b9eff1d0eaa30d44b7006bdc6f27ec1e7ee104b1",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/directory_lock.py",
+      "destination": "src/g3r/training/bbox14/directory_lock.py",
+      "source_sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/environment_check.py",
+      "destination": "src/g3r/training/bbox14/environment_check.py",
+      "source_sha256": "7422e79f0206ac64d2c52606977957a03e8080e419dce369755892a045fb28bd",
+      "sha256": "d103b1b038ba70ecbe844e2d6b4a864d69e029a33e535cb520d7434b9875f7af",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/launch.py",
+      "destination": "src/g3r/training/bbox14/launch.py",
+      "source_sha256": "e58d9764a02b6e4acecfbaa3cabb10b1efe8e5bd95e1917286bc702cbf04eb2e",
+      "sha256": "4dd6e1125f0865ca7994c21c3ff8fdb96b3225c4433d6a7aad98e7199347d650",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/legacy_ss_contract.py",
+      "destination": "src/g3r/training/bbox14/legacy_ss_contract.py",
+      "source_sha256": "b5648df20202b4df2dfd11305695b15815aef531f56aa1200bf463b8306cddbc",
+      "sha256": "ce923c884efa3ab3efaa8eb4c1f0fa115fe461062f339d593e816b3fd8a14e80",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/shape_recipe_base.json",
+      "destination": "src/g3r/training/bbox14/shape_recipe_base.json",
+      "source_sha256": "20f6d7a014bc04c7f6cedaa5088f9db965f98585fe27e76be438612ceed8ae06",
+      "sha256": "c7ec2acd9aa0125f3a82f241cc9f86a1a647c9df0bf19b9f47fbbf84782c1034",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/ss_recipe_base.json",
+      "destination": "src/g3r/training/bbox14/ss_recipe_base.json",
+      "source_sha256": "72b01a2e495c86eda844ac0ef780d6737cc123ab55b6eaca1995286d159ff715",
+      "sha256": "72b01a2e495c86eda844ac0ef780d6737cc123ab55b6eaca1995286d159ff715",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/data.py",
+      "destination": "src/g3r/training/omega/data.py",
+      "source_sha256": "c73de45963664330c3efe0b529fd6d9e8ee0765c0c7ef23c3fd60309e6dca72a",
+      "sha256": "62399fbc9e297657354d7d9512e441b5bd26e675562deb62d92b02af05058a29",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/directory_lock.py",
+      "destination": "src/g3r/training/omega/directory_lock.py",
+      "source_sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "sha256": "29cc509d44877df7bb9f34175c91fd12dcca216b6e59462b2d369f6df21b8b84",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/launch.py",
+      "destination": "src/g3r/training/omega/launch.py",
+      "source_sha256": "2b72739719fa77c289cf1f6d5c7bc05a4b84c34447e923bb807ab33fb00357de",
+      "sha256": "3dd6f17993697eebbc73f5e73a36364746737e66363f6f18fa77980d629d1d40",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/model.py",
+      "destination": "src/g3r/training/omega/model.py",
+      "source_sha256": "842afef17db72d5626d0f03014a50886c35613d9f869c94cb5eb517b443ae05d",
+      "sha256": "b78786b23e81fd51e73ffb84ebf43c65bcf33a4328c3caf3921455e99c300cad",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/shape_recipe_base.json",
+      "destination": "src/g3r/training/omega/shape_recipe_base.json",
+      "source_sha256": "20f6d7a014bc04c7f6cedaa5088f9db965f98585fe27e76be438612ceed8ae06",
+      "sha256": "c7ec2acd9aa0125f3a82f241cc9f86a1a647c9df0bf19b9f47fbbf84782c1034",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/ss_recipe_base.json",
+      "destination": "src/g3r/training/omega/ss_recipe_base.json",
+      "source_sha256": "72b01a2e495c86eda844ac0ef780d6737cc123ab55b6eaca1995286d159ff715",
+      "sha256": "72b01a2e495c86eda844ac0ef780d6737cc123ab55b6eaca1995286d159ff715",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/storage.py",
+      "destination": "src/g3r/training/omega/storage.py",
+      "source_sha256": "35ad92c762fbc1aace1a3036099dc8bcb1621fca347d42c81f2e917e1c33e391",
+      "sha256": "239aa5fd5ba45dda2cdb92299a71db3996953367f04b925dc6a593510aaac279",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_omega_fullft_ssd_r2_20261119/train.py",
+      "destination": "src/g3r/training/omega/train.py",
+      "source_sha256": "65e053b4c9125add337360c905da270b0a2988d6b0b79590047081f8f77b9a10",
+      "sha256": "3e6c783fca4190088a5be8294b2f932f12274a13230a4f35ba857d33e1c53c9f",
+      "modified": true
+    },
+    {
+      "source": "projects/ss_centered64_training_20261018/runtime/train.py",
+      "destination": "src/g3r/training/runner.py",
+      "source_sha256": "e9f9709b7ff8c9eb8babb5df431cbfb9de8c86a0f7e3543cbe67c19deca8df06",
+      "sha256": "4a33d43f9d898e876a400200410890188c103de869e29eb1b8ee0dafc42f7150",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/__init__.py",
+      "destination": "src/g3r/utils/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/utils/bbox_features_native.py",
+      "destination": "src/g3r/utils/bbox_features_native.py",
+      "source_sha256": "793ed43a5f766ca9b2e7f1aff107fb46b3971fe223398c39af2d3c9692937935",
+      "sha256": "793ed43a5f766ca9b2e7f1aff107fb46b3971fe223398c39af2d3c9692937935",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/checkpoint_utils.py",
+      "destination": "src/g3r/utils/checkpoint_utils.py",
+      "source_sha256": "93f1f208e5a09a830b4a34fa5ad828dce495f43f9310eace46202e7a1432c893",
+      "sha256": "93f1f208e5a09a830b4a34fa5ad828dce495f43f9310eace46202e7a1432c893",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/data_utils.py",
+      "destination": "src/g3r/utils/data_utils.py",
+      "source_sha256": "5c6719bb4db0ec1f9d3e6544acc888acf4b2e9302e136c9a3eb5924fa677d6c4",
+      "sha256": "5c6719bb4db0ec1f9d3e6544acc888acf4b2e9302e136c9a3eb5924fa677d6c4",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/dist_utils.py",
+      "destination": "src/g3r/utils/dist_utils.py",
+      "source_sha256": "1be657f511d712b68d6ae63ed8547eeb75c79b5bef6774e95f2ba59763558bd9",
+      "sha256": "21f138cb963e20aa2b597b8a2f307292dd649536fe0f374eb345c3b85ec1cb01",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/elastic_utils.py",
+      "destination": "src/g3r/utils/elastic_utils.py",
+      "source_sha256": "f4f32029da251d00c5043cc203e49aadc278e1d8fd2333de8e21d87c62fe7859",
+      "sha256": "f4f32029da251d00c5043cc203e49aadc278e1d8fd2333de8e21d87c62fe7859",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/encoder_refs.py",
+      "destination": "src/g3r/utils/encoder_refs.py",
+      "source_sha256": "f6a7df4b4fcd552b715e60139165fea91f0e7c5a8c56838172c5a638f3a1dcd0",
+      "sha256": "5c23ccdfcab2bf862b8c3944ae33c425457380e0488f28a359a526a03345dedb",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/utils/fresh_lora.py",
+      "destination": "src/g3r/utils/fresh_lora.py",
+      "source_sha256": "aeba327cf2b546a31526fc0afb1b0ab02bc672bcbcbabee3ebaa5da290438cc1",
+      "sha256": "aeba327cf2b546a31526fc0afb1b0ab02bc672bcbcbabee3ebaa5da290438cc1",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/utils/full_init.py",
+      "destination": "src/g3r/utils/full_init.py",
+      "source_sha256": "5ea5a9ff28661589d6f1879b3cb3df97f9b7330716e7aad77331f3fb174ec917",
+      "sha256": "5ea5a9ff28661589d6f1879b3cb3df97f9b7330716e7aad77331f3fb174ec917",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/general_utils.py",
+      "destination": "src/g3r/utils/general_utils.py",
+      "source_sha256": "63605e431ccb766779b7447f550f649c94e8c9e76e70ef2718aca39f79be5342",
+      "sha256": "63605e431ccb766779b7447f550f649c94e8c9e76e70ef2718aca39f79be5342",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/grad_clip_utils.py",
+      "destination": "src/g3r/utils/grad_clip_utils.py",
+      "source_sha256": "2dfbe56bcdc2bfbcf8290e15afe133d53b7071392a7456e48540e25e91d01a2f",
+      "sha256": "2dfbe56bcdc2bfbcf8290e15afe133d53b7071392a7456e48540e25e91d01a2f",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/local_models.py",
+      "destination": "src/g3r/utils/local_models.py",
+      "source_sha256": "84df8eadb2e38f2a7b54d2806a73dae33c498a3832ca29175cfdac575ed84499",
+      "sha256": "84df8eadb2e38f2a7b54d2806a73dae33c498a3832ca29175cfdac575ed84499",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/loss_utils.py",
+      "destination": "src/g3r/utils/loss_utils.py",
+      "source_sha256": "7b4db9902f9c1b378ae808e2b77b0c5d2851d36db63a8d514bc8aac1eb88894c",
+      "sha256": "7b4db9902f9c1b378ae808e2b77b0c5d2851d36db63a8d514bc8aac1eb88894c",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/mesh_utils.py",
+      "destination": "src/g3r/utils/mesh_utils.py",
+      "source_sha256": "0bf31c88d97bed372918ca25f13311daf3e469e65059745a86f528b00b3fff18",
+      "sha256": "0bf31c88d97bed372918ca25f13311daf3e469e65059745a86f528b00b3fff18",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/model_wrapper_utils.py",
+      "destination": "src/g3r/utils/model_wrapper_utils.py",
+      "source_sha256": "02e80a72d13b4441329d207557f2ccb8e8de9c206567e8d8b08bb46c730c3699",
+      "sha256": "81e95d9a394e2c336cc2f84aacafc4bf6314e79e755dda05b34d6218fdb91c93",
+      "modified": true
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/random_utils.py",
+      "destination": "src/g3r/utils/random_utils.py",
+      "source_sha256": "2fd02b42fe386d672ffe82731a6be53764f32399d47206bfb5a9fa6e44e9bf2b",
+      "sha256": "2fd02b42fe386d672ffe82731a6be53764f32399d47206bfb5a9fa6e44e9bf2b",
+      "modified": false
+    },
+    {
+      "source": "projects/bbox14_fullft_ss_shape_1m_gb64_c40_20261118/runtime/genrecon/utils/released_concat.py",
+      "destination": "src/g3r/utils/released_concat.py",
+      "source_sha256": "b31e1a09eb5100e64acdd057d2d784f54ba53998e76f0133d539c269af7d980d",
+      "sha256": "b31e1a09eb5100e64acdd057d2d784f54ba53998e76f0133d539c269af7d980d",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/render_utils.py",
+      "destination": "src/g3r/utils/render_utils.py",
+      "source_sha256": "0880fc195a15144d7caf1aa7873e00763b960e7e4e37aba78b2cc653c3dcd19f",
+      "sha256": "0880fc195a15144d7caf1aa7873e00763b960e7e4e37aba78b2cc653c3dcd19f",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/genrecon/utils/vis_utils.py",
+      "destination": "src/g3r/utils/vis_utils.py",
+      "source_sha256": "ce2f5d5cb72cc7db6b6689bf540b790a450fdea2334421b68bcffca95e43ed75",
+      "sha256": "ce2f5d5cb72cc7db6b6689bf540b790a450fdea2334421b68bcffca95e43ed75",
+      "modified": false
+    },
+    {
+      "source": "projects/GenRecon/scripts/run_single_view_0129_ss_20261009.py",
+      "destination": "src/g3r/visualization/boxes.py",
+      "source_sha256": "9c40f0d5188d6961c962b692b7598e0e189588a377caff00611b8e40e1a87c94",
+      "sha256": "3c386c8642ae69d6f64a1c6a4b9f8297f2251b14b960d9aaf9b2bbc96fb4cf05",
+      "modified": true,
+      "extracted": [
+        "bbox_wireframe"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/downsample_scannetpp_final_scenes_20261012.py",
+      "destination": "src/g3r/visualization/simplify.py",
+      "source_sha256": "f0972f75693efb7d97bd2ea331edee0d9a8564ea958dd9d51be1010cc5945831",
+      "sha256": "b91beb0d699c991e4bea86bd7761cf0e04263e901a6efaa0d648027caf664231",
+      "modified": true,
+      "extracted": [
+        "simplify"
+      ]
+    },
+    {
+      "source": "projects/GenRecon/scripts/inference_pipeline/test_empty_decode.py",
+      "destination": "tests/test_empty_decode.py",
+      "source_sha256": "93800476be15c121e5699daccf4e9965a175c0d65bde8998fabd51b24e9c1d21",
+      "sha256": "3a98886c043e31b4cbc5d74dab8aacc48cd6f3efd621497898a90f8761bb8987",
+      "modified": true
+    },
+    {
+      "source": "projects/bbox12_dino_omega_icp_r3_20261118/tests/test_affine_camera.py",
+      "destination": "tests/test_omega_camera.py",
+      "source_sha256": "8756e55108f089e6da868c5e8c1193654f03482dc78f3e3bcf2347e160142e2a",
+      "sha256": "1f25945bfa0b7e8988e2faad713c011ebe6ba4ebbd657f3c370d5583a718c482",
+      "modified": true
+    }
+  ]
+}

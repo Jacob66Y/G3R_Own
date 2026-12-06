@@ -1,0 +1,15 @@
+name: Pipeline or implementation task
+description: Preparation, training, evaluation, infrastructure or bug fix
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and affected model/stage
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Required behavior and validation
+    validations:
+      required: true

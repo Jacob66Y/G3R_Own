@@ -1,0 +1,7 @@
+{
+  "args": [
+    "validate-reader",
+    "--output",
+    "${paths.output}/omega-features"
+  ]
+}

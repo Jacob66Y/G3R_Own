@@ -1,0 +1,23 @@
+{
+  "args": [
+    "init",
+    "--output",
+    "${paths.output}/omega-features",
+    "--cache",
+    "${paths.cache}",
+    "--omega-checkpoint",
+    "${paths.omega_checkpoint}",
+    "--omega-python",
+    "${paths.omega_python}",
+    "--dino",
+    "${paths.dino}",
+    "--models-root",
+    "${paths.models_root}",
+    "--icp-root",
+    "${paths.icp_root}",
+    "--reuse-shape",
+    "${paths.reuse_shape_cache}",
+    "--recent-shape",
+    "${paths.shape_cache}"
+  ]
+}

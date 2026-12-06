@@ -1,0 +1,9 @@
+{
+  "args": [
+    "run",
+    "--output",
+    "${paths.output}/omega-features",
+    "--node-rank",
+    "0"
+  ]
+}

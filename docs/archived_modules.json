@@ -1,0 +1,13 @@
+{
+  "reason": "Unreachable historical experimental modules retained in ignored source archive and original source trees",
+  "modules": [
+    "src/genrecon/datasets/object_bbox_mesh_distance_sparse_structure.py",
+    "src/genrecon/datasets/object_bbox_tsdf_ablation_sparse_structure.py",
+    "src/genrecon/datasets/object_multibbox_soft_sparse_structure.py",
+    "src/genrecon/models/sparse_structure_bbox_tsdf_ablation_flow.py",
+    "src/genrecon/models/sparse_structure_tsdf_token_flow.py",
+    "src/genrecon/models/tsdf_token_conditions.py",
+    "src/genrecon/trainers/flow_matching/mixins/object_bbox_tsdf_ablation_conditioned.py",
+    "src/genrecon/trainers/flow_matching/object_bbox_tsdf_ablation_flow_matching.py"
+  ]
+}

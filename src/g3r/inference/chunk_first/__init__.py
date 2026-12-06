@@ -1,0 +1,1 @@
+"""Consolidated compatible source components."""

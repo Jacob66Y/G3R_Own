@@ -1,0 +1,22 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0002_full14_reference/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "bbox14-concat-fullft",
+    "stage": "prepare",
+    "workflow": "bbox12"
+  },
+  "data_cfg": {
+    "arguments": [
+      "init",
+      "--target-cache",
+      "${paths.bbox_cache}",
+      "--control",
+      "${paths.bbox_control}",
+      "--output",
+      "${paths.bbox_output}"
+    ]
+  },
+  "assets_cfg": {}
+}

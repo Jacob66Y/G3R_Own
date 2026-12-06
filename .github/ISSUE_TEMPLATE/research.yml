@@ -1,0 +1,25 @@
+name: Research experiment
+description: Record a hypothesis and its controlled comparison
+title: "[Research] "
+labels: [research]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question and hypothesis
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Baseline, controlled change, data split and protocol
+    validations:
+      required: true
+  - type: textarea
+    id: execution
+    attributes:
+      label: Experiment ID, pilot budget, recipes and run links
+  - type: textarea
+    id: conclusion
+    attributes:
+      label: Results, failures, conclusion and next step

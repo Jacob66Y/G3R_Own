@@ -1,0 +1,6 @@
+{
+  "args": [
+    "prepare",
+    "${paths.scene_config}"
+  ]
+}

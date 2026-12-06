@@ -1,0 +1,15 @@
+{
+  "args": [
+    "init",
+    "--target-cache",
+    "${paths.target_cache}",
+    "--native-cache",
+    "${paths.native_cache}",
+    "--output",
+    "${paths.cache}",
+    "--control",
+    "${paths.output}/bbox12-control",
+    "--nodes",
+    "2"
+  ]
+}

@@ -1,0 +1,13 @@
+> Personal-repository integration: see `experiments/exp0002_full14_reference` and `docs/WORKFLOW.md`. The contract below is inherited; its validation records are historical, not new pipeline executions.
+
+# Model and data contract
+
+Canonical source: bbox14_fullft_ss_shape_1m_gb64_c40_20261118. Model classes remain `genrecon.models.bbox14_full.FullSSBBox14Concat` and `FullShapeBBox14Concat`; no wrapper prefix is added to checkpoint tensor keys. The shape path uses native64 conditions with a stride1 downsample to native32 support. Each block receives global1024 + CNN128 =1152 inputs through a three-layer concat MLP to hidden1536. Released image aggregators/projections are removed from the trainable model; their frozen stage-specific global features are prepared separately. Global fields must match the SS/shape initializer checkpoint used for that stage.
+
+The accepted recipe has1,000,000 updates;8 GPUs ×8 samples = global64; batch_split8 means one sample per microbatch. Over five updates the object/chunk counts are38/26,38/26,40/24,38/26,38/26, giving exactly40% chunks and60% objects. Per update depth-source quotas are VGGT36, ARKit12, GT16. Mesh/observation dropout is5%; the first12 bbox channels remain unchanged when TSDF/observation are cleared. AdamW uses SS lr5e-5 / shape lr3e-5, weight decay.01, betas(.9,.95), eps1e-8, foreachFalse; warmup2000, logitNormal(mean1,std1), EMA.9999, saves20k. Conditional image/CFG dropout and normalization remain in the source base recipes. LoRA is merged into full parameters for initialization, with strict key checks; spatial backbone freezing is disabled.
+
+`configs/training/*.source.json` record historical accepted numerical recipes. `g3r train` uses the ported recipe builder and creates pool.json, recipe.json and a frozen run_contract.json under a new output root. Existing deployed runs and their source hashes are not rewritten; this code is a new lineage. Shape preparation verifies reuse crop/checkpoint/retained-object identities and does not substitute incompatible historical global fields.
+
+Inputs: finalized bbox14 receipts and trainval manifests, stage initializer, local DINO, shape encoder and optional compatible shape supervision cache. Outputs: new pool/recipe/contracts, shape targets/global fields, checkpoints with optimizer/scheduler/EMA/sampler resume state. No automatic worker or queue submission is performed merely by importing or inspecting configuration.
+
+Original released initializer filenames, fresh SHA256 identities and sizes are registered by `g3r checkpoint list`. Historical recipe path values are placeholders; numerical settings are retained and the original file hashes are recorded in the source manifest.

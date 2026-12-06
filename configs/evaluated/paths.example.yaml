@@ -1,0 +1,25 @@
+# Copy to local_only/paths.local.yaml and replace every required path.
+# All paths must be local/AFS/approved SSD; AOSS remains stopped.
+paths:
+  output: /absolute/new/output/root
+  write_root: /absolute/new/output/root
+  models_root: /absolute/models
+  dino: /absolute/models/dinov3-vitl16
+  ss_checkpoint: /absolute/evaluated/SS-U06/denoiser_ema0.9995_step0100000.pt
+  shape_checkpoint: /absolute/evaluated/SH-U105/denoiser_ema0.9995_step0800000.pt
+  texture_checkpoint: /absolute/texture/denoiser.pt
+  cutr_checkpoint: /absolute/configure/cutr_checkpoint
+  evaluation_config: /absolute/configure/evaluation_config
+  moge_checkpoint: /absolute/configure/moge_checkpoint
+  prepared: /absolute/configure/prepared
+  scene_config: /absolute/configure/scene_config
+  shape_encoder: /absolute/configure/shape_encoder
+  source_manifest: /absolute/configure/source_manifest
+  ss_encoder: /absolute/configure/ss_encoder
+  training_data: /absolute/configure/training_data
+  training_recipe: /absolute/configure/training_recipe
+  training_initializer: /absolute/historical/initializer.pt
+  eval_alexnet: /absolute/evaluation/alexnet-owt-7be5be79.pth
+  eval_clip: /absolute/evaluation/clip-vit-base-patch32
+  gt_room_mesh: /absolute/gt/room.ply
+  predicted_room_mesh: /absolute/new/prediction/room.ply

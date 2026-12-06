@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Project-local guard: research pushes go only to the personal repository."""
+import subprocess
+import sys
+from pathlib import Path
+
+url = sys.argv[2] if len(sys.argv) > 2 else ""
+allowed = (
+    "ssh://git@ssh.github.com:443/Jacob66Y/G3R_Own.git",
+    "git@github.com:Jacob66Y/G3R_Own.git",
+    "ssh://git@github.com/Jacob66Y/G3R_Own.git",
+)
+if url not in allowed:
+    sys.exit("Blocked: this workspace pushes only to Jacob66Y/G3R_Own. Prepare reviewed promotion separately.")
+root = Path.cwd()
+subprocess.run([sys.executable, str(root / "tools/check_research.py")], cwd=root, check=True)

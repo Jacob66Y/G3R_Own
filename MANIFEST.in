@@ -1,0 +1,18 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md
+include AGENTS.md
+recursive-include experiments *.md *.json *.py *.yaml
+recursive-include configs *.json *.yaml
+recursive-include environments *.md *.json *.yaml *.txt *.Dockerfile
+recursive-include docs *.md *.json
+recursive-include examples *.md *.json
+recursive-include apps *.md
+graft tools
+graft tinyexp
+graft o-voxel
+prune local_only
+prune outputs
+prune caches
+prune checkpoints
+prune weights
+prune datasets
+global-exclude __pycache__ *.py[cod] *.pt *.pth *.safetensors *.npz *.npy

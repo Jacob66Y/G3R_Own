@@ -1,0 +1,158 @@
+[
+  {
+    "path": "/mnt/aoss/midi_single50_20261118/models/moge-3-vitg/6ef26c5a4b4148dab5ccaacdb08b72dc66380475/model.pt",
+    "bytes": 5003249242,
+    "sha256": "ce7c15417e9105c2ace7b4272e2cc69e36940921211eb7fa05d4d0bb03f0a00c"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/projects/BoxFusion/models/cutr_rgbd.pth",
+    "bytes": 396866874,
+    "sha256": "856b89c62c49d518998eeef52db16eadede5c354c6e2dfb291e16fd2887a4217"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/ss64_mixed_100k_20261019/genrecon_init/denoiser_ema0.9995_step0100000.pt",
+    "bytes": 2892596987,
+    "sha256": "6a7b5ce83205b5f496b0996cf22a6dd3777df7bb2e0fde4e7d354f8b66b0fb4a"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/review7_newshape_20261104/shape_archive/shape64_chunks_objects_continue_1m_20261025_r2/ckpts/denoiser_ema0.9995_step0800000.pt",
+    "bytes": 2890794533,
+    "sha256": "827fe290d29065035f3bef6447b115102e21ee6e3587f9368d2ddf312f6fe95c"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/projects/GenRecon/checkpoints/imported_shape400k_texture100k_ema_20261012T112539Z/extracted/texture/denoiser_ema0.9995_step0100000.pt",
+    "bytes": 2890547833,
+    "sha256": "85344307c35d536fdf027e1a94ad86a0877e01453d40503877bdc7cc6d536afb"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS-image-large/ckpts/ss_dec_conv3d_16l8_fp16.json",
+    "bytes": 245,
+    "sha256": "646781293f1cda74720de85d1cef50a957fb4aebd9a4bd014e454e32f2330ac5"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS-image-large/ckpts/ss_dec_conv3d_16l8_fp16.safetensors",
+    "bytes": 147591972,
+    "sha256": "1c76d4a40519aa2d711cc263a8404105231ac26db31d946bed48b84fee79009a"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS.2-4B/ckpts/shape_dec_next_dc_f16c32_fp16.json",
+    "bytes": 678,
+    "sha256": "5f1b856dffce79466fb18f5f0eefc08f08c673b24b3c05b20359c0b6d318a209"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS.2-4B/ckpts/shape_dec_next_dc_f16c32_fp16.safetensors",
+    "bytes": 948490494,
+    "sha256": "e3b718d3e43e4f8780e9a24ac6fff231811a67e3b058e336e10fe654c911d581"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS.2-4B/ckpts/tex_dec_next_dc_f16c32_fp16.json",
+    "bytes": 705,
+    "sha256": "22074e4ab5b28e2b72d33a3fe61bf416134b89e12d0fc5c729f37da75da0c4d1"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/microsoft/TRELLIS.2-4B/ckpts/tex_dec_next_dc_f16c32_fp16.safetensors",
+    "bytes": 948458812,
+    "sha256": "97ea69addea2ecd9312910f5f548234665eef51c088386180b7cd5b258645e3c"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/.gitignore",
+    "bytes": 1,
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/CACHEDIR.TAG",
+    "bytes": 191,
+    "sha256": "f6572428f6d5e1575e73a1502895a8731f10757dfbb634909c6e154b849af91d"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/.gitattributes.metadata",
+    "bytes": 101,
+    "sha256": "c0499db031673f3e9dd65b3599c003f6cf49ed9041f7271a1cc5d6753b56550f"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/LICENSE.md.metadata",
+    "bytes": 101,
+    "sha256": "ac9e2f56e060c74473ad9cf759db0f85717b9be85a6414dd720df47c0dbec659"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/README.md.metadata",
+    "bytes": 101,
+    "sha256": "e227b0fe332983786b4e08be179b2612a943b879a917e8f922ce4f6829b1334b"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/config.json.metadata",
+    "bytes": 100,
+    "sha256": "054f683cb74fa1696313adc7c717fd1d9c4d972fe31d473643838b3d69bafd1e"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/model.safetensors.metadata",
+    "bytes": 124,
+    "sha256": "9d75aff5cc9ad7aed60207e7926fc53b555e87a97680786cee43caf4985c829b"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/download/preprocessor_config.json.metadata",
+    "bytes": 101,
+    "sha256": "962742576e972f814a2a765b1efc33c28113b43a27c388927cc7600c77f52427"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.cache/huggingface/trees/ea8dc2863c51be0a264bab82070e3e8836b02d51.json",
+    "bytes": 846,
+    "sha256": "44f7e45992d7c8d7f64a99c5878e1cb0d99e65c1a7f389b4d1cd42f86c95b1c5"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/.gitattributes",
+    "bytes": 1519,
+    "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/LICENSE.md",
+    "bytes": 7503,
+    "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/README.md",
+    "bytes": 14520,
+    "sha256": "5395522a8a611d0578b6036f47e60445381ee4b2c7508f0e93d9e4c1e876fa63"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/config.json",
+    "bytes": 745,
+    "sha256": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/model.safetensors",
+    "bytes": 1212559808,
+    "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/models/genrecon/facebook/dinov3-vitl16-pretrain-lvd1689m/preprocessor_config.json",
+    "bytes": 585,
+    "sha256": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/inference_results/scannetpp_review54_benchmark_20261102/configs/models/SS-U06.json",
+    "bytes": 1040,
+    "sha256": "fa8a3ef4b11283c3e2507128fc14c925adc3fec1ed36d59d37e0556c4b4c1b5f"
+  },
+  {
+    "path": "/mnt/aoss/scannetpp_review54_benchmark_20261104/configs/models/SH-U105.json",
+    "bytes": 811,
+    "sha256": "1c7a792194b32c10e05a1eea9d7ab045c93af293c16f5e0c548b85b59d04549c"
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/projects/GenRecon/checkpoints/sparse_structure.pt",
+    "bytes": 33578806,
+    "sha256": "cfff0d28a2fe36c2083f0648530441ecedd13390b787a2c2a2274f2dd677525d",
+    "extracted_from": "/mnt/afs/yangjiarui/projects/GenRecon/checkpoints/sparse_structure.pt",
+    "extraction": "aggregator.* tensors only, unchanged values",
+    "tensor_count": 10
+  },
+  {
+    "path": "/mnt/afs/yangjiarui/projects/GenRecon/checkpoints/shape_slat.pt",
+    "bytes": 33578658,
+    "sha256": "12143b5dfefcdac89273c3ea2272f7b358f35d9a5be6ab2803b5b7926591fdad",
+    "extracted_from": "/mnt/afs/yangjiarui/projects/GenRecon/checkpoints/shape_slat.pt",
+    "extraction": "aggregator.* tensors only, unchanged values",
+    "tensor_count": 10
+  }
+]

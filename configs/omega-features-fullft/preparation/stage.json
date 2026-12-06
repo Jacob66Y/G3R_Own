@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--source",
+    "${paths.output}/omega-features",
+    "--ssd",
+    "${paths.staged_data}",
+    "--recent-shape",
+    "${paths.shape_cache}"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "args": [
+    "--prepared",
+    "${paths.prepared}",
+    "--output",
+    "${paths.output}/result4",
+    "--variant",
+    "result4"
+  ]
+}

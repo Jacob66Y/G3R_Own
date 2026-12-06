@@ -1,0 +1,23 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0003_omega_reference/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "omega-features-fullft",
+    "stage": "train",
+    "workflow": "shape"
+  },
+  "data_cfg": {
+    "arguments": [
+      "--data",
+      "${paths.omega_ssd}",
+      "--checkpoint",
+      "${paths.full_shape_initializer}",
+      "--dino",
+      "${paths.dino}"
+    ]
+  },
+  "assets_cfg": {
+    "python": "${paths.training_python}"
+  }
+}

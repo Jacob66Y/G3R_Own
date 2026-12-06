@@ -1,0 +1,18 @@
+{
+  "args": [
+    "--pool",
+    "${paths.output}/bbox14-shape/pool.json",
+    "--cache",
+    "${paths.cache}",
+    "--output",
+    "${paths.shape_cache}",
+    "--checkpoint",
+    "${paths.shape_checkpoint}",
+    "--models-root",
+    "${paths.models_root}",
+    "--dino",
+    "${paths.dino}",
+    "--reuse-cache",
+    "${paths.reuse_shape_cache}"
+  ]
+}

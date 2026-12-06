@@ -1,0 +1,43 @@
+name: genrecon-121-release
+services:
+  app:
+    image: ${G3R_APP_IMAGE:-harbor.lightions.ai/g3r/genrecon:121-20261203}
+    depends_on:
+      video:
+        condition: service_healthy
+    ports:
+      - "${G3R_LISTEN:-0.0.0.0}:${G3R_PORT:-7860}:7860"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${G3R_APP_GPU:-0}"]
+              capabilities: [gpu]
+    shm_size: 16gb
+    restart: unless-stopped
+    volumes:
+      - data:/data
+      - sockets:/run/g3r-video:ro
+      - ./weights/g3r:/g3r/weights:ro
+      - ./runtime/original-build/payload/rootfs.tar:/g3r/runtime/rootfs.tar:ro
+  video:
+    image: ${G3R_VIDEO_IMAGE:-harbor.lightions.ai/g3r/genrecon-video:121-20261203}
+    network_mode: none
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              device_ids: ["${G3R_VIDEO_GPU:-0}"]
+              capabilities: [gpu]
+    shm_size: 6gb
+    restart: unless-stopped
+    volumes:
+      - data:/data
+      - sockets:/run/g3r-video
+      - ./weights/da3:/opt/g3r-da3/models:ro
+      - ./weights/video:/mnt/jfs-hdd/datasets/work/model-weights:ro
+volumes:
+  data:
+  sockets:

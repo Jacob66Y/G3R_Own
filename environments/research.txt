@@ -1,0 +1,2 @@
+# Pinned upstream source used by this integration; PyTorch/CUDA environments stay separate.
+TinyExp @ git+https://github.com/HKUST-SAIL/tinyexp.git@e073643ae6498c5cca4e761b6f35359c8b346279

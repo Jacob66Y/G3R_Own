@@ -1,0 +1,142 @@
+{
+  "models": {
+    "denoiser": {
+      "name": "SparseStructureCentered64FlowModel",
+      "args": {
+        "resolution": 16,
+        "in_channels": 8,
+        "out_channels": 8,
+        "model_channels": 1536,
+        "cond_channels": 1024,
+        "num_blocks": 30,
+        "num_heads": 12,
+        "mlp_ratio": 5.3334,
+        "pe_mode": "rope",
+        "share_mod": true,
+        "initialization": "scaled",
+        "qk_rms_norm": true,
+        "qk_rms_norm_cross": true,
+        "dtype": "bfloat16",
+        "spatial_condition_channels": 9,
+        "spatial_condition_input_resolution": 64,
+        "spatial_condition_base_channels": 64,
+        "spatial_condition_feature_channels": 128
+      },
+      "lora": {
+        "r": 8,
+        "alpha": 16
+      },
+      "projection": {
+        "image_size": 512,
+        "use_camera": false,
+        "refinement_factor": 1,
+        "conv_net": false,
+        "self_attention": false,
+        "bbox_distance_condition": false,
+        "freeze_projection_backbone": true
+      }
+    }
+  },
+  "dataset": {
+    "name": "CenteredShared64",
+    "args": {
+      "image_size": 512,
+      "source_ratio": [
+        9,
+        3,
+        4
+      ],
+      "mesh_drop_probability": 0.05,
+      "mixture_seed": 20261016
+    }
+  },
+  "trainer": {
+    "name": "Centered64FlowMatchingCFGTrainer",
+    "args": {
+      "max_steps": 500000,
+      "batch_size_per_gpu": 4,
+      "batch_split": 2,
+      "num_workers_per_gpu": 4,
+      "optimizer": {
+        "name": "AdamW",
+        "args": {
+          "lr": {
+            "lora": 1e-05,
+            "old": 5e-06,
+            "new": 5e-05
+          },
+          "weight_decay": {
+            "lora": 0,
+            "old_weights": 0.01,
+            "new_weights": 0.01
+          },
+          "betas": [
+            0.9,
+            0.95
+          ],
+          "eps": 1e-08
+        }
+      },
+      "lr_scheduler": {
+        "name": "WarmupCosineLRScheduler",
+        "args": {
+          "warmup_steps": 2000,
+          "total_steps": 500000,
+          "min_lr_scale": 0.1
+        }
+      },
+      "ema_rate": [
+        0.9995
+      ],
+      "mix_precision_mode": "amp",
+      "mix_precision_dtype": "bfloat16",
+      "grad_clip": {
+        "name": "AdaptiveGradClipper",
+        "args": {
+          "max_norm": 1,
+          "clip_percentile": 95
+        }
+      },
+      "finetune_ckpt": {
+        "denoiser": "${GENRECON_CKPT}"
+      },
+      "i_val": 50000,
+      "i_print": 100,
+      "i_log": 100,
+      "i_sample": 1000000000,
+      "i_save": 20000,
+      "i_ddpcheck": 10000,
+      "save_best_on_val": false,
+      "best_val_metric": "loss",
+      "checkpoint_integrity": true,
+      "keep_last_checkpoints": null,
+      "keep_every_n_steps": null,
+      "validation_seed": 20260912,
+      "skip_dataset_snapshot": true,
+      "skip_initial_snapshot": true,
+      "skip_final_snapshot": true,
+      "p_uncond": 0.1,
+      "t_schedule": {
+        "name": "logitNormal",
+        "args": {
+          "mean": 1,
+          "std": 1
+        }
+      },
+      "sigma_min": 1e-05,
+      "image_cond_model": {
+        "name": "DinoV3FeatureExtractor",
+        "args": {
+          "model_name": "${DINO_MODEL}",
+          "image_size": 512
+        }
+      },
+      "prefetch_data": false,
+      "lineage_step_offset": 0,
+      "initialization": "genrecon",
+      "adapter_only_steps": 0
+    }
+  },
+  "data_dir": "${SAGE_TRAIN_MANIFEST}",
+  "val_data_dir": null
+}

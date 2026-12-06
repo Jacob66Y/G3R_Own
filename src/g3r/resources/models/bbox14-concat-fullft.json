@@ -1,0 +1,28 @@
+{
+  "name": "bbox14-concat-fullft",
+  "architecture": "Full-parameter bbox12 + TSDF + observation concat",
+  "commands": {
+    "prepare": {
+      "bbox12": "g3r.preparation.bbox12.launch",
+      "shape": "g3r.preparation.shape_targets.prepare"
+    },
+    "train": {
+      "ss": "g3r.training.bbox14.launch",
+      "shape": "g3r.training.bbox14.launch"
+    }
+  },
+  "checkpoints": {
+    "ss_initializer": {
+      "filename": "sparse_structure.pt",
+      "sha256": "e18c1caddb2357dbf5839f0f7e1569c50d855fcb47e0871483d99c91a14e2bb7",
+      "size_bytes": 2862971400,
+      "kind": "original released GenRecon with rank8/alpha16 LoRA"
+    },
+    "shape_initializer": {
+      "filename": "shape_slat.pt",
+      "sha256": "d9e13be151a213bf67565d2a17341fe97328e455814fb2328a59366344e122fb",
+      "size_bytes": 5410532174,
+      "kind": "original released GenRecon with rank8/alpha16 LoRA"
+    }
+  }
+}

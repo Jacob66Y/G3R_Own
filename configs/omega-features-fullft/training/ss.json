@@ -1,0 +1,16 @@
+{
+  "args": [
+    "ss",
+    "--data",
+    "${paths.staged_data}",
+    "--output",
+    "${paths.output}/omega-ss",
+    "--checkpoint",
+    "${paths.ss_checkpoint}",
+    "--dino",
+    "${paths.dino}"
+  ],
+  "environment": {
+    "CUDA_CACHE_DISABLE": "1"
+  }
+}

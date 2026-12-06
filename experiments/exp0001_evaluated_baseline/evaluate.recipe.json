@@ -1,0 +1,18 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0001_evaluated_baseline/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "evaluated",
+    "stage": "evaluate",
+    "workflow": "default"
+  },
+  "data_cfg": {
+    "config_file": "${paths.evaluation_config}",
+    "dataset_id": "configure-dataset-manifest-identity",
+    "split_id": "configure-split-identity",
+    "dataset_manifest": "${paths.dataset_manifest}",
+    "split_manifest": "${paths.split_manifest}"
+  },
+  "assets_cfg": {}
+}

@@ -1,0 +1,7 @@
+{
+  "args": [
+    "status",
+    "--output",
+    "${paths.output}/omega-features"
+  ]
+}

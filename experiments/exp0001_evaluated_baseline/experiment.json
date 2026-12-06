@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "exp0001_evaluated_baseline",
+  "title": "Reproduce evaluated observed9 pipeline",
+  "question": "Can the managed pipeline preserve the established evaluated model and protocol?",
+  "hypothesis": "Fixed SS-U06/SH-U105 and unchanged algorithms preserve the reference behavior.",
+  "model": "evaluated",
+  "baseline": "evaluated-observed9-v1",
+  "protocol": "input_visible_scene_rigid_v3",
+  "owner": "Jacob66Y",
+  "status": "ready",
+  "issue_url": "",
+  "outcome": null,
+  "conclusion": ""
+}

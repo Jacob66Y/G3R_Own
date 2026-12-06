@@ -1,0 +1,46 @@
+{
+  "name": "evaluated",
+  "architecture": "Evaluated observed9 SS-U06 / SH-U105 with compatible texture",
+  "commands": {
+    "prepare": {
+      "default": "g3r.inference.pipeline.cli"
+    },
+    "train": {
+      "historical": "g3r.training.runner"
+    },
+    "infer": {
+      "default": "g3r.inference.ordinary",
+      "ordinary": "g3r.inference.ordinary",
+      "chunk-first": "g3r.inference.chunk_first.entry"
+    },
+    "evaluate": {
+      "default": "g3r.evaluation.protocol.cli"
+    },
+    "demo": {
+      "default": "g3r.demo.entry"
+    }
+  },
+  "checkpoints": {
+    "SS-U06": {
+      "filename": "denoiser_ema0.9995_step0100000.pt",
+      "architecture": "SparseStructureCentered64FlowModel",
+      "step": 100000,
+      "source": "ss64_mixed_100k_20261019/genrecon_init",
+      "sha256": "6a7b5ce83205b5f496b0996cf22a6dd3777df7bb2e0fde4e7d354f8b66b0fb4a"
+    },
+    "SH-U105": {
+      "filename": "denoiser_ema0.9995_step0800000.pt",
+      "architecture": "ShapeCentered64FlowModel",
+      "step": 800000,
+      "source": "shape64_chunks_objects_continue_1m_20261025_r2/ckpts",
+      "sha256": "827fe290d29065035f3bef6447b115102e21ee6e3587f9368d2ddf312f6fe95c"
+    },
+    "texture-100k": {
+      "filename": "denoiser_ema0.9995_step0100000.pt",
+      "architecture": "TextureTSDFObservedFlowModel",
+      "step": 100000,
+      "source": "imported_shape400k_texture100k_ema_20261012T112539Z/extracted/texture",
+      "sha256": "85344307c35d536fdf027e1a94ad86a0877e01453d40503877bdc7cc6d536afb"
+    }
+  }
+}

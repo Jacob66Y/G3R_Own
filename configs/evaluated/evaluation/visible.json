@@ -1,0 +1,6 @@
+{
+  "args": [
+    "run-visible",
+    "${paths.evaluation_config}"
+  ]
+}

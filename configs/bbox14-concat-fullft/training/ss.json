@@ -1,0 +1,19 @@
+{
+  "args": [
+    "ss",
+    "--cache",
+    "${paths.cache}",
+    "--output",
+    "${paths.output}/bbox14-ss",
+    "--checkpoint",
+    "${paths.ss_checkpoint}",
+    "--dino",
+    "${paths.dino}",
+    "--models-root",
+    "${paths.models_root}",
+    "--shape-cache",
+    "${paths.shape_cache}",
+    "--reuse-shape-cache",
+    "${paths.reuse_shape_cache}"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "time_zone": "Asia/Shanghai",
+  "scope": "Personal repository management and adapters; no new model qualification",
+  "checks": {
+    "management_and_actual_tinyexp": "47 passed",
+    "selected_geometry_condition_preparation_and_omega_resume_contracts": "16 passed; 1 excluded for unavailable Open3D",
+    "syntax": "382 Python files parsed",
+    "governance": "3 experiment records; model operation boundaries and tracked artifacts checked",
+    "manifests": "369 code files; five SHA256SUMS files",
+    "distribution": "wheel and sdist built and inspected"
+  },
+  "limits": [
+    "No full evaluated-checkpoint preparation/inference/texture/render execution",
+    "No eight-GPU Full14/Omega training or feature extraction",
+    "One legacy structural-mask evaluation test unavailable without Open3D",
+    "Selected CPU optimizer/RNG tests use PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python to avoid an inherited host ONNX/protobuf mismatch",
+    "Full14 historical checkpoints do not capture per-rank RNG; exact stochastic resume is not claimed",
+    "GitHub required status checks and Project board administration need GitHub UI/API credentials; SSH only publishes Git content"
+  ],
+  "upstream": "SG3X/G3R dev 1372041560bea29ecf5b5f5a8f722381e4eeda05",
+  "tinyexp": "e073643ae6498c5cca4e761b6f35359c8b346279",
+  "aoss_operations": 0
+}

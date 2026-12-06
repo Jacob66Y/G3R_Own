@@ -1,0 +1,93 @@
+{
+  "branch": "model/bbox14-concat-fullft",
+  "fresh_checks": {
+    "pytest": "27 passed in final complete suite (1 upstream warning)",
+    "full_width_meta_model": [
+      {
+        "stage": "ss",
+        "keys": 845,
+        "parameters": 1488423688,
+        "all_trainable": true,
+        "condition_mlp_in": 1152
+      },
+      {
+        "stage": "shape",
+        "keys": 844,
+        "parameters": 1488497440,
+        "all_trainable": true,
+        "condition_mlp_in": 1152
+      }
+    ],
+    "preparation_imports": "bbox12 launcher and shape prepare/worker/global modules imported",
+    "training": "reduced-width SS and sparse shape forward/backward; exact 8-rank global64/depth quotas; sampler resume; full optimizer/scheduler/EMA resume; LoRA merge key checks",
+    "geometry": "native64 signed fields, exact face-distance oracles, crop rotation/scale, empty/overlap signs, channel12/13 depth schema; frozen shape plan identity",
+    "released_initializer_keys": [
+      {
+        "stage": "ss",
+        "checkpoint": "sparse_structure.pt",
+        "size_bytes": 2862971400,
+        "source_keys": 1011,
+        "strict_backbone_keys": 641,
+        "lora_pairs": 150,
+        "new_condition_keys": 204,
+        "status": "strict backbone/LoRA shapes and ignored prefixes match on meta device; numerical merge covered by CPU test"
+      },
+      {
+        "stage": "shape",
+        "checkpoint": "shape_slat.pt",
+        "size_bytes": 5410532174,
+        "source_keys": 1010,
+        "strict_backbone_keys": 640,
+        "lora_pairs": 150,
+        "new_condition_keys": 204,
+        "status": "strict backbone/LoRA shapes and ignored prefixes match on meta device; numerical merge covered by CPU test"
+      }
+    ],
+    "initializer_sha256": "Both original released initializer hashes freshly computed and registered",
+    "reduced_gpu_smoke": [
+      {
+        "stage": "ss",
+        "device": "cuda",
+        "dtype": "bfloat16 autocast / FP32 parameters",
+        "native_condition": [
+          14,
+          64,
+          64,
+          64
+        ],
+        "output": [
+          1,
+          8,
+          16,
+          16,
+          16
+        ],
+        "finite_forward_and_gradients": true,
+        "two_optimizer_updates": true,
+        "support_preserved": true
+      },
+      {
+        "stage": "shape",
+        "device": "cuda",
+        "dtype": "bfloat16 autocast / FP32 parameters",
+        "native_condition": [
+          14,
+          64,
+          64,
+          64
+        ],
+        "output": [
+          3,
+          32
+        ],
+        "finite_forward_and_gradients": true,
+        "two_optimizer_updates": true,
+        "support_preserved": true
+      }
+    ]
+  },
+  "limitations": [
+    "No full-width GPU forward, eight-GPU training, scene preparation or dataset pass: only one CUDA device visible and production cache/initializer paths are not configured.",
+    "No full14 inference/evaluation/demo; these commands reject unsupported workflows."
+  ]
+}

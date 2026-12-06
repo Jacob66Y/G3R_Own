@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "exp0003_omega_reference",
+  "title": "Omega accepted feature/training reference",
+  "question": "Can extraction, staging and SSD r2 training retain their provenance and resume behavior?",
+  "hypothesis": "Separate extraction/training environments and immutable features preserve the accepted contract.",
+  "model": "omega-features-fullft",
+  "baseline": "retained-accepted-recipe",
+  "protocol": "input_visible_scene_rigid_v3",
+  "owner": "Jacob66Y",
+  "status": "ready",
+  "issue_url": "",
+  "outcome": null,
+  "conclusion": ""
+}

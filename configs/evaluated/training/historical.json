@@ -1,0 +1,14 @@
+{
+  "args": [
+    "--config",
+    "${paths.training_recipe}",
+    "--output_dir",
+    "${paths.output}/historical-training",
+    "--data_dir",
+    "${paths.training_data}",
+    "--num_gpus",
+    "8",
+    "--auto_retry",
+    "0"
+  ]
+}

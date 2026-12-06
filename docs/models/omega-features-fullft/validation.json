@@ -1,0 +1,69 @@
+{
+  "branch": "model/omega-features-fullft",
+  "checks": {
+    "cpu_suite": "45 passed, 8 subtests passed in the final complete suite",
+    "coverage": [
+      "full-width meta construction and released initializer/LoRA/DINO expansion shapes",
+      "SS/shape forward/backward, online aggregator/CNN gradients",
+      "r3 feature ordering, 9216 dimensions, projection/interpolation parity, masks and gradients",
+      "camera affine/Sim3, raw replay, pixel-center mapping and ICP QC",
+      "target reuse/crop identity, preparation receipts/resume/finalization and paired stage readers",
+      "exact global64 sampler quota/resume, SSD staging allowlist and immutable SQLite restart",
+      "checkpoint hash commits, optimizer/EMA/sampler/per-rank RNG restore",
+      "recipe data key reaches the SSD reader"
+    ]
+  },
+  "released_initializer_keys": [
+    {
+      "stage": "ss",
+      "checkpoint": "sparse_structure.pt",
+      "source_keys": 1011,
+      "model_keys": 855,
+      "parameters": 1933029769,
+      "all_trainable": true,
+      "condition_width": 9344,
+      "aggregator_width": 9216,
+      "status": "original initializer keys/shapes, LoRA merge and DINO expansion passed on meta device"
+    },
+    {
+      "stage": "shape",
+      "checkpoint": "shape_slat.pt",
+      "source_keys": 1010,
+      "model_keys": 854,
+      "parameters": 1933103521,
+      "all_trainable": true,
+      "condition_width": 9344,
+      "aggregator_width": 9216,
+      "status": "original initializer keys/shapes, LoRA merge and DINO expansion passed on meta device"
+    }
+  ],
+  "hardware": {
+    "visible_cuda_devices": 1,
+    "reduced_gpu_smoke": {
+      "stages": [
+        "ss",
+        "shape"
+      ],
+      "device": "cuda",
+      "dtype": "bfloat16 autocast / FP32 parameters",
+      "fixture": "reduced transformer width24, aggregator6/8; native bbox12x64^3 and CNN128",
+      "finite_forward_and_gradients": true,
+      "optimizer_updates": true,
+      "trainable_components": [
+        "aggregator.feature_mlp",
+        "aggregator.weight_mlp",
+        "bbox_tsdf_encoder",
+        "condition_mlps",
+        "transformer"
+      ],
+      "unconditional_zero": true
+    },
+    "eight_gpu_training_smoke": "blocked: exactly eight devices required"
+  },
+  "not_run": [
+    "real SAGE extraction and frozen backbone feature replay",
+    "production-width GPU forward and eight-rank DDP updates",
+    "new full14/Omega inference: outside agreed scope"
+  ],
+  "aoss_operations": 0
+}

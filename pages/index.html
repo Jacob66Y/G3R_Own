@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G³R: Generative 3D Reconstruction via Antithetical Spatial Prompting</title>
+  <meta
+    name="description"
+    content="G3R is a mask-free generative framework for unified in-situ object and background 3D reconstruction from unposed multi-view RGB images via antithetical spatial prompting."
+  />
+  <link rel="icon" type="image/png" href="assets/images/g3r_logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="container navbar-inner">
+      <a class="nav-brand" href="#top">
+        <img src="assets/images/g3r_logo.png" alt="G³R Logo" />
+        <span>G³R</span>
+      </a>
+      <div class="nav-links">
+        <a href="#video">Video</a>
+        <a href="#comparisons">Comparisons</a>
+        <a href="#method">Method</a>
+        <a href="#benchmarks">Benchmarks</a>
+        <a href="#granularity">Granularity</a>
+        <a href="#citation">BibTeX</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-logo-wrap">
+        <img class="hero-logo" src="assets/images/g3r_logo.png" alt="G³R Logo" />
+      </div>
+      <div>
+        <span class="venue-pill">
+          <span class="venue-dot"></span>
+          Unified Mask-Free Compositional 3D Reconstruction
+        </span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="g3r-gradient">G³R</span>: Generative 3D Reconstruction via Antithetical Spatial Prompting
+      </h1>
+
+      <div class="authors">
+        <span class="author-item">Jiarui Yang<sup>2,3*</sup></span>
+        <span class="author-item">Haoran Sun<sup>2*</sup></span>
+        <span class="author-item">Guibiao Liao<sup>4,2</sup></span>
+        <span class="author-item">Mochu Xiang<sup>4,2</sup></span>
+        <span class="author-item">Shenghua Gao<sup>4,2</sup></span>
+        <span class="author-item">Yizhou Yu<sup>4,2</sup></span>
+        <span class="author-item">Ping Tan<sup>1,2</sup></span>
+        <span class="author-item">Heng Li<sup>1,2†</sup></span>
+      </div>
+
+      <div class="affiliations">
+        <span><sup>1</sup>Hong Kong University of Science and Technology</span>
+        <span><sup>2</sup>Shenzhen Loop Area Institute (SLAI)</span>
+        <span><sup>3</sup>University of Toronto</span>
+        <span><sup>4</sup>The University of Hong Kong</span>
+      </div>
+      <div class="author-notes">* Equal contribution &nbsp;·&nbsp; † Corresponding author</div>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/HKUST-SAIL/G3R" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          Code (GitHub)
+        </a>
+        <a class="btn" href="#citation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          Paper / BibTeX
+        </a>
+        <a class="btn" href="#video">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Video Showcase
+        </a>
+        <a class="btn" href="#comparisons">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/><polyline points="9 18 3 12 9 6"/></svg>
+          Interactive Comparisons
+        </a>
+      </div>
+
+      <!-- Key Metrics Strip -->
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-value accent-teal">0 Masks</div>
+          <div class="kpi-label">Mask-Free Compositional 3D</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value accent-coral">-22.2% CD</div>
+          <div class="kpi-label">vs. ShapeR w/ GT Masks (SCRREAM)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value accent-blue">-44.1% CD</div>
+          <div class="kpi-label">vs. VGGT Scene Recon (SCRREAM)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">16.8 s</div>
+          <div class="kpi-label">20 Chunks + 50 Objects (1-Step SS)</div>
+        </div>
+      </div>
+
+      <!-- Teaser Figure -->
+      <div class="teaser-card">
+        <img src="assets/images/teaser.png" alt="G3R Teaser Figure" data-zoomable />
+        <p class="figure-caption">
+          <strong>Unified in-situ object and background reconstruction with G³R.</strong>
+          From unposed RGB images, positive and negative 3D boxes specify what to reconstruct and what to exclude.
+          A shared model produces a textured scene with independent objects in a common coordinate system—without input instance masks.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Abstract & Highlights -->
+  <section class="section" id="abstract">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Abstract</span>
+        <h2 class="section-title">Why Antithetical Spatial Prompting?</h2>
+      </div>
+      <div class="container-narrow">
+        <div class="abstract-box">
+          Compositional 3D reconstruction recovers objects and background, but existing methods rely on instance masks prone to errors under occlusion, unfavorable viewpoints, and clutter.
+          We introduce <strong>G³R</strong>, a mask-free generative framework for unified reconstruction of objects and background <em>in situ</em> from unposed multi-view RGB images.
+          Our key insight is to train the occupancy prediction stage to jointly separate and complete targets from unsegmented scene observations.
+          We condition this prediction on coarse 3D boxes as <strong>antithetical spatial prompts</strong>: a <strong>positive box</strong> specifies the target, while <strong>negative boxes</strong> identify objects to exclude.
+          A leave-one-out scheme uses a shared generator to reconstruct selected objects and background, including unboxed content.
+          Spatially aligned multi-view image and depth-derived geometric features constrain observed geometry, while the generative prior completes unobserved regions.
+          G³R achieves state-of-the-art geometric fidelity in scene and object reconstruction across real and synthetic datasets, outperforming object-centric baselines even when supplied with ground-truth masks.
+        </div>
+      </div>
+
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon">🎯</div>
+          <h3>Generation as 3D Segmentation</h3>
+          <p>
+            Repurposes the sparse-structure occupancy stage of a native 3D generator to jointly separate and complete targets—eliminating fragile 2D/3D instance masks.
+          </p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">🧩</div>
+          <h3>Unified Leave-One-Out Generator</h3>
+          <p>
+            Reconstructs every selected object and the remaining background (including unboxed clutter) in situ with a single shared model—zero pose estimation needed.
+          </p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon">⚡</div>
+          <h3>Fast &amp; Robust Inference</h3>
+          <p>
+            DMD2 one-step distillation + optional SS noise inversion reconstructs 20 chunks and 50 objects in 16.8s while staying robust to ±10° / ±10% box jitter.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Showcase Section -->
+  <section class="section section-alt" id="video">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Video Showcase</span>
+        <h2 class="section-title">Dynamic Scene &amp; Object Reconstruction</h2>
+        <p class="section-desc">
+          Switch between clips to inspect full-scene in-situ reconstruction, compositional object separation, and controllable granularity.
+        </p>
+      </div>
+
+      <div class="video-shell">
+        <div class="video-tabs" role="tablist">
+          <button class="pill-btn active" data-video-tab="teaser">1. Overview &amp; Teaser</button>
+          <button class="pill-btn" data-video-tab="scannet">2. ScanNet++ Scenes</button>
+          <button class="pill-btn" data-video-tab="scrream">3. SCRREAM Objects</button>
+          <button class="pill-btn" data-video-tab="granularity">4. Granularity Control</button>
+        </div>
+
+        <div class="video-stage">
+          <video id="showcase-video" controls autoplay muted loop playsinline preload="metadata"></video>
+          <div class="video-motion-fallback active" id="video-fallback">
+            <img id="video-fallback-img" src="assets/images/teaser.png" alt="Motion preview" />
+            <div class="video-overlay-bar">
+              <div class="video-overlay-left">
+                <button class="video-play-toggle" id="video-play-toggle" aria-label="Pause preview">❚❚</button>
+                <span id="video-fallback-title">Overview &amp; In-Situ Compositional Reconstruction</span>
+              </div>
+              <span class="video-drop-hint" id="video-fallback-hint">Drop assets/videos/teaser_demo.mp4</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-meta-row">
+          <div class="video-caption" id="video-caption"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Left-Right Comparisons -->
+  <section class="section" id="comparisons">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Interactive Qualitative Comparisons</span>
+        <h2 class="section-title">Drag to Compare Against State-of-the-Art Baselines</h2>
+        <p class="section-desc">
+          Slide left and right to compare G³R directly with scene-centric and object-centric baselines. Choose any scene and any pair of methods below.
+        </p>
+      </div>
+
+      <!-- Slider 1: Scene-Level (ScanNet++) -->
+      <div class="compare-card" id="scene-compare">
+        <div class="compare-toolbar">
+          <div class="compare-scene-pills">
+            <button class="pill-btn active" data-scene="classroom">ScanNet++ Classroom</button>
+            <button class="pill-btn" data-scene="dining">ScanNet++ Dining Room</button>
+            <button class="pill-btn" data-scene="lab">ScanNet++ Lab Workstation</button>
+          </div>
+          <div class="compare-selectors">
+            <label class="method-select-group">
+              <span class="badge-left"></span> Left:
+              <select class="select-left" aria-label="Left method"></select>
+            </label>
+            <label class="method-select-group">
+              <span class="badge-right"></span> Right:
+              <select class="select-right" aria-label="Right method"></select>
+            </label>
+          </div>
+        </div>
+
+        <div class="ba-slider" tabindex="0" role="slider" aria-label="Scene comparison slider">
+          <img class="ba-img-base" src="assets/comparisons/scannet_classroom_ours_mesh.jpg" alt="Right comparison" />
+          <div class="ba-overlay">
+            <img src="assets/comparisons/scannet_classroom_genrecon.jpg" alt="Left comparison" />
+          </div>
+          <div class="ba-divider"></div>
+          <div class="ba-handle" aria-hidden="true">⇄</div>
+          <span class="ba-label ba-label-left">GenRecon</span>
+          <span class="ba-label ba-label-right">G³R (Ours, Instance Mesh)</span>
+        </div>
+
+        <div class="compare-footer">
+          <span class="compare-note"></span>
+          <button class="sweep-btn" type="button">⇄ Auto-Sweep</button>
+        </div>
+      </div>
+
+      <!-- Slider 2: Object-Level (SCRREAM & ScanNet++) -->
+      <div class="compare-card" id="object-compare">
+        <div class="compare-toolbar">
+          <div class="compare-scene-pills">
+            <button class="pill-btn active" data-scene="scrream_desk">SCRREAM Desk</button>
+            <button class="pill-btn" data-scene="scrream_bedroom">SCRREAM Bedroom</button>
+            <button class="pill-btn" data-scene="scannet_monitors">ScanNet++ Monitors</button>
+            <button class="pill-btn" data-scene="scannet_cart">ScanNet++ Bottle Cart</button>
+          </div>
+          <div class="compare-selectors">
+            <label class="method-select-group">
+              <span class="badge-left"></span> Left:
+              <select class="select-left" aria-label="Left object method"></select>
+            </label>
+            <label class="method-select-group">
+              <span class="badge-right"></span> Right:
+              <select class="select-right" aria-label="Right object method"></select>
+            </label>
+          </div>
+        </div>
+
+        <div class="ba-slider" tabindex="0" role="slider" aria-label="Object comparison slider">
+          <img class="ba-img-base" src="assets/comparisons/scrream_desk_ours.jpg" alt="Right object comparison" />
+          <div class="ba-overlay">
+            <img src="assets/comparisons/scrream_desk_shaper.jpg" alt="Left object comparison" />
+          </div>
+          <div class="ba-divider"></div>
+          <div class="ba-handle" aria-hidden="true">⇄</div>
+          <span class="ba-label ba-label-left">ShapeR (w/ GT Mask)</span>
+          <span class="ba-label ba-label-right">G³R (Ours, Mask-Free)</span>
+        </div>
+
+        <div class="compare-footer">
+          <span class="compare-note"></span>
+          <button class="sweep-btn" type="button">⇄ Auto-Sweep</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Method & Interactive Prompting Explainer -->
+  <section class="section section-alt" id="method">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Method</span>
+        <h2 class="section-title">Antithetical Spatial Prompting &amp; Architecture</h2>
+        <p class="section-desc">
+          Explore how positive (B⁺) and negative (B⁻) 3D bounding boxes control a single shared 3D generator across object, background, and grouped queries.
+        </p>
+      </div>
+
+      <!-- Interactive Prompting Explainer -->
+      <div class="method-card">
+        <div class="explainer-grid">
+          <div class="explainer-svg-wrap">
+            <svg viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive antithetical spatial prompting schematic">
+              <!-- Room floor / background -->
+              <g id="svg-mesh-bg" style="transition: opacity 0.35s ease;">
+                <polygon points="35,235 270,295 505,235 270,175" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5" />
+                <polygon points="35,235 35,70 270,22 270,175" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2" />
+                <polygon points="505,235 505,70 270,22 270,175" fill="#edf2f7" stroke="#94a3b8" stroke-width="1.2" />
+                <!-- Unboxed wall art -->
+                <rect x="85" y="95" width="54" height="36" rx="3" fill="#94a3b8" opacity="0.65" />
+                <text x="112" y="117" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="700">Unboxed</text>
+              </g>
+
+              <!-- Scene Chunk Positive Box -->
+              <rect id="svg-box-chunk" x="28" y="18" width="484" height="278" rx="10" fill="none" style="transition: all 0.35s ease;" />
+
+              <!-- Table Mesh -->
+              <g id="svg-mesh-table" style="transition: opacity 0.35s ease;">
+                <polygon points="210,192 350,158 430,185 290,222" fill="#d9ac63" stroke="#8a6529" stroke-width="1.5" />
+                <rect x="225" y="198" width="8" height="46" fill="#a87c34" />
+                <rect x="288" y="218" width="8" height="48" fill="#a87c34" />
+                <rect x="410" y="184" width="8" height="46" fill="#a87c34" />
+              </g>
+              <rect id="svg-box-table" x="200" y="148" width="238" height="122" rx="8" style="transition: all 0.35s ease;" />
+
+              <!-- Lamp Mesh on table -->
+              <g id="svg-mesh-lamp" style="transition: opacity 0.35s ease;">
+                <rect x="336" y="138" width="8" height="34" fill="#475569" />
+                <polygon points="318,140 362,140 352,110 328,110" fill="#6ea39b" stroke="#314452" stroke-width="1.5" />
+                <ellipse cx="340" cy="172" rx="14" ry="5" fill="#314452" />
+              </g>
+              <rect id="svg-box-lamp" x="310" y="102" width="60" height="78" rx="6" style="transition: all 0.35s ease;" />
+
+              <!-- Chair Mesh -->
+              <g id="svg-mesh-chair" style="transition: opacity 0.35s ease;">
+                <polygon points="105,198 168,182 204,198 142,216" fill="#6e90b2" stroke="#314452" stroke-width="1.5" />
+                <polygon points="105,198 105,134 166,120 166,182" fill="#5c82ab" stroke="#314452" stroke-width="1.5" />
+                <rect x="112" y="204" width="7" height="44" fill="#314452" />
+                <rect x="142" y="214" width="7" height="44" fill="#314452" />
+                <rect x="192" y="196" width="7" height="42" fill="#314452" />
+              </g>
+              <rect id="svg-box-chair" x="96" y="112" width="116" height="150" rx="8" style="transition: all 0.35s ease;" />
+
+              <!-- Output banner -->
+              <rect x="36" y="270" width="468" height="28" rx="14" fill="#1e293b" opacity="0.92" />
+              <text id="svg-output-label" x="270" y="288" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="600">
+                Output: Chair Mesh (in situ, neighbors excluded)
+              </text>
+            </svg>
+          </div>
+
+          <div class="explainer-modes">
+            <button class="mode-btn active" data-prompt-mode="object" type="button">
+              <div class="mode-btn-title">🟢 Object Query (Leave-One-Out)</div>
+              <p class="mode-btn-desc">
+                Target object box is <strong>Positive (B⁺)</strong>; all neighboring object boxes are <strong>Negative (B⁻)</strong>. Separates cluttered objects cleanly without masks.
+              </p>
+            </button>
+            <button class="mode-btn" data-prompt-mode="background" type="button">
+              <div class="mode-btn-title">🏠 Background &amp; Unboxed Query</div>
+              <p class="mode-btn-desc">
+                Overlapping scene chunks are <strong>Positive (B⁺)</strong>; all selected object boxes are <strong>Negative (B⁻)</strong>. Synchronized denoising recovers walls, floors, and unboxed items.
+              </p>
+            </button>
+            <button class="mode-btn" data-prompt-mode="group" type="button">
+              <div class="mode-btn-title">🔗 Zero-Shot Granularity Merge</div>
+              <p class="mode-btn-desc">
+                Replace individual boxes with a coarser enclosing <strong>Positive (B⁺)</strong> box to reconstruct multiple objects jointly—no retraining required.
+              </p>
+            </button>
+            <div class="prompt-formula" id="prompt-formula"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Pipeline Figure -->
+      <div class="method-card">
+        <img src="assets/images/pipeline.png" alt="G3R Full Architecture Pipeline" data-zoomable />
+        <p class="figure-caption">
+          <strong>Overview of G³R.</strong> Multi-view DINOv3 image features (IBRNet-style aggregation), projective TSDF + binary observation mask (from VGGT depth), and 12-channel positive/negative 3D box features are fused into a spatially aligned conditioning volume G<sub>k</sub> for a shared TRELLIS.2-based DiT generator.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Quantitative Benchmarks -->
+  <section class="section" id="benchmarks">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Quantitative Results</span>
+        <h2 class="section-title">Interactive Benchmark Visualizations</h2>
+        <p class="section-desc">
+          Explore object-level accuracy, scene-level fidelity, ablation studies, and inference complexity across SCRREAM and ScanNet++.
+        </p>
+      </div>
+
+      <div class="viz-panel">
+        <div class="viz-tabs" role="tablist">
+          <button class="pill-btn active" data-viz-tab="object">Object-Level (SCRREAM)</button>
+          <button class="pill-btn" data-viz-tab="scene">Scene-Level (ScanNet++ &amp; SCRREAM)</button>
+          <button class="pill-btn" data-viz-tab="ablation">Ablations &amp; Robustness</button>
+          <button class="pill-btn" data-viz-tab="efficiency">Inference Efficiency</button>
+        </div>
+
+        <div class="viz-subcontrols" id="viz-subcontrols"></div>
+        <div class="viz-insight" id="viz-insight"></div>
+
+        <div class="chart-box">
+          <canvas id="benchmark-chart"></canvas>
+        </div>
+
+        <div id="viz-table-container"></div>
+
+        <div class="rank-legend">
+          <span class="rank-swatch"><span style="background:var(--rank-1);"></span> 1st Best</span>
+          <span class="rank-swatch"><span style="background:var(--rank-2);"></span> 2nd Best</span>
+          <span class="rank-swatch"><span style="background:var(--rank-3);"></span> 3rd Best</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Granularity Control & Generation as Segmentation -->
+  <section class="section section-alt" id="granularity">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Capabilities &amp; Robustness</span>
+        <h2 class="section-title">Granularity Control &amp; Generation as 3D Segmentation</h2>
+        <p class="section-desc">
+          Click any figure to zoom in. G³R adapts to coarse, fine, and perturbed 3D boxes while using sparse-structure occupancy as an emergent 3D instance mask.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <h3>Granularity Control &amp; Box Jitter Robustness</h3>
+          <img src="assets/images/granularity_control.png" alt="Granularity Control and Jitter Robustness" data-zoomable />
+          <p>
+            <strong>(a) Coarse boxes</strong> merge object groups into single components; <strong>(b) Fine boxes</strong> decompose individual objects; <strong>(c) Jittered boxes</strong> (±10° rotation, ±10% translation, 0.9–1.1× scale) still yield clean reconstructions.
+          </p>
+        </div>
+        <div class="gallery-card">
+          <h3>Region-Based Target Separation</h3>
+          <img src="assets/images/region_prompting.png" alt="Region-Based Target Separation" data-zoomable />
+          <p>
+            Given unsegmented scene observations, G³R uses a positive 3D box to specify the target and negative boxes to exclude neighboring objects, predicting complete target occupancy without input masks.
+          </p>
+        </div>
+      </div>
+
+      <div class="method-card" style="margin-top:24px;">
+        <h3 style="margin:0 0 12px;font-size:1.06rem;color:var(--ink-strong);">3D Generation as Instance Segmentation (Supplementary Examples)</h3>
+        <img src="assets/images/gen_as_seg.png" alt="Generation as 3D Instance Segmentation" data-zoomable />
+        <p class="figure-caption">
+          Each row shows an input image with 3D box prompts (left), emergent 3D instance segmentation via the generated object sparse structure (middle), and the final reconstructed object mesh with gray background (right).
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citation Section -->
+  <section class="section" id="citation">
+    <div class="container-narrow">
+      <div class="section-header">
+        <span class="section-eyebrow">Citation</span>
+        <h2 class="section-title">BibTeX</h2>
+      </div>
+      <div class="bibtex-card">
+        <button class="copy-btn" id="copy-bibtex" type="button">Copy BibTeX</button>
+        <pre id="bibtex-code">@inproceedings{yang2027g3r,
+  title     = {G$^3$R: Generative 3D Reconstruction via Antithetical Spatial Prompting},
+  author    = {Yang, Jiarui and Sun, Haoran and Liao, Guibiao and Xiang, Mochu and Gao, Shenghua and Yu, Yizhou and Tan, Ping and Li, Heng},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2027}
+}</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p style="margin:0 0 6px;">
+        <strong>G³R: Generative 3D Reconstruction via Antithetical Spatial Prompting</strong>
+      </p>
+      <p style="margin:0;">
+        HKUST · Shenzhen Loop Area Institute · University of Toronto · HKU &nbsp;|&nbsp;
+        Released under the MIT License.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Click-to-zoom Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <img id="lightbox-img" src="" alt="Zoomed figure" />
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Copy to local_only/paths.local.yaml; use local/AFS/approved SSD paths only.
+paths:
+  scene_config: /absolute/scene-config.json
+  evaluation_config: /absolute/evaluation-config.json
+  prepared: /absolute/immutable/prepared-scene
+  ss_checkpoint: /absolute/SS-U06/denoiser_ema0.9995_step0100000.pt
+  shape_checkpoint: /absolute/SH-U105/denoiser_ema0.9995_step0800000.pt
+  texture_checkpoint: /absolute/texture/denoiser_ema0.9995_step0100000.pt
+  models_root: /absolute/released-models
+  dino: /absolute/dinov3-vitl16
+  bbox_cache: /absolute/finalized-bbox-cache
+  bbox_control: /absolute/new-bbox-control
+  bbox_output: /absolute/new-bbox-preparation
+  shape_cache: /absolute/finalized-shape-targets
+  shape_output: /absolute/new-shape-targets
+  full_ss_initializer: /absolute/released/sparse_structure.pt
+  full_shape_initializer: /absolute/released/shape_slat.pt
+  omega_output: /absolute/omega-preparation
+  omega_checkpoint: /absolute/omega-1B-512.pt
+  omega_python: /absolute/omega-extraction-env/bin/python
+  icp_root: /absolute/validated-icp-sidecars
+  training_python: /absolute/training-env/bin/python
+  omega_ssd: /opt/ssd/g3r/omega
+  bbox_pool: /absolute/finalized-pool.json
+  dataset_manifest: /absolute/dataset-manifest.json
+  split_manifest: /absolute/split-manifest.json
+  source_manifest: /absolute/source-manifest.json
+  output: /absolute/new-output-placeholder
+  gt_room_mesh: /absolute/gt-room.ply
+  predicted_room_mesh: /absolute/predicted-room.ply

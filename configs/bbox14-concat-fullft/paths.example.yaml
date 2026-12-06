@@ -1,0 +1,17 @@
+# Copy to local_only/paths.local.yaml and replace every required path.
+# All paths must be local/AFS/approved SSD; AOSS remains stopped.
+paths:
+  output: /absolute/new/output/root
+  write_root: /absolute/new/output/root
+  cache: /absolute/finalized/bbox14/cache
+  shape_cache: /absolute/new/shape/cache
+  reuse_shape_cache: /absolute/compatible/shape/cache
+  models_root: /absolute/models
+  dino: /absolute/models/dinov3-vitl16
+  ss_checkpoint: /absolute/initializer/sparse_structure.pt
+  shape_checkpoint: /absolute/initializer/shape_slat.pt
+  clean_root: /absolute/SAGE/clean
+  native_cache: /absolute/configure/native_cache
+  shape_encoder: /absolute/configure/shape_encoder
+  ss_encoder: /absolute/configure/ss_encoder
+  target_cache: /absolute/configure/target_cache

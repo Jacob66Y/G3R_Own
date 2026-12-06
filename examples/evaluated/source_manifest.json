@@ -1,0 +1,107 @@
+{
+  "dataset": "front3d",
+  "scene": "scene",
+  "bbox_source": "gt",
+  "camera_records": [
+    {
+      "frame": "0",
+      "rgb": "/absolute/rgb.png",
+      "depth": "/absolute/depth.npy",
+      "depth_scale": 1.0,
+      "width": 640,
+      "height": 480,
+      "intrinsics_rgb_pixels": [
+        [
+          500,
+          0,
+          320
+        ],
+        [
+          0,
+          500,
+          240
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "intrinsics_depth_pixels": [
+        [
+          500,
+          0,
+          320
+        ],
+        [
+          0,
+          500,
+          240
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "intrinsics_normalized": [
+        [
+          0.78125,
+          0,
+          0.5
+        ],
+        [
+          0,
+          1.0416666666666667,
+          0.5
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "world_to_camera": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "rows": [],
+  "detector_boxes": [],
+  "scene_bounds": [
+    [
+      -1,
+      -1,
+      0
+    ],
+    [
+      1,
+      1,
+      2
+    ]
+  ],
+  "floor_z": 0
+}

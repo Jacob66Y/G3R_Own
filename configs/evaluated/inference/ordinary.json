@@ -1,0 +1,6 @@
+{
+  "args": [
+    "infer",
+    "${paths.scene_config}"
+  ]
+}

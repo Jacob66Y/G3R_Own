@@ -1,0 +1,27 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0002_full14_reference/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "bbox14-concat-fullft",
+    "stage": "train",
+    "workflow": "shape"
+  },
+  "data_cfg": {
+    "arguments": [
+      "--cache",
+      "${paths.bbox_cache}",
+      "--checkpoint",
+      "${paths.full_shape_initializer}",
+      "--dino",
+      "${paths.dino}",
+      "--models-root",
+      "${paths.models_root}",
+      "--shape-cache",
+      "${paths.shape_cache}"
+    ]
+  },
+  "assets_cfg": {
+    "python": "${paths.training_python}"
+  }
+}

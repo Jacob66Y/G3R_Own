@@ -1,0 +1,22 @@
+{
+  "run_cfg": {
+    "experiment": "experiments/exp0003_omega_reference/experiment.json"
+  },
+  "workflow_cfg": {
+    "model": "omega-features-fullft",
+    "stage": "prepare",
+    "workflow": "features"
+  },
+  "data_cfg": {
+    "arguments": [
+      "run",
+      "--output",
+      "${paths.omega_output}",
+      "--node-rank",
+      "1"
+    ]
+  },
+  "assets_cfg": {
+    "python": "${paths.training_python}"
+  }
+}

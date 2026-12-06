@@ -1,0 +1,34 @@
+{
+  "models": {
+    "denoiser": {
+      "name": "ShapeCentered64FlowModel",
+      "args": {
+        "resolution": 32,
+        "in_channels": 32,
+        "out_channels": 32,
+        "model_channels": 1536,
+        "cond_channels": 1024,
+        "num_blocks": 30,
+        "num_heads": 12,
+        "mlp_ratio": 5.3334,
+        "pe_mode": "rope",
+        "share_mod": true,
+        "initialization": "scaled",
+        "qk_rms_norm": true,
+        "qk_rms_norm_cross": true,
+        "dtype": "bfloat16",
+        "use_checkpoint": false,
+        "spatial_condition_base_channels": 64,
+        "spatial_condition_feature_channels": 128
+      },
+      "lora": {
+        "r": 8,
+        "alpha": 16
+      },
+      "projection": {
+        "image_size": 512,
+        "freeze_projection_backbone": true
+      }
+    }
+  }
+}

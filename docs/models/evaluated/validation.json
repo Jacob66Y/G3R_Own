@@ -1,0 +1,79 @@
+{
+  "branch": "evaluated",
+  "checks": {
+    "cpu_suite": "33 passed",
+    "installation": "editable install and wheel install passed",
+    "help": "root, all command groups, prepare backend help, JSON/YAML resolution passed",
+    "distribution": "wheel and sdist inspected; no local archives, datasets, weights, outputs or multi_level_recon",
+    "checkpoints": {
+      "ss": {
+        "keys": 1095,
+        "strict_keys_and_shapes": true,
+        "missing": [],
+        "unexpected": [],
+        "bad_shapes": []
+      },
+      "shape": {
+        "keys": 1094,
+        "strict_keys_and_shapes": true,
+        "missing": [],
+        "unexpected": [],
+        "bad_shapes": []
+      }
+    },
+    "texture_checkpoint": {
+      "keys": 1092,
+      "strict_keys_and_shapes": true
+    },
+    "checkpoint_hashes": {
+      "SS-U06": {
+        "sha256": "6a7b5ce83205b5f496b0996cf22a6dd3777df7bb2e0fde4e7d354f8b66b0fb4a",
+        "bytes": 2892596987,
+        "registered_identity_matches": true
+      },
+      "SH-U105": {
+        "sha256": "827fe290d29065035f3bef6447b115102e21ee6e3587f9368d2ddf312f6fe95c",
+        "bytes": 2890794533,
+        "registered_identity_matches": true
+      },
+      "texture-100k": {
+        "sha256": "85344307c35d536fdf027e1a94ad86a0877e01453d40503877bdc7cc6d536afb",
+        "bytes": 2890547833,
+        "registered_identity_matches": true
+      }
+    },
+    "gpu_reduced_model": {
+      "ss": {
+        "finite": true,
+        "shape": [
+          1,
+          8,
+          16,
+          16,
+          16
+        ],
+        "support_preserved": true
+      },
+      "shape": {
+        "finite": true,
+        "shape": [
+          3,
+          32
+        ],
+        "support_preserved": true
+      }
+    },
+    "demo_import": "FastAPI server imports 19 routes without importing Torch or loading models",
+    "demo_environment": "Mocked worker dispatch verifies each configured interpreter and its own library prefix; no worker started"
+  },
+  "not_run": [
+    "full-resolution end-to-end scene inference/texture/decode",
+    "eight-GPU training",
+    "interactive browser workflow with external MoGe/CuTR weights"
+  ],
+  "hardware": {
+    "visible_cuda_devices": 1,
+    "smoke_backend": "dense SDPA; sparse FlashAttention; BF16 autocast"
+  },
+  "aoss_operations": 0
+}
