@@ -32,3 +32,12 @@ contract tests passed. A real TinyExp-managed legacy 3D CPU evaluation completed
 on a synthetic box fixture (cpu-evaluation-integration-r2); the first failed
 launch is retained. This validates orchestration, not evaluated-checkpoint
 inference or benchmark performance. One structural-mask test needs Open3D.
+
+CI follow-up: the first hosted Research contracts run on 9411526 failed at
+`python -m build --no-isolation` because wheel was absent from the job interpreter.
+The CI fix explicitly installs build, setuptools>=68 and wheel together with the
+management/test extras. In an isolated Python 3.10 environment, the original
+missing-wheel failure was reproduced; after the fix all 41 Research contracts
+tests, governance/checksum checks, both builds and both archive checks passed.
+Hosted status is available in Actions; a source-branch fix is not merged into
+main/dev automatically.
