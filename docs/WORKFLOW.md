@@ -10,7 +10,7 @@ under the workspace keep their own workflows.
 1. Read AGENTS.md and PROJECT_STATUS.md. Identify an existing experiment or create
    one with `g3r research new exp0042_hires --title "..." --question "..." --hypothesis "..."`.
 2. Use an isolated branch such as `exp/0042-hires`. A hyperparameter/seed execution
-   is a run, not automatically a new branch. Keep source used by active jobs fixed.
+   is a run, not automatically a new branch. Each managed run archives committed source into its own run directory and executes that snapshot; later working-tree edits do not alter the job. Resume verifies the snapshot hashes.
 3. Commit reusable code under src/g3r and specific recipes/logic under experiments/.
    A recipe is a JSON snapshot of typed run_cfg/workflow_cfg/data_cfg/assets_cfg.
 4. Plan with `g3r research plan --recipe <recipe> --paths local_only/paths.local.yaml`.

@@ -5,8 +5,9 @@ from pathlib import Path
 import signal
 import subprocess
 import sys
+import tarfile
 
-from .records import PROJECT, RunRecord, checked, read, sha256, source_identity, utc_now, write
+from .records import PROJECT, RunRecord, checked, git_command, read, sha256, source_identity, utc_now, write
 
 
 def verify_inputs(plan):
@@ -20,6 +21,37 @@ def verify_inputs(plan):
             for name, digest in item.items():
                 if name not in ("path", "sha256") and sha256(Path(item["path"]) / name) != digest:
                     raise ValueError("Prepared input changed: " + name)
+
+
+def snapshot_source(run_path, resume=False, root=PROJECT):
+    """Archive committed source once; verify every extracted file on resume."""
+    target = run_path / "source"
+    archive = run_path / "source.tar"
+    receipt = run_path / "source_snapshot.json"
+    if resume:
+        record = read(receipt)
+        if sha256(archive) != record["archive_sha256"]:
+            raise ValueError("Source archive changed")
+        actual = {str(path.relative_to(target)): sha256(path)
+                  for path in target.rglob("*") if path.is_file()}
+        if actual != record["files"]:
+            raise ValueError("Source snapshot changed")
+        return target
+    with archive.open("wb") as stream:
+        subprocess.run([*git_command(root), "archive", "--format=tar", "HEAD"],
+                       stdout=stream, check=True)
+    target.mkdir()
+    with tarfile.open(archive) as stream:
+        members = stream.getmembers()
+        for member in members:
+            path = Path(member.name)
+            if path.is_absolute() or ".." in path.parts or not (member.isfile() or member.isdir()):
+                raise ValueError("Unsafe member in committed source archive: " + member.name)
+        stream.extractall(target, members=members)
+    files = {str(path.relative_to(target)): sha256(path)
+             for path in target.rglob("*") if path.is_file()}
+    write(receipt, dict(archive_sha256=sha256(archive), files=files))
+    return target
 
 
 def execute(plan, resume=False):
@@ -38,15 +70,6 @@ def execute(plan, resume=False):
         write(store.path / "record.json", store.record)
     else:
         store.create(plan, source)
-    write(store.path / "environment.json", dict(
-        python=sys.version, executable=sys.executable,
-        packages={d.metadata["Name"]: d.version for d in importlib.metadata.distributions()},
-        cuda_visible_devices=os.environ.get("CUDA_VISIBLE_DEVICES", "")))
-    env = dict(os.environ, G3R_MANAGED_RUN="1", G3R_PROJECT_ROOT=str(PROJECT),
-               G3R_WRITE_ROOT=str(store.path), G3R_MODEL=plan["model"],
-               G3R_PATHS_JSON=__import__("json").dumps(plan["paths"]))
-    guard = PROJECT / "tools/runtime_guard"
-    env["PYTHONPATH"] = os.pathsep.join((str(guard), str(PROJECT / "src"), env.get("PYTHONPATH", "")))
     process = None
     previous = signal.getsignal(signal.SIGTERM)
 
@@ -55,8 +78,19 @@ def execute(plan, resume=False):
 
     signal.signal(signal.SIGTERM, interrupted)
     try:
+        snapshot = snapshot_source(store.path, resume=resume)
+        write(store.path / "environment.json", dict(
+            python=sys.version, executable=sys.executable,
+            packages={d.metadata["Name"]: d.version for d in importlib.metadata.distributions()},
+            cuda_visible_devices=os.environ.get("CUDA_VISIBLE_DEVICES", "")))
+        env = dict(os.environ, G3R_MANAGED_RUN="1", G3R_PROJECT_ROOT=str(snapshot),
+                   G3R_WRITE_ROOT=str(store.path), G3R_MODEL=plan["model"],
+                   G3R_PATHS_JSON=__import__("json").dumps(plan["paths"]),
+                   PYTHONDONTWRITEBYTECODE="1")
+        env["PYTHONPATH"] = os.pathsep.join((str(snapshot / "tools/runtime_guard"),
+            str(snapshot / "src"), env.get("PYTHONPATH", "")))
         with (store.path / "stdout.log").open("a") as log:
-            process = subprocess.Popen(plan["command"], env=env, cwd=PROJECT,
+            process = subprocess.Popen(plan["command"], env=env, cwd=snapshot,
                                        stdout=log, stderr=subprocess.STDOUT, start_new_session=True)
             print(f"Run {plan['run_id']}; log: {store.path / 'stdout.log'}", flush=True)
             returncode = process.wait()

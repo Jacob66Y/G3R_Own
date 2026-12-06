@@ -84,7 +84,7 @@ def source_identity(root=PROJECT):
     files = git("ls-files", root=root).splitlines()
     records = {}
     for name in files:
-        execution = name.startswith(("src/", "configs/", "tinyexp/", "environments/")) or name == "pyproject.toml"
+        execution = name.startswith(("src/", "configs/", "tinyexp/", "environments/", "tools/runtime_guard/")) or name == "pyproject.toml"
         experiment_code = name.startswith("experiments/") and (name.endswith(".recipe.json") or name.endswith(".py"))
         if execution or experiment_code:
             path = root / name

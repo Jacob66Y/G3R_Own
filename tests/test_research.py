@@ -114,7 +114,7 @@ def test_run_claim_is_unique_and_requires_clean_source(config):
 def test_failed_worker_is_recorded(config):
     plan = build_plan(config)
     plan["command"] = [sys.executable, "-c", "raise SystemExit(7)"]
-    with patch.object(execution, "source_identity", return_value=dict(dirty=False, fingerprint="unit")):
+    with patch.object(execution, "source_identity", return_value=dict(dirty=False, fingerprint="unit")), patch.object(execution, "snapshot_source", return_value=PROJECT):
         with pytest.raises(subprocess.CalledProcessError):
             execution.execute(plan)
     record = read(Path(plan["run_root"]) / plan["run_id"] / "record.json")
@@ -124,7 +124,7 @@ def test_failed_worker_is_recorded(config):
 def test_completed_worker_needs_a_real_completion_record(config):
     plan = build_plan(config)
     plan["command"] = [sys.executable, "-c", "pass"]
-    with patch.object(execution, "source_identity", return_value=dict(dirty=False, fingerprint="unit")):
+    with patch.object(execution, "source_identity", return_value=dict(dirty=False, fingerprint="unit")), patch.object(execution, "snapshot_source", return_value=PROJECT):
         with pytest.raises(FileNotFoundError):
             execution.execute(plan)
     assert read(Path(plan["run_root"]) / plan["run_id"] / "record.json")["status"] == "failed"
@@ -290,3 +290,25 @@ def test_report_changes_do_not_change_execution_fingerprint(tmp_path):
     assert after["dirty"] and before["fingerprint"] == after["fingerprint"]
     (tmp_path / "src/code.py").write_text("value=2\n")
     assert source_identity(tmp_path)["fingerprint"] != before["fingerprint"]
+
+
+def test_source_snapshot_preserves_commit_and_detects_tampering(tmp_path):
+    root = tmp_path / "repository"
+    root.mkdir()
+    subprocess.run(["git", "init", str(root)], check=True, capture_output=True)
+    from g3r.research.records import git_command
+    command = git_command(root)
+    original = root / "module.py"
+    original.write_text("committed = True\n")
+    subprocess.run([*command, "add", "."], check=True)
+    subprocess.run([*command, "-c", "user.name=Unit Fixture", "-c", "user.email=fixture@example.test",
+                    "commit", "-m", "fixture"], check=True, capture_output=True)
+    run = tmp_path / "run"
+    run.mkdir()
+    snapshot = execution.snapshot_source(run, root=root)
+    original.write_text("concurrent_edit = True\n")
+    assert (snapshot / "module.py").read_text() == "committed = True\n"
+    assert execution.snapshot_source(run, resume=True, root=root) == snapshot
+    (snapshot / "module.py").write_text("tampered = True\n")
+    with pytest.raises(ValueError, match="Source snapshot changed"):
+        execution.snapshot_source(run, resume=True, root=root)

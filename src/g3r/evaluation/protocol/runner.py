@@ -178,7 +178,6 @@ def inputs(cfg):
         paths.append(str(package/'weights/v0.1/alex.pth'))
         paths.append(cfg['weights']['alexnet'])
         paths += [str(p) for p in Path(cfg['weights']['clip']).glob('*') if p.is_file() and p.suffix in ('.json','.bin','.safetensors')]
-    if Path('/mnt/aoss/GenRecon.pdf').is_file(): paths.append('/mnt/aoss/GenRecon.pdf')
     return sorted(set(paths))
 
 
@@ -216,7 +215,7 @@ def run(config_path):
         if (out/'provenance.json').exists() and read(out/'provenance.json')['fingerprint']!=fingerprint:
             raise ValueError('Inputs/code/config changed; choose a new output directory to avoid mixing results')
         write(out/'resolved_config.json',cfg)
-        write(out/'provenance.json',dict(fingerprint=fingerprint,sha256=hashes,paper='/mnt/aoss/GenRecon.pdf',protocol='appendix_b_object_modes_v2'))
+        write(out/'provenance.json',dict(fingerprint=fingerprint,sha256=hashes,paper='GenRecon (external reference; no implicit filesystem access)',protocol='appendix_b_object_modes_v2'))
     render=perceptual=None
     if uses_2d(cfg):
         with timer.stage('load_renderer_and_metric_models'):
