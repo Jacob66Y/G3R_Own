@@ -13,7 +13,7 @@ Per-file import hashes and omitted large media are in upstream_import.json.
 Full14/Omega inference and evaluation are unavailable. Evaluated historical training
 recipes are archived reference material because exact training provenance is incomplete.
 
-Management includes experiment manifests, typed TinyExp adapters, source/input/run
+Management includes experiment manifests, typed TinyExp adapters, per-run committed source snapshots, source/input/run
 records, failure/resume handling, comparison/promotion evidence, GitHub templates,
 project-local hooks and CI. GPU/data jobs are not launched by ordinary CI. AOSS remains
 stopped. The existing G3R and G3R-dev checkouts are not development targets for this setup.
@@ -26,3 +26,9 @@ Next scientific step: configure approved local/AFS paths, prepare one fixed deve
 scene with the evaluated checkpoint identities, run fresh inference and evaluation,
 then record real evidence in exp0001_evaluated_baseline. Do not claim new model metrics
 from help, planning, packaging or unit tests.
+
+Fresh setup validation: 48 management/TinyExp tests and 16 selected scientific
+contract tests passed. A real TinyExp-managed legacy 3D CPU evaluation completed
+on a synthetic box fixture (cpu-evaluation-integration-r2); the first failed
+launch is retained. This validates orchestration, not evaluated-checkpoint
+inference or benchmark performance. One structural-mask test needs Open3D.

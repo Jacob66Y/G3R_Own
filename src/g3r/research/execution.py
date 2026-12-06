@@ -23,7 +23,7 @@ def verify_inputs(plan):
                     raise ValueError("Prepared input changed: " + name)
 
 
-def snapshot_source(run_path, resume=False, root=PROJECT):
+def snapshot_source(run_path, resume=False, root=PROJECT, commit="HEAD"):
     """Archive committed source once; verify every extracted file on resume."""
     target = run_path / "source"
     archive = run_path / "source.tar"
@@ -38,7 +38,7 @@ def snapshot_source(run_path, resume=False, root=PROJECT):
             raise ValueError("Source snapshot changed")
         return target
     with archive.open("wb") as stream:
-        subprocess.run([*git_command(root), "archive", "--format=tar", "HEAD"],
+        subprocess.run([*git_command(root), "archive", "--format=tar", commit],
                        stdout=stream, check=True)
     target.mkdir()
     with tarfile.open(archive) as stream:
@@ -78,7 +78,7 @@ def execute(plan, resume=False):
 
     signal.signal(signal.SIGTERM, interrupted)
     try:
-        snapshot = snapshot_source(store.path, resume=resume)
+        snapshot = snapshot_source(store.path, resume=resume, commit=source.get("commit", "HEAD"))
         write(store.path / "environment.json", dict(
             python=sys.version, executable=sys.executable,
             packages={d.metadata["Name"]: d.version for d in importlib.metadata.distributions()},
