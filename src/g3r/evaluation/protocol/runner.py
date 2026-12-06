@@ -210,7 +210,8 @@ def run(config_path):
     with timer.stage('provenance'):
         hashes={p:sha(p) for p in inputs(cfg)}
         hashes.update({str(p):sha(p) for p in Path(__file__).parent.glob('*.py')})
-        external=Path(__file__).parents[1]/'sage_preparation_v7_geometry.py';hashes[str(external)]=sha(external)
+        from g3r.geometry import crops as crop_module
+        external=Path(crop_module.__file__);hashes[str(external)]=sha(external)
         fingerprint=hashlib.sha256(json.dumps(dict(config=cfg,hashes=hashes),sort_keys=True).encode()).hexdigest()
         if (out/'provenance.json').exists() and read(out/'provenance.json')['fingerprint']!=fingerprint:
             raise ValueError('Inputs/code/config changed; choose a new output directory to avoid mixing results')
